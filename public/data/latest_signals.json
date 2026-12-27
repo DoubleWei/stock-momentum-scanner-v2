@@ -1,242 +1,137 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-27T14:48:59.562313+08:00",
-  "next_update_at": "2026-12-27T20:48:59.562313+08:00",
+  "generated_at": "2026-12-27T22:11:07.702808+08:00",
+  "next_update_at": "2026-12-28T04:11:07.702808+08:00",
   "window": {
-    "from": "2026-12-26T14:48:59.562313+08:00",
-    "to": "2026-12-27T14:48:59.562313+08:00",
+    "from": "2026-12-26T22:11:07.702808+08:00",
+    "to": "2026-12-27T22:11:07.702808+08:00",
     "hours": 24
   },
   "market_sentiment": {
-    "overall_score": 0.137,
+    "overall_score": 0.028,
     "label": "中性",
-    "bullish_industries": 0,
-    "bearish_industries": 0,
-    "neutral_industries": 3
+    "bullish_industries": 1,
+    "bearish_industries": 1,
+    "neutral_industries": 2
   },
   "industries": [
     {
-      "industry_code": "AI_SERVER",
-      "industry_name_zh": "AI 伺服器",
-      "sentiment_score": 0.125,
+      "industry_code": "SEMI",
+      "industry_name_zh": "半導體",
+      "sentiment_score": 0.11,
       "signal": "NEUTRAL",
-      "news_count": 8,
-      "summary_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
+      "news_count": 20,
+      "summary_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
       "key_drivers": []
     },
     {
-      "industry_code": "SEMI",
-      "industry_name_zh": "半導體",
-      "sentiment_score": 0.025,
+      "industry_code": "AI_SERVER",
+      "industry_name_zh": "AI 伺服器",
+      "sentiment_score": 0.0,
       "signal": "NEUTRAL",
-      "news_count": 8,
-      "summary_zh": "半導體ETF績效居冠且漲幅強勁，反映半導體產業基本面與資金動能強盛。",
+      "news_count": 21,
+      "summary_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
       "key_drivers": []
     },
     {
       "industry_code": "PCB",
       "industry_name_zh": "PCB / 載板",
-      "sentiment_score": 0.26,
-      "signal": "NEUTRAL",
-      "news_count": 5,
-      "summary_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
+      "sentiment_score": 0.4,
+      "signal": "BULLISH",
+      "news_count": 3,
+      "summary_zh": "點名南電與欣興等PCB大廠出現止血訊號，有利產業回穩。",
+      "key_drivers": []
+    },
+    {
+      "industry_code": "FINANCE",
+      "industry_name_zh": "金融",
+      "sentiment_score": -0.4,
+      "signal": "BEARISH",
+      "news_count": 7,
+      "summary_zh": "金融股遭三大法人大量棄守與提款，對金融產業短期籌碼不利。",
       "key_drivers": []
     }
   ],
   "news": [
     {
-      "id": "948c33ac247aab6f",
-      "title": "管中閔喊「台積電獨霸優勢」剩2年？她「下戰帖」對賭 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOcG0wZVl1c1JQZHZub2FqeW9GdnNHOWRWUWFaUVRscC1xZlZSdF9mN0YyejZYOUZGbDNyNW1hb1l4VHIzb19CanpSNHJ5bDlYNkxpLUZWV0kxQzRTRFFBRTA5VVI0dW1fNUlPenR6NG40c1ZyMl9QMmxWak9SR3RiNTBNQWE2VFNhTUVoWEh5dlFiNEstVjMzSndJd1BTQkxtMVFYSnFHeTBqdmkxU1hWeUZzOE90LXhfcGxnbzl4NGVieUR5ZTVLeFFzUGV5bl9TSjBrMUlJM1BRNHFnN3NWb1pfS09KUGpMVHVueW5DS3pPUEM0TWJablE2OURZZTRrR2ZYcGRGb3pQV1ZqMkZna01mNm9ieGUxVlhSdndHZmZDdkduc2lLWjJicmxUdw?oc=5",
+      "id": "2f3c01b5c444192e",
+      "title": "年初3萬點、年底還在3萬8！股海老牛盤點台股2026「年度三溫暖」 網：都是血與淚 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNRzN0MVpHT3UwUWJfVHdqYkR4dm0zWjQ1Zm9GV0JaWVZaZDRDSzZFc255Y3lMQ0JMRXNmcHZ0VlVOSVIycXU2UXdBTmxEQnlybko2MTZNTzc5N1pBMERKN09UWUNnVWcwU0NyUXhmc1lIb2lHSjliRUttSS1QU0FJcTRRbUlvSGdvTG9OWmJyY21YRGdWbzNRSU5FTzBDemRNSTAxN2V5THpUYVdscEJRWlhHRFpGbHB1LVFCc3I3dVRsVE5ES2RINUplWmZreF9DcVZ5cHJobVJmemhTRkZUU29PMFgyWk55ZjVjU0tmb01QMlRWRW8tMG9ROE0tdmZZUVJCOEZpTWp5WEU5MmhkRVNub2JrRTlScW51Wk5wbVl3bFNxMDVGOHVoaGUtQ1UzYnZrcVIxT1kycnZ0SWxFdXVFdmx5VTZGcUxLbkhyR2gxMWFibWVITGh5d3RfelJhZFdIRGRqX3pPSzgzYXVkbUZPdkZiR2tCM0hMWG5R?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T14:05:05+08:00",
-      "snippet": "管中閔喊「台積電獨霸優勢」剩2年？她「下戰帖」對賭 Yahoo股市",
+      "published_at": "2026-12-27T21:10:00+08:00",
+      "snippet": "年初3萬點、年底還在3萬8！股海老牛盤點台股2026「年度三溫暖」 網：都是血與淚 Yahoo股市",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "屬於名人對賭與專家觀點討論，缺乏具體產業結構性證據。"
+      "impact_reason_zh": "回顧年度大盤走勢與情緒，無特定產業結構性影響。"
     },
     {
-      "id": "4d9b048f84d3ad41",
-      "title": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWm13Ti1YTUhMU3ZXQzU2Rld5cDRSVXh1T0E3dWxyeWVrVnp0NDVBVVVzaGszYzM0OWdYWEFFR2JURDJ5WEF5SmExZWxhM2FJNnJHUnhEaE83OTkzQmh30gFkQVVfeXFMUEQ1N296RkpRbUY2elF0NHBENE4yZmo0enJ5eHBiRWlKbWpMWERyUVZ5T1pRMU1NTUhtb2Z3MnlBXzd2bUlnWV92SDFaWkY4NUFwS2J6ak5weGp6ZUpJUGZXQTYtSQ?oc=5",
+      "id": "ec583b6ee3bb942e",
+      "title": "台股重返3萬8慎防量縮！專家點名2027鎖定「這3大族群」 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOVmFOVm9tb3Z6cjViQ0lpUWlxZXhoRXFEV3ZzTGd6S0pyVnNUTzc0dXFMcnpDTFRyT1hBMEwtQzd4aXNIWWZyUWVKRXZpcHZOMkU0NXZWM2pRNTNjSTd2RUs5UUIxZURHRVd0TGRyZW9mVzZWbTdQNHpkZ3Rmb2JGT3AtOUNXYXNQMkFSWGlzTFNUTWFLTXBtNUVYTmJYa3Y1c0s4bFlXR3lFcERhaElDVnZnd2dzVEpneTBJU3VONllnRFZ5WnFDZ3g5V21lTFNDQUdJeUxUcERoUUFGaktkZlZfQkF5dW5TWFRVNnp0OE5tZEQzeFZabXQ4Nm1wUXlvbHNaaVFZLUJNdjdzam1xT1JGcXlFQVRRck5RbTZRWlVTQnNSQm9LRS1kUmxvZmJhelJaQ3VoYXJWMENsX3ZlNEpWeDd0dVd0U0h3?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T12:28:43+08:00",
-      "snippet": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新 自由財經",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "複述歷史漲跌與指數表現，屬行情總結而非單一產業基本面變化。"
-    },
-    {
-      "id": "78df4d85c7a09deb",
-      "title": "科技股已經連噴3年！專家示警「1情況未達成」恐迎AI泡沫 1黑馬題材將取代智慧手機 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNWnoxeUd6Z3VVbDFxX0Z2TGNLYjdEdEotN3JLeHZEZjdjWVIzaE5CODkwU2hlZjk5YW1fR2FtWXdkcWQyVHZSVWZQYU81Y3FhTVQ1TmJSeDhDaUlpd3dLT1RFZlFOUG41MDY4RlBHLXd1TklIR0lzdkxoZUQyNWNYV3k3emJJT1hwcnZhTTEzZkhTNXNNSmExa2hjRTZWb0ZvbkZ1WWUxZUt3RzY4c0NyOFYtTUlWbGF2Q3IyYU44SHplYkFuT0xTcXIxT1gxazAxLWE1OU5uUmFLcmtpWEFvYm5na3BLUjBZNUdIc3lYWW1sV2pMOFhrVHIyTUtvRW85WENraUlOdTVzZG9VU0tHSEFIMmhCTVZURXNOTGdQN3kta1NNbmJIZHFqbWlyUjhUeXlrdVYtbktucFNuRkVybTZ6OFhvbjlXSEpoeXJqSGNkVEFSTkZMUFJXNTVqelhoUW5fdk1ZSGhWMWhvS05JaUtVMEJDSFE1QnhNS01pWU40RnRUMzgzUkdGVDFVOEFQSkxRVHpUT0x5ZUUxY05qNnc0S09LZkFwb3dxRWJ0V1NzUHNhWG9kMHlBbjhBeUZ5QnJIbjVGWlNrelFNNjRLcFJWTGNmeV81dWJvRTUxZGpkb2ktY0tF?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T13:51:04+08:00",
-      "snippet": "科技股已經連噴3年！專家示警「1情況未達成」恐迎AI泡沫 1黑馬題材將取代智慧手機 Yahoo股市",
-      "sentiment_score": -0.4,
-      "sentiment_label": "BEARISH",
-      "affected_industries": [
-        "AI_SERVER",
-        "SEMI"
-      ],
-      "impact_reason_zh": "專家示警科技股泡沫風險，對高度依賴AI題材之半導體與伺服器族群帶來潛在壓力。"
-    },
-    {
-      "id": "a6065e7cabf0228f",
-      "title": "買台積電不再怕買貴！2027年7月台股2大新制上路千元股改1元1檔省很大| 台股雜談| 股市 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yRGhYcXBWR2k4M0FacU5iREF3anktVGEwOEN3aGFvOXIxRFdlc0F4Y3NhVlFMajFlNXpfS3pNUnhodzFUeVFBaXZsT3h3ZWhGNmc?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T12:14:53+08:00",
-      "snippet": "買台積電不再怕買貴！2027年7月台股2大新制上路千元股改1元1檔省很大| 台股雜談| 股市 UDN",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "報導台股制度變革，有助於高價股交易流動性，但未直接影響特定產業營運。"
-    },
-    {
-      "id": "e73a2a06d4e71ec8",
-      "title": "2026年台股ETF誰最賺？績效前十名半導體ETF先占五強 檔檔漲幅逾5成 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93aV9maThHVUgtZGVOdUlCTFNuX3poZkExSzQ0ZGZqMTFvdnlyS1JqV0F3bVVYOVQzLURNQzM4Q29rTFRfQ3dzZmlvVm9zbFFGbkVNRlFfWWxGTi1qWUZB?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T03:00:00+08:00",
-      "snippet": "2026年台股ETF誰最賺？績效前十名半導體ETF先占五強 檔檔漲幅逾5成 工商時報",
+      "published_at": "2026-12-27T11:43:14+08:00",
+      "snippet": "台股重返3萬8慎防量縮！專家點名2027鎖定「這3大族群」 Yahoo股市 買台積電不再怕買貴！2027年7月台股2大新制上路千元股改1元1檔省很大| 台股雜談| 股市 udn 台股明年何時衝5萬點？專家揭「台韓領漲全球」 AI這需求狂飆50倍 | 蔣季容 | 新聞 風傳媒",
       "sentiment_score": 0.5,
       "sentiment_label": "BULLISH",
       "affected_industries": [
-        "SEMI"
-      ],
-      "impact_reason_zh": "半導體ETF績效居冠且漲幅強勁，反映半導體產業基本面與資金動能強盛。"
-    },
-    {
-      "id": "252dae06c737e192",
-      "title": "台股盤前／費半尾盤翻黑！台積電期貨跌17元　台股明開盤恐不妙 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xZ3V4bVg2Yml5TkFGb1hSVGc2LW5QVW9RWmVLa3NEQjNMRjdLMkhXU3pkajctb2tlWHNiX3ZVUU1sV09OV0pZQ9IBTEFVX3lxTE9EV0lOcWpnRnpsV0hldFJVUlN3a0N4TlJiRjI3SlpNajhtWjRmNVA0SFBPQ0YyRTV2NEdHa1JSTTVSQXZsSEdvOUp1bk8?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T07:02:00+08:00",
-      "snippet": "台股盤前／費半尾盤翻黑！台積電期貨跌17元　台股明開盤恐不妙 三立新聞",
-      "sentiment_score": -0.4,
-      "sentiment_label": "BEARISH",
-      "affected_industries": [
-        "SEMI"
-      ],
-      "impact_reason_zh": "費半翻黑與台積電期貨下跌，對半導體族群短線開盤情緒造成壓抑。"
-    },
-    {
-      "id": "fe57e6b1b8bcb577",
-      "title": "經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UaGJWOUd6QV9wXzE4dTBJa2lLSlZVaWpLaXJ2VnlRRC1VcThORXJNRjJPYk9uUkdqZDVYT1U3b1ZuME41UC1LeHJvdTRHQVpaSDh4dHQ0eW5oaktvRDJn0gFkQVVfeXFMUE40eXFaMTVPR3dzUVgwTFJDVHZhUGRfTUdrcWozWmN1dEJxU1J1YmU3dTkwWUczdlQ3Q3VGNUxLZVltdUlzMGI4QVdhMGdaS09uRUFnMkduNVVyVjhFTDV1WDB0Zw?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:20:00+08:00",
-      "snippet": "經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力 自由財經",
-      "sentiment_score": -0.4,
-      "sentiment_label": "BEARISH",
-      "affected_industries": [
+        "SEMI",
         "AI_SERVER"
       ],
-      "impact_reason_zh": "升息逆風導致AI獨秀格局告終，對AI伺服器相關個股評價與資金形成考驗。"
+      "impact_reason_zh": "專家看好2027年AI需求狂飆，帶動半導體與伺服器產業向上。"
     },
     {
-      "id": "c0e1b4565eda4244",
-      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xdVhtczFMbnY3U1V0RE5FczBLUWVSNHBmWVlKT1dicmRmd1pFVmdUbW1NcVpMQkNjeDdhbmtCenhESjd0WGV2NkVxNzNXYlhoaWF4eXJzRFBZUdIBX0FVX3lxTE16RWNkbmNSUkwxc3Izd2lET1NBdUQ0dHpDeW9vTVg3V25qSWhMSEdtNXpuT2VWaEdxVElLMEZ3ZlVpNC1ZaXo4TFJHZzN2QWhVVVJqbk9KMVFDLTRjU3lJ?oc=5",
+      "id": "3eb418b99d4d7fb3",
+      "title": "台股本周開盤挫勒等？ 分析師：「V轉」上看4萬2大關 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYTkJHZmIyaDVZNjluR0FLUUhYZnVrUlNIa3V6Vk1Qdlg2RWZoby1yUGVJUUF1Y2JUTGI1WGFPY2J4UkE0Y2hNRjZKVQ?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T01:45:31+08:00",
-      "snippet": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 經濟日報",
-      "sentiment_score": 0.4,
-      "sentiment_label": "BULLISH",
-      "affected_industries": [],
-      "impact_reason_zh": "投顧對長期大盤展望樂觀，但屬總體經濟預測，未直接點名特定產業結構利多。"
-    },
-    {
-      "id": "173187919ee5d77e",
-      "title": "台股明年上看57000點？股海老牛點破投顧報告「1關鍵」別急著興奮 親曝操作心法 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNU1p6MzFEYlZ6c005YmNfZ0owZmM0ZWdlMDBINjY4Nl9zYkFrcVM2aE5hOVZoWm1oODFLSkYySkdOczZ5Z0VJdkNyc3FVb2paUkRFMUtVZ1BjRFpHVnFxajRyTVhfcDVhVjRuMS1fcUtSS0FyNGRkcmg2QzdlcDU5NmNvdGswQ0lubnZTUjZkSWM1NHRIa3BXbl9TN081VTE5d3NiTVFGQzdoR1dKV0NPRHJ1aThTQnFGMW12QjJBR21HWTl6NmZYMzFQQl9hZ3lHRm1yWEtmWDZ0MjhDLUpEMGtmcks3WjdQakdNSHpxM3FxeDUxVnBBUUZzY3hPcFBEN2Z5S3NzNFJxWHNJZElZWlhmLWtnZ2M3QTZmOWYwMVVER2F6M1ZaMnZmZk5VR1ExVXdPR2NtUkJnSkpZOGxKNHkzdGJTdERUX08xLUdvVjV0bmc1N2l3U1d3bzZKZTJobUtZanBXZXhvTHdPWlFmRUFvNmRrS19WVjIzU243MVZMX2JaNVN2S1pab2FiWGY3eXZqUHYwNjM5YzV6cjNVZVZOT1dJeXEyMG96UVhmRlV5c19tNXQ5bW9UbGRsUXVjYmlyNHljRHpDd0FDZWJMQQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T15:25:54+08:00",
-      "snippet": "台股明年上看57000點？股海老牛點破投顧報告「1關鍵」別急著興奮 親曝操作心法 Yahoo股市",
+      "published_at": "2026-12-27T21:21:42+08:00",
+      "snippet": "台股本周開盤挫勒等？ 分析師：「V轉」上看4萬2大關 三立新聞",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "專家提醒投資人理性看待投顧點位報告，屬於操作心法建議。"
+      "impact_reason_zh": "分析師對大盤短期技術面走勢之預測，無特定產業基本面指引。"
     },
     {
-      "id": "f723156c81a274d0",
-      "title": "台股大跌搶買高股息錯了？專家揭配息繳稅真相：反彈爆發力還是看「這檔」 | 徐莉雯 | 新聞 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yMWtYQ0lzQ1RDbWNhQXBLR3pTZVBUX0hxTGlKbHdzOThMejM0NnlQNzhtUHRwaHZQQjhyZkhXVy1BNWxHZ3Y5NFo3ZkFRUQ?oc=5",
+      "id": "24a8943c4948e0f3",
+      "title": "反彈機會在哪？Q4台股震盪 投信揭「歷史神數據」明年Q1上漲勝率破表 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IMzJaZE1leTVKajJaN0ZYWElXSmNUcVhvbk54QlozSkFIQ0lJUU01aF9pbnBDY25WTnhlUDBFMmpiQnRRY1U4OVoyc0xwYmhs0gFWQVVfeXFMTW1qWkR2RlVQVjZHeDF1bnBSQzh5WGFiLWI4cHhmUklBTzdTelNmbnBBcXpHY21oMEtwNGJ1VHBTSnFVaWFERnRsNVZJMHVtZWoxRWp4bHc?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-26T22:00:00+08:00",
-      "snippet": "台股大跌搶買高股息錯了？專家揭配息繳稅真相：反彈爆發力還是看「這檔」 | 徐莉雯 | 新聞 風傳媒",
+      "published_at": "2026-12-27T16:50:35+08:00",
+      "snippet": "反彈機會在哪？Q4台股震盪 投信揭「歷史神數據」明年Q1上漲勝率破表 udn",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "探討配息稅務與高股息ETF投資迷思，屬理財觀念分享。"
+      "impact_reason_zh": "歷史統計數據與大盤季節性反彈機率，未直接點名特定產業。"
     },
     {
-      "id": "89903230e5b1b473",
-      "title": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列 - 民報",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wM01PZzlIeGZDSWlfUUh3UDhhbW1YbTBBZmhUSlNtXzNoNTZ3aFA2SHk4YlhCeFFRTWdDX29NWjNiNG5nNVgzSjZ5c043YzdwNDF3M1NoWndSanFNbF9uNG9wTVRwRVZMc3RjaDVCaEZFY2M?oc=5",
+      "id": "6cb05193227b86d2",
+      "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 - 中時新聞網",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZVE00djlSS0xhWHpDdHpOdWdVTXpNWUJUQmM2VXpfN21GQXNGeGJXVDhSMmpyVGljLTZHSkpuVHBsa3lsQlR6bzlwSFpaU1JJQWtsVmViSXpuMlh6em0xYWFlVy0tR0xsbXdUSmtB?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T14:03:27+08:00",
-      "snippet": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列 民報",
+      "published_at": "2026-12-27T12:22:45+08:00",
+      "snippet": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 中時新聞網",
       "sentiment_score": 0.4,
       "sentiment_label": "BULLISH",
       "affected_industries": [
-        "PCB",
-        "AI_SERVER"
+        "PCB"
       ],
-      "impact_reason_zh": "法人點名欣興、高力等跨年潛力股，受惠於相關次產業訂單與題材發酵。"
+      "impact_reason_zh": "點名南電與欣興等PCB大廠出現止血訊號，有利產業回穩。"
     },
     {
-      "id": "6f14f211d46bd2a4",
-      "title": "股東最多的20檔台股你有嘛？台積電339萬人全台居冠 - Newtalk新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qSnVzMHFMa1NuaFNzMFdLSnN3N1ZTR1U3RWhBYmNhZW51UzMxd2F1T2xOUlEyb2lXQkY2dmxsWFQ5YjJNeXBhS0ppam02WlRfWTIyMVZmNDgtSjQ?oc=5",
+      "id": "38a79c3f129f2470",
+      "title": "美國出口管制再升級！郭明錤示警「台股2大未爆彈」 明年1月恐還有新變數 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11WFpxSm15NTFTNU1CU1c4UHlGWmhxQWdyNDd2TDZBZ0lHUmZzVU90TTJJekhOcHJwZTNGYVFMYVRacm1Jd3V2b2l6ZUZIdVk?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:48:22+08:00",
-      "snippet": "股東最多的20檔台股你有嘛？台積電339萬人全台居冠 Newtalk新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "統計股東人數排行，屬市場統計數據，不影響產業基本面。"
-    },
-    {
-      "id": "dd6f735f7cb7a46a",
-      "title": "外資賣超史上最慘、台股漲點卻史上最狂！全年暴漲9076點 封關倒數4天拚破萬 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNYWI3dzhfRVRISlFHWGhGTVN1V01HX1BOU3YzVG9KeU5qXzhWRzE0NDczeFFaUDFfcms1bnFOaFRnNDNIOWliSlFzX2tjSjJoMzZXeWdDNWNrYkJsZ1dFZlJlYTZrb2cyeWRrbXl2Qnlib0kwd0wxNkMwcVA1THdkeld2a0NwR2JpQ3J4cWhXNXF1aTJZVHVfUEktS2l3YWdMMTd3Y3ZMOXprdk5pN0pOTHphdXVyNXExb2NzczJDN2ZMOEJGbm5feWdWRWNjVGtSZ3hFSHVuSEpJTEYta2J1dW1PNzhvNGJ2T0Mwb2U1SC1nTDBVbkZ2U0dEeVdZUXNXdWVtdHRWaTgzY1U4eDhMbncyOHd0UWR5QzhUNHZVTzV3QzJlSFJXcG1aa0NyZlJZc3pVaVVQWDZYSnNEcjdRWjBwcjFpbGRrR2VZZmxHRUJ2eDZ5VTF1X1pRVE9DS1UzaXFpY1hNdUxDa2h1bEJ6THM5b2lwbDRLd3hfT3U1cW9SMk5lcEhaUHZrQjE1b1FhR3dxSVJ0WmZfakNiMlNBdHphRlVCZ1RDbUdTVE9KT1ktWXpxVElkeU1IUUt0LUtRTmJBUHMxYU1yMUs2ZVE?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T09:59:22+08:00",
-      "snippet": "外資賣超史上最慘、台股漲點卻史上最狂！全年暴漲9076點 封關倒數4天拚破萬 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "複述外資賣超與大盤漲點的歷史紀錄，屬行情報導。"
-    },
-    {
-      "id": "a1f503b2d0b7e2b1",
-      "title": "籌碼沉澱台股首季贏面大- 日報 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBROUhUd3VKU2hIUnZ5MUU3aGJMZnVkbjRVcjlhTTdMYUw5amRoNEVCRmcteHo0S242SF9tVVFYOWgtcTZNOHZ4cTl2ZU1wdWVKb1lIUkJmYU96MktRLVBn?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T03:00:00+08:00",
-      "snippet": "籌碼沉澱台股首季贏面大- 日報 工商時報",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "討論大盤籌碼沉澱現象，屬於總體籌碼面分析。"
-    },
-    {
-      "id": "1d948749c7f85de3",
-      "title": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRndMaEl0Q1YwLUo1cDMxSjNqSkZoS2lCdTFDbF9ubTlBQXphb1ZBOG9zUTAxNUNCOE5QLTdjNUdTNWVSVUVKaEVIRQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T07:07:11+08:00",
-      "snippet": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙 三立新聞",
-      "sentiment_score": -0.4,
+      "published_at": "2026-12-27T19:07:00+08:00",
+      "snippet": "美國出口管制再升級！郭明錤示警「台股2大未爆彈」 明年1月恐還有新變數 TVBS新聞",
+      "sentiment_score": -0.5,
       "sentiment_label": "BEARISH",
       "affected_industries": [
-        "SEMI"
+        "SEMI",
+        "AI_SERVER"
       ],
-      "impact_reason_zh": "費半指數與台積電期貨走弱，對半導體族群短線開盤形成壓力。"
+      "impact_reason_zh": "美國出口管制升級，對半導體與AI供應鏈構成潛在變數與利空。"
     },
     {
       "id": "b41c18a7a49d50a1",
@@ -248,156 +143,119 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "分析大盤籌碼訊號與選股心法，未涉及單一產業結構利多。"
+      "impact_reason_zh": "探討大盤籌碼面與選股心法，屬於市場一般評論。"
     },
     {
-      "id": "e021b868b1b9dc1b",
-      "title": "台股波動牽動年節送禮預算糕餅業搶攻K型消費| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbVAxRkxFS29wSW9wVGM1RU1WU2tNbnl4dmljelF5UDNPcTliWXB4QmVjRFE2Tjd3TFVsMTdpUjBvRVlRYjFUZzlPN3dIMlNFM2JkMUhVNWgwZDJ3bXc?oc=5",
+      "id": "dd6f735f7cb7a46a",
+      "title": "外資賣超史上最慘、台股漲點卻史上最狂！全年暴漲9076點 封關倒數4天拚破萬 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNYWI3dzhfRVRISlFHWGhGTVN1V01HX1BOU3YzVG9KeU5qXzhWRzE0NDczeFFaUDFfcms1bnFOaFRnNDNIOWliSlFzX2tjSjJoMzZXeWdDNWNrYkJsZ1dFZlJlYTZrb2cyeWRrbXl2Qnlib0kwd0wxNkMwcVA1THdkeld2a0NwR2JpQ3J4cWhXNXF1aTJZVHVfUEktS2l3YWdMMTd3Y3ZMOXprdk5pN0pOTHphdXVyNXExb2NzczJDN2ZMOEJGbm5feWdWRWNjVGtSZ3hFSHVuSEpJTEYta2J1dW1PNzhvNGJ2T0Mwb2U1SC1nTDBVbkZ2U0dEeVdZUXNXdWVtdHRWaTgzY1U4eDhMbncyOHd0UWR5QzhUNHZVTzV3QzJlSFJXcG1aa0NyZlJZc3pVaVVQWDZYSnNEcjdRWjBwcjFpbGRrR2VZZmxHRUJ2eDZ5VTF1X1pRVE9DS1UzaXFpY1hNdUxDa2h1bEJ6THM5b2lwbDRLd3hfT3U1cW9SMk5lcEhaUHZrQjE1b1FhR3dxSVJ0WmZfakNiMlNBdHphRlVCZ1RDbUdTVE9KT1ktWXpxVElkeU1IUUt0LUtRTmJBUHMxYU1yMUs2ZVE?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T10:23:00+08:00",
-      "snippet": "台股波動牽動年節送禮預算糕餅業搶攻K型消費| 產經 中央社 CNA",
+      "published_at": "2026-12-27T09:59:22+08:00",
+      "snippet": "外資賣超史上最慘、台股漲點卻史上最狂！全年暴漲9076點 封關倒數4天拚破萬 Yahoo股市",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "探討台股波動對糕餅業年節送禮預算之影響，與科技或電子產業無關。"
+      "impact_reason_zh": "復述全年大盤指數漲點與外資動向，無關單一產業結構。"
     },
     {
-      "id": "2a8941a612d3bfd5",
-      "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQVXNjYmdna0Itc044VW94QjgxWXBMb1d2ZFNxcExROXJsZEkwaHNwXy1jSm1GbjN2MW9JR09YX1AzMUZaTS1Xd1phTnlzRVBfX3lJaVE5anpZS3plUjlacnpGZENIV0MyaUJvanlGZ013OG93dUVhaFVKNDBpa0poRWVRVjBxcHJrcnZGZHZxT0dtU0tzWjJMNXBRZm11S1E3bm42X3ZpODlJclNmcFpxRkFIcEtSWVlVWU93ZDJLNDFZS3NydXNsVlJ3SlhwYnNmMXVrR1lNRjk4NjZreWhHLXZuQkNMNlR3NW5McFNoT3hYNm5fdWxDM1BIRkFabGMtakl6ejloVmlZTTNaajlOdm1qMzd3aUpRWjMzTXNQV0RMWWpJN2J1aGd1cE1rclhxUEpNMHl6MW8tTExvV3F2c0V0SjJuQmpnOG5zX2FQVDFTNGdpUEE?oc=5",
+      "id": "4f7430a6197ada89",
+      "title": "台股要封關散戶怎麼辦？杜金龍7檔口袋名單大公開多頭行情續航關鍵曝光- 證券 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jMFFvdTMycnBjYjFLUHBtWWUyTmg4X08yTU9ucE1KWk1KQ0NYS2VDck9oYmlMMWowUVZCYnJHTk5fT0hoY2tWUWZKRGs0SHZFRjdueDdaNXg3Sl9LRmpR?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T12:55:26+08:00",
-      "snippet": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 Yahoo股市",
-      "sentiment_score": -0.4,
-      "sentiment_label": "BEARISH",
-      "affected_industries": [
-        "PCB"
-      ],
-      "impact_reason_zh": "警告封關前殺千點風險並關注南電、欣興等PCB止血訊號，短線情緒偏向保守。"
-    },
-    {
-      "id": "ec583b6ee3bb942e",
-      "title": "台股重返3萬8慎防量縮！專家點名2027鎖定「這3大族群」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOVmFOVm9tb3Z6cjViQ0lpUWlxZXhoRXFEV3ZzTGd6S0pyVnNUTzc0dXFMcnpDTFRyT1hBMEwtQzd4aXNIWWZyUWVKRXZpcHZOMkU0NXZWM2pRNTNjSTd2RUs5UUIxZURHRVd0TGRyZW9mVzZWbTdQNHpkZ3Rmb2JGT3AtOUNXYXNQMkFSWGlzTFNUTWFLTXBtNUVYTmJYa3Y1c0s4bFlXR3lFcERhaElDVnZnd2dzVEpneTBJU3VONllnRFZ5WnFDZ3g5V21lTFNDQUdJeUxUcERoUUFGaktkZlZfQkF5dW5TWFRVNnp0OE5tZEQzeFZabXQ4Nm1wUXlvbHNaaVFZLUJNdjdzam1xT1JGcXlFQVRRck5RbTZRWlVTQnNSQm9LRS1kUmxvZmJhelJaQ3VoYXJWMENsX3ZlNEpWeDd0dVd0U0h3?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:43:14+08:00",
-      "snippet": "台股重返3萬8慎防量縮！專家點名2027鎖定「這3大族群」 Yahoo股市",
+      "published_at": "2026-12-27T15:24:00+08:00",
+      "snippet": "台股要封關散戶怎麼辦？杜金龍7檔口袋名單大公開多頭行情續航關鍵曝光- 證券 工商時報",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "專家提醒量縮並點名特定族群方向，但資訊過於籠統缺乏實質基本面證據。"
+      "impact_reason_zh": "專家個人口袋名單與大盤封關觀察，非單一產業結構利多。"
     },
     {
-      "id": "5519b5e66d483ae0",
-      "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQVprYUpMblY0Q1EtSUtGd3lMeEgwaThvMHpXS3J1RUx0dkxhblFNWGlqVm5VbDR5NDB1SW1WRENLZUZXSnNEOUlDTHhiOXhLOHp2bWRzT3gtYVBqaFFIYnlKSEpxN01IMk0tVUk1dWFUb3gzLW5ra2ZzcU5GYnJXYTZ4NDdNQkdiNXJNVmdhWVZDbG5DYnI1QVNWa3hlSnYwTjlvQTFaUndrTVJYNW5uYWZ1Vi1MOUFvcnRsQ1lmdHBsYkFwc0ZJam1mX0VoUDJWMXpZc09VZmZNWWt6RTVzZkdJamRIM2VMVGFpcnVydExHcFBCbXc5cUE2b1JCLUVEMm5zZHJpN2xWZjJJWTdYblkzNXdjb28wMU80R0x1dTZPbWFBamNudF83Nm9INjNkMmVKR2p0aDRKbHcwZndlTFNpYWtENHVjUzN5SWd2S01sV3NOdDBpVlpQTHQwU2VxV2U2eHNpbjJKdVU?oc=5",
+      "id": "3940d485545dfc6e",
+      "title": "大盤低檔以來小資族勇敢卡位 台股ETF高息、市值、正2零股受青睞 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLWnRtYUpYYzhicllESjdQNzhOVGtuMEZFdjZfUHJNVnVuZ05NVVlpRmJIZ2M0aV85SFphWGdZV0dQb3J1d2tlTzk3RmVRNmxNTWZj0gFYQVVfeXFMT0FyNElsbmVkZnRIOEN3ZVhncjVHU29WMUp4TGtZa3FvUHV6UlViNFF1YlYwQTdCTDRaX1lualRsWnJfcXhObGFjSC1Jbm81alNoWEF2Q09XOA?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-26T16:07:00+08:00",
-      "snippet": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列 Yahoo股市",
-      "sentiment_score": 0.5,
-      "sentiment_label": "BULLISH",
-      "affected_industries": [
-        "AI_SERVER",
-        "PCB"
-      ],
-      "impact_reason_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。"
-    },
-    {
-      "id": "2cd921bd6fb3af7f",
-      "title": "大人的聖誕交換禮物！互送台股砸一萬抱整年、「爛股王」請客 網笑：買這家算不算作弊 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYkgyeUxjb2lXcE5SaUppMkZ1elZoTXExcDFjSk5rYXJseDBwQjNsc0hlNVo5eTBJN0E4VGJ6bGZtOVM0WnFnaXRBUnRYUUJ1NXBzd1lpM2dXVXVtN2xZZS1JMkEwZDlJczc4RXVxSm93VHBnNnJFRFphaWxYRG9oM2JwRDFodWc4QWF2cTdJNEM4UHc0SzVNTDAwaTN5MGhFY01JUTVmOXJxUmhIUHJnOF91OGpUNm8wSE5DZlNIa29FcUlXOVZSbmp5NXhFQzJReERkNVRFcEhCVm5PSENoNXZlR0xqeDZvWkJnWDQ2WUVZZjNMa0E5dk1HRU5tY1ZTcUlHMnR4eTE5Yk5pUkxWcXpzNkoxUS1ENF9pOTBURkJiSi1fRUF5eDZlMTd4bmNsMzNpcnpZZkNDU3Qtb1BkVlR0aUdWNnRJX2NnR044TExzSkVuVTJGMTlMWHY3VEQ0clR5Zk1sUDRFb196RzkzYmFSamI?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T21:50:00+08:00",
-      "snippet": "大人的聖誕交換禮物！互送台股砸一萬抱整年、「爛股王」請客 網笑：買這家算不算作弊 Yahoo股市",
+      "published_at": "2026-12-27T19:39:13+08:00",
+      "snippet": "大盤低檔以來小資族勇敢卡位 台股ETF高息、市值、正2零股受青睞 udn",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "網友聖誕交換禮物討論，屬於社群趣聞與雜訊。"
+      "impact_reason_zh": "討論散戶資金流向ETF之現象，非產業基本面變動。"
     },
     {
-      "id": "e334bc6b1bdd749e",
-      "title": "暴風雨已過、太陽未出 台股35,000點築底 量縮震盪待輪動 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYzVsRzBhZmswSFZOZHZDRjNENnA3VmZtdEVkTlhqRXdsODRPQWJuZzJ2NFAwTzNsRGkyN1N3QkVDQ2lpUFdIcGdoMlVia1ZDVU9yb1hsSkQyWGNKY3R30gFkQVVfeXFMT09qMC1JdmNBT2R0NEJOdXRqSE0zOFN1MEoyNWdKRnBZOW5seUlKM0Q1ZWhndjllUkxjVDBkbm1Bc2ZnbldnM1hSTmNGQUhlSTFvUWpvdll2NDNGdEVqQXhXYlFMOQ?oc=5",
+      "id": "4d9b048f84d3ad41",
+      "title": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IWm13Ti1YTUhMU3ZXQzU2Rld5cDRSVXh1T0E3dWxyeWVrVnp0NDVBVVVzaGszYzM0OWdYWEFFR2JURDJ5WEF5SmExZWxhM2FJNnJHUnhEaE83OTkzQmh30gFkQVVfeXFMUEQ1N296RkpRbUY2elF0NHBENE4yZmo0enJ5eHBiRWlKbWpMWERyUVZ5T1pRMU1NTUhtb2Z3MnlBXzd2bUlnWV92SDFaWkY4NUFwS2J6ak5weGp6ZUpJUGZXQTYtSQ?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:50:00+08:00",
-      "snippet": "暴風雨已過、太陽未出 台股35,000點築底 量縮震盪待輪動 自由財經",
+      "published_at": "2026-12-27T12:28:43+08:00",
+      "snippet": "外資狂賣3.4兆元也擋不住！台股今年暴漲9076點 5大歷史紀錄有望一次刷新 自由財經",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "評論大盤指數築底與量縮震盪，屬總體市況描述。"
+      "impact_reason_zh": "總結大盤全年指數表現與歷史紀錄，無特定產業影響。"
     },
     {
-      "id": "25849ff014f3b558",
-      "title": "台股跌 32大類股仍有25個在漲 「這族群」逆勢領漲！ - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOZ2RDY1RxSDFHRDVwV1RpQUNBT0pqbVZBanVUUXNiZVZNWmo1SkZYbTJUU1hkMllFcGpWREhwU3hFSUpaNnVuWGZGZHl1Z3hKQnJQbHhEZW5sajQ4aFJOZXRzY053b0dpUTh2ejlUaWNwODlNMkcyLUF3Ql9ldjZCRXd4eEoxZlRZOEtSWkQyRTRTZHlUQzVRUDg1eS1SSE9jV1A0eEJQRW81Y3VISFdWbldFNXAyMjM3TlFlMDQzZS1pRWlZMTJFWnIxYXVjcXZKY1JHMkx5a01NYXducE1CUl9lZ1gtWjk1SFZtdzhvLXlTOFIxYUVLNGhWVFM1LTFSTF9IYnp5SmZTM0F4N3hWd1JRNUpQcXNGYi1pT3BnZFk5eTdmUDVNUnFjX3o4cXNHd25GMElLM0k4bl9V?oc=5",
+      "id": "963e55e7422de6a5",
+      "title": "【即時新聞】台積電資本支出指引牽動台股！投信揭第四季回檔逾20%後反彈契機！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVDJtRU5ieTlOR081dnRDaXlzY0xrbjktVXd2cU1NaG4xSloybnNPLXRneEo0NktSVUd2cGVKQ216YmFmbEE3WWpldkU4UEZyaHB2QnFxbHJuOU9SVzBPYjdfUE1NOWYxdFVqdnE0R3VrV3dtd2JMcFdrSDFPYkNhZG81N2hGZEVjblNtLWpDdE8?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-26T16:42:13+08:00",
-      "snippet": "台股跌 32大類股仍有25個在漲 「這族群」逆勢領漲！ Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "簡述類股漲跌分布，未明確指出特定產業之結構性利多。"
-    },
-    {
-      "id": "38caab02ea7600c5",
-      "title": "十大投顧看2027台股 盤面五大族群躍主流 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MTG5qTVVhMEtjSjRTbUlwbUU3OFFNdlMydUFEMzQxQ2tJSVl0d1JHUlZ2SnRoUmwtbjJiS1hmQ2NqX3UwNnpQZGk1SHhxOHNHQ1l5cGRfQVhhUdIBX0FVX3lxTE95blREWUh5OGk0ZGRxZVNOZWh3bGxfY0V2ZnY1b2dZaG5kaWFjdVJlc0hhclpMOHVMZlVwM0RmdTQ5YkRLdTlGZDUzTXNHUVkzUG9pNy1HRm9hcjNCdUtv?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T01:43:51+08:00",
-      "snippet": "十大投顧看2027台股 盤面五大族群躍主流 經濟日報",
+      "published_at": "2026-12-27T21:42:06+08:00",
+      "snippet": "【即時新聞】台積電資本支出指引牽動台股！投信揭第四季回檔逾20%後反彈契機！ CMoney投資網誌",
       "sentiment_score": 0.4,
       "sentiment_label": "BULLISH",
-      "affected_industries": [],
-      "impact_reason_zh": "投顧看好盤面主流族群，但未明確指出單一產業基本面變動。"
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "台積電資本支出指引牽動半導體產業回檔後之反彈契機。"
     },
     {
-      "id": "33d0cb01d1f2cd0a",
-      "title": "台股今年累漲9076點！投信與ETF內資買盤吸收外資3.4兆元賣壓-財經焦點情報站 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT01MQ3hqcDFsWTY1ZWhvbTI2Sm1PNGp6ZzRCTEJlY3p5RnhCYThadFppMWxRNEtXUFlyNUNnZ0ZMMmNrUUdEb1pPbWU2ME8wYTk1WW5pRHRLUkZ5aWVxS3JDa3lUM0p6T0RXQ18zRUYxX3dmUXhyaHAxUXJNTmY3VU9R?oc=5",
+      "id": "52d679bda72434ea",
+      "title": "台股回檔正是買點？達人曝「高股息三雄」領息攻略 再點名1檔配息大黑馬 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNYm5ucGJmZmNIUHVHZHFlb0NuN05NQmF3aUVraG44eHV0U2lfZDBhczZiTnB4ekdoZW10UnBCZTR5bWRORVlyblp3X1hKdy1lSkx5UkFiWTFqMDFJM016dmlUcUtYYTF2amhDM2VXY2pfSC1nNWxWR282djZ1Q2NEa3h5QW0zN1RFeFZSUzA5NlZ6eXdyeXZ3ZlBfSjFvYXlqZWhGNC1XT1hzTm9NNllyYS1LVXBreHJtcFRFNmtfZVdpMjdaUjZhMTJmS09pYWZ1RzdaaHNidFRQOTVTQ3FpcnJ3S3Z5MGxlbWVHVnR2SVE4WUk2bjl1SnlsOVJRRlI0TVhEUHN3SkVaenI3TFZfRVZvdnlncThFZWtpRDB5RVMyVmFHV0wzVjN1ME9ETHhqME1VSVFkU2NaZklBZGxaaHM3ek1QU05OaXN4aVFYVU5BOTE2eGlYUEVWT0o4VjdRb3lmZWh3TElpTmRhcl95aFY5dlp2bmtBYUttZlhNS1NRQ0gtdktFaVlpRnBIN1o0VDZzbTZ0aGwzalk4QndZVTBsMTYzS0RhN0NWcmozbWxWMlV4aTVBZjZmNzZVQQ?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:07:04+08:00",
-      "snippet": "台股今年累漲9076點！投信與ETF內資買盤吸收外資3.4兆元賣壓-財經焦點情報站 CMoney投資網誌",
+      "published_at": "2026-12-27T17:25:00+08:00",
+      "snippet": "台股回檔正是買點？達人曝「高股息三雄」領息攻略 再點名1檔配息大黑馬 Yahoo股市",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "分析內資買盤吸收外資賣壓之現象，屬市場資金流向總結。"
+      "impact_reason_zh": "討論高股息個股與領息攻略，偏向投資理財層面。"
     },
     {
-      "id": "dc4056aa341ebb9e",
-      "title": "台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMigAdBVV95cUxOQkEyMTZJZ3hXZEpUcXpoY2NyZnBqVjNCVmNBSFlQclExWXJkeVYxX05iVUhKTzBzUmlQbXRrclFyRTIxUW9MZXhRY0lJejRjNW1xNnp2b3M1cHpmZVdzUHQ4QkJJd3pIRWJ3aldKZnhJaDFMNWhESDhDVUpzcmJhQUp0OVRNdkFjTkVfWTVrLTc1b1pxZE1FZlV1RGM3elQyREMxY1UwZ2pmTkhXOEZyckFfYlpCQXpNVnFuaHRtMlhRbXlMRDhTSkhaOVc0cVk0bG5rRmJqM3NGaHd4XzRQQkNtWUhTNjhoc1lnVk5INVNVNnQwdXYwbUZOSkoyU1ltQnpUaXo3QTN0UWFqQ0NYU25hU3Vwc0szelJLeXhIdEVuc0JNVVZTcW9pQmtWMDUwb0o5T3NDWWo2ODBTNEFLcVU4RzVYVTE1anVMMzBLMWNoRFFNWjU4VGpYRWF2bGxFYUlDQ1FwSmpHbGJfcU10STNROXRnWng3bEJvWkNvVFZkWmNaYmZXclBKV24yZXAyNGozNVBKc0VieGxpQ2tVZ1N1MWp0RGVnTkxMZi1zX0s5Wl8xdDctX3M0VXBIZjUzQk55cHpGUEw4S25RbGpMVnJDYlZCV3B6emNDX2FUUHdLZEZmdFNPN0gtLWJoSmRwT1U5VEFoR3Z0ZDJsNDI3NDJ0TDdxMnVwOXlGMFI2TTQzOUlQZUJXZUgxQTFieTgxTmZMMFE3LTBLNlkyXy1WeW8ybHVMWVh1bVRIcXdzRENjaThSOGJpbURvR2dFX0ZQQXZ1VkhJc2Iwdlowem9hSWgwSnNPaENUMGZGQzhJRGRGVjdKLWhERHVyd3JLZnhSLUNkeHhyU3FjbS13WmVFQ3AwanladjNycUtDQW1GZHp0bUVFV3FyTjJ0NzVqOW5kelRpLXBudS1Ea0hTZ3c4NFF1TV9lQWRtdXVFRGV3X1RWVDY1MVhjVG00MWJ0QmxZVjBHRHRCZFVQWkI1LXEzUzRsMnotNVRRdnZqLUJacW16a0o3ekU4QUhnbmV1YzZIaDJMcmRMaU1GUkJEUEV1b0xpWnEwa3hOc2lXRWZRVVFBbXRMemp0NUdKVlV6VnpWNWE1d0hoLTA2VnV1ZWdJSlh4eVcwWEF2RWZpWXN4dmlhMHV2cDBhc2tpeGR2blNUeG1NN2dpQzBocC1uZTZMbA?oc=5",
+      "id": "bd086a6024cba88a",
+      "title": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EbTh4VXd1U3ByLTlrS2MwUEhQVFRYYnZNQl9ldnBaNFN6ekd2WjdFV2t5X0l4SFFQQ0oyaWJuajlBZkV2eWxjdk5ZQmNfekhu0gFWQVVfeXFMT3liRmR2d3hDalkyRm9TTWZ6MUtsUm1TLTdsNnE4a2NqOFR3YUppNTZkNDY5UGNkNTRFZ1BMWUQxT0hFcjV5NS1PNnVzYnlxQmVRTnBHNUE?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-26T19:47:27+08:00",
-      "snippet": "台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 Yahoo股市",
+      "published_at": "2026-12-27T17:53:48+08:00",
+      "snippet": "台股封關周拚收復月線 法人示警三大變數、估高低差達5000點 udn",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "包含ETF開募、升息會議紀錄與油價凍漲等多重訊息，資訊雜亂無特定產業焦點。"
+      "impact_reason_zh": "分析封關前指數變數與高低差，屬於大盤短線震盪預測。"
     },
     {
-      "id": "690aaa8e1a524bb0",
-      "title": "台股2026年最後交易週 法人：留意兩大訊號 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdEw3TFkxTGxDc2xhTk5vOXlxaHFWemdqbkJUeTh5eVJzc3FLaGZ3MU1FWmdueWVFVzBWSmV3T1VYZzA2VHp3dFZsNjRIZ1hMSFBXb2pnRENmNURsSmdjSGlCd0dJOXJIWEllNDY3OWpUWXlFMzFneHRtNDR5TFRJdDA3U2FLZTVfclNneTBIMnVnVnNzUXV2S3BaTXR0WDlyakw5STFDZlptcjhvUkZOQmNOUEh1cXpvek1xTGJFbFg2S2tZRXBfSVVCb0dybExlM1NVbjFCTVltLVh3TkZORTBYVGlFSGdoTzlmbmJEVlBGUmZ2TFBoTzViaFV4eHROZklTdnZTc3EyTERqdmh1SDhpMUlYaWpQUUc4?oc=5",
+      "id": "60e6520be4d4dfa2",
+      "title": "【即時新聞】台股回檔三成醞釀反彈，台積電資本支出指引成後市破局關鍵！ - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTW9VZG1Pb3NoTHVLQlQ2Z1JBaEtDQXBxX3dCYUgxekdMUnp5ZW1fNHZOcmV2TkVZbjVYcGI1MHZlX25pNGFTdkRVbHJGRnptZGNzdzRURWZjQmtrV0Jvc1hiVjZoMXFPSHl4bkN6bEIzUXliaktmOXJlZjk0V1F1dktsYVY3NlVrR2JmMTRObkY?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T10:39:25+08:00",
-      "snippet": "台股2026年最後交易週 法人：留意兩大訊號 Yahoo新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "提醒法人年底交易週應留意之訊號，屬一般盤勢提醒。"
-    },
-    {
-      "id": "658c92f76824dcf8",
-      "title": "台股本周開盤挫勒等？ 分析師：「V轉」上看4萬2大關 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQ0RscWVWMWV2ekF3UWhwanpiWFhvdGpjZkRLQnJIWVFKeHFuQ1VJdzNLSXo5Q1FtTmZ2Y0hBbW9UaVRfWHpFNldqQ0hQU0wza1dEVHFlY3lYUkkweXRDUkFqT3pmQ2FJRkRwTHJkOGhaU29JeWxDMWx5WEt2N1ZjcElMTngtaGxEbVhUOU9WQjd0Uk9hLUxfRGNuRlVuN19fUy1Nc0Ntbl9lUGhaUDB6NEN1UXBpV21rYzBXQmllbFBhOXBuNVVScFhjMnRaVU1Tb3pSd3hhczFrSEFmNmEwWHpheFVld1VLQVR4emc0S3FXWnhzSkZmOGdnN3RtWHhTeGdQaFItRS05ZEEtczA3LU1uS21jc0lkcFp1WHVjRm94YURNN1B1azZuVE85SUZiZ0Ew?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T13:13:46+08:00",
-      "snippet": "台股本周開盤挫勒等？ 分析師：「V轉」上看4萬2大關 Yahoo新聞",
+      "published_at": "2026-12-27T19:42:00+08:00",
+      "snippet": "【即時新聞】台股回檔三成醞釀反彈，台積電資本支出指引成後市破局關鍵！ CMoney投資網誌",
       "sentiment_score": 0.4,
       "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "台積電資本支出指引成為半導體族群止跌回升之關鍵。"
+    },
+    {
+      "id": "8e3aec66e49c6c16",
+      "title": "台股封關前有望攻4萬3000點？網友看法分歧 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hYkozNTgwUlh2VjlTVTlFY0dYNU50QmpyM24ycHJITmFHUFI4RlJqM1MxTF9tTXUyTzZfT01mTlhnSW9kOEhEdDhHUkVCRVNJYk5ORWVGWkpyV1hMcWlJ0gFkQVVfeXFMTmtVYV9ib0w2ODNzM1NKU0xCQVZfSUlrclh4VGpMN3YtTE1WbFAxaFh0MF9ncXIxRXlNdDhYQUJ3ZDctaERjaE4yRVF5TzVsbWtRNmdyT3ZhTDVyZXQxMUtJY0lwaw?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T16:55:10+08:00",
+      "snippet": "台股封關前有望攻4萬3000點？網友看法分歧 自由財經",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "分析師看好大盤V轉上看大關，偏向技術面與情緒面的樂觀預期。"
+      "impact_reason_zh": "網路輿論對指數高點看法分歧，屬市場情緒雜訊。"
     },
     {
       "id": "5f165dde217dcbb0",
@@ -411,89 +269,201 @@
       "affected_industries": [
         "AI_SERVER"
       ],
-      "impact_reason_zh": "法人青睞CES概念股與鴻海等指標，帶動科技硬體與AI相關供應鏈題材。"
+      "impact_reason_zh": "法人點名CES概念股與鴻海等指標，看好相關供應鏈發展。"
     },
     {
-      "id": "9e10adb38120997d",
-      "title": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQY3c1cG8yemE1c0YtVVp5X2kwYzNtSGZVSFJxTXBDbGxPamF0dVh1b1B4enNjQk41bE1Ld3VLbGsyZWFSalgxM1dVN3d4S1ZUczJaMWFqamVyNGVMUUxCTVRzM25SNGFablpNckFIaHdLSEJKb21JR1lLazFlQ1BmT2p3RTVnS1lNd3NyOXRzQjY1UHFUX1dfSDB6TWgyOFI1ck1KTHN5UHYwT1psX0xTWGh6anRCWU9FYjNfRWpRWktWc2pQUGZmQmlOcHJlLWhKMVdyN296ejI4RTNRdkVEUTdHNUdWYmlQa2RlbzFvdEI5Q0dWaEtLSGF2NWxOMGF2R3hwTkNOU2dHbTljVkVGT3JZZGs5dzlYU1ZLUFN3NHhxQzllUW16R0lQSHdpempoRzhTelhNcFBzNEtOSWlucVUyNnpYS0tNODdXY292RFVkTmM?oc=5",
+      "id": "2a8941a612d3bfd5",
+      "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQVXNjYmdna0Itc044VW94QjgxWXBMb1d2ZFNxcExROXJsZEkwaHNwXy1jSm1GbjN2MW9JR09YX1AzMUZaTS1Xd1phTnlzRVBfX3lJaVE5anpZS3plUjlacnpGZENIV0MyaUJvanlGZ013OG93dUVhaFVKNDBpa0poRWVRVjBxcHJrcnZGZHZxT0dtU0tzWjJMNXBRZm11S1E3bm42X3ZpODlJclNmcFpxRkFIcEtSWVlVWU93ZDJLNDFZS3NydXNsVlJ3SlhwYnNmMXVrR1lNRjk4NjZreWhHLXZuQkNMNlR3NW5McFNoT3hYNm5fdWxDM1BIRkFabGMtakl6ejloVmlZTTNaajlOdm1qMzd3aUpRWjMzTXNQV0RMWWpJN2J1aGd1cE1rclhxUEpNMHl6MW8tTExvV3F2c0V0SjJuQmpnOG5zX2FQVDFTNGdpUEE?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T14:14:53+08:00",
-      "snippet": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列 Yahoo新聞",
+      "published_at": "2026-12-27T12:55:26+08:00",
+      "snippet": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號 Yahoo股市",
       "sentiment_score": 0.4,
       "sentiment_label": "BULLISH",
       "affected_industries": [
         "PCB"
       ],
-      "impact_reason_zh": "點名欣興等跨年潛力股，受惠族群資金點火與題材帶動。"
+      "impact_reason_zh": "點名南電、欣興等PCB大廠出現止血訊號，有助族群回穩。"
     },
     {
-      "id": "43c69bcf44e6cdb6",
-      "title": "00919新兵爆發！「這檔」被列新成分股獲投信青睞…股價突破94元登量價王 盟立在手訂單200億元衝刺 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOcE50aWl2ZGVLakVSek5MdVktMzdzN1drNXBnRW9OREIwd1VFUV90SFRDc1U3SHg4b01BTkw5cFAxZTlPVmlhblYwRlBZU2Z4YWNhU3FuaG1WbGFoVW44ekd5QmNCaHhxVThLTnJPaW1TVVg0Wlh0a3U0TjNPN1dFUEVoX2k3cU5ZN2hZRmtFTlZjTGk5RHdfVHhULTZ6blYwUmpjaDJEZV9zTEgxMWxEaDJMbDBCNXRrNmJWdmdXOWozakFQcS1GTk9OMEZTNmhKSk1kWnVqOU9ITXZRRVU3Nm5WMkt4dWRDWHlnc1E1a0RiQ1hGVkhiVGJ1YXI0MUNVdGtfbkV3TExqYXpRX1hlQXJJbUNPUDR4Sms3ejFHdjBrdVdQS1Nfam9ERlRFaTFyRjZ6LXBmMlBwWWFEckhuVWMtTDBRLUdMQ1Q5Qlh3SWhLWnhvWkFZTkdzanhBOVJtX0dGaDlxTEg3XzJQM1ZabWdXNHdxREIwakhjbFZ6Vm1HdjdQMlE0REdrcTlJeWtIWmNWWERtNmtVbVdpT2RkdU5CclhhNktzRnROZUp3YzhNdGZEc2plXzBNQmNrYVFOeVdMTGFPNEhYakpfdDdMaGl4c29YLXIybkgtX0JLQU5EZlZONW5VcUJ2a1RyYTk1dXVzd3JldWNUUlc3Ylc2bno1cHFKUTk2ZWRJdUxuYmx5WXFiSGRWSER2RlRSQQ?oc=5",
+      "id": "390aecc368142a32",
+      "title": "10月買在台股高點注定賠錢？清流君試算連續30年買高收益 比起抄底「這件事」更重要 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOdGJ2SVZRVURKSDhSV0NRRU5YTGRPNlZ1Y3ROcldRcFR3d01ZeVRoNHJGc0xtUGJ0TnB3V0lGY05JbzhyaTYteW5qRzVzU1FsZjRXZDROaWVIQWRaOFZIU1dqQlNfLU1jOFJUeTZhSTR2M3ZuRmM5TXB0Qmw1ZmE0OFNyUlhmckVnSEFjUkNhWlhZeHVmWFoxTWNaZExUTlhwNlFMdVgyUzR1QWU2cDZyS3FLODJHX1M1N3ZnNUNRbzV0WGxibEdBVlhvNUIyOHhMNEhtdHR4RldUdFAwSDR0YjlmeTh5M0JvbTZLdW42NU1Gek01NUR3MTdTSVNNV25rVk00VldLdHNRbXBCdjNxcWVZOVRFNVU0eXZhYkF2MEt3UFpWSkVNLVk4Sjgxb3FGSFB6cWR1UVZQMDcwaHFIRWVOSU1JRXNndl8wVjMyOVFGMjl5QmJTNzZxZS15Um1qTy1McGZWTEZSLTRyWkVmdUdrNk15RUIxLW1uVW5GbGVFak5qSjZCVUI1czE1OGRHS2NPWWI3VWpqZUdSa0JudDJaTjUyTVhkOWR4ZVJseFRoLTJmTGRVS3Bwd3owMnNNd3JhMVJyejF2UmVLLXdyZFBVdm15NVZIdXItYXhzWGFqYXNQeW9jVDJfbGkwUlcydEE?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T09:07:37+08:00",
-      "snippet": "00919新兵爆發！「這檔」被列新成分股獲投信青睞…股價突破94元登量價王 盟立在手訂單200億元衝刺 Yahoo股市",
+      "published_at": "2026-12-27T17:10:00+08:00",
+      "snippet": "10月買在台股高點注定賠錢？清流君試算連續30年買高收益 比起抄底「這件事」更重要 Yahoo股市",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "探討長期定期定額之投資哲學，與產業基本面無關。"
+    },
+    {
+      "id": "def49b8f0ea992a2",
+      "title": "大盤12月中低點以來 台股科技高息型ETF表現奮起 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pdHFCVlpKMDcwQ3hRa2R4TXpBQWNHSm04OTdwclBXSWJYdW5LdFBlWmM5b01aUUYwZm5hZGxNOUwtSFlxTmNXcEkyRzZ2VUZsZzZZ0gFYQVVfeXFMTUFnSHZLbW5DSTB5NTFiY2hla2ZSNnhXcEZlTzBFbFlLVHpBdkdLVFF3QmZwRUM2YWxqekZBZ2pNcW9zclozekxUNVFvTVBwaDdpTVQ2WDJxcA?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T15:51:42+08:00",
+      "snippet": "大盤12月中低點以來 台股科技高息型ETF表現奮起 udn",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "科技高息型ETF表現分享，屬於基金市場表現。"
+    },
+    {
+      "id": "de95495a73690026",
+      "title": "連假精選／台股年漲三成 封關前收復月線有望嗎？ - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fbG9vbUItQndaRVlIMGxXcnVEN2V1bFZMc1VHMEpuSmNURDBkUHJwZ2JQaWkzOFVWcm5HN015QWQ5OEV0TWlwSW9hSGx5YjI1bU5FZTdHM3hGd9IBX0FVX3lxTE1uQ2E1MzFaSXdpMDZaRDhOZDNaczhOd2FZeXdJako5NkhTTWFmRDBVYlR1UUs4WEJuNmRlLURYX1NTVjJzemh1MlV2czNmLXBMTGFSNGF3WnBWQnN4eVh3?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T14:47:09+08:00",
+      "snippet": "連假精選／台股年漲三成 封關前收復月線有望嗎？ 經濟日報",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "連假期間對台股年度漲幅與月線收復之盤勢討論。"
+    },
+    {
+      "id": "6cfa949f4ec6c2ce",
+      "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MazNKdERoRHRpNjFnRjFPMDF3bjAzQXp6QUR3N3BlcEVHaUVHV3Y0NWhua014U1dmNEJzaFlESW1aQ3RtakdncERQMFZWczQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T18:32:35+08:00",
+      "snippet": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點 鉅亨網",
       "sentiment_score": 0.4,
       "sentiment_label": "BULLISH",
       "affected_industries": [
         "AI_SERVER"
       ],
-      "impact_reason_zh": "盟立在手訂單達200億元且獲投信青睞，反映自動化與設備需求強勁。"
+      "impact_reason_zh": "2027年迎來獲利驗證期，AI延伸商機成為市場主流焦點。"
     },
     {
-      "id": "956b81ebc312e909",
-      "title": "台股擂台／挑戰者「股市御錢術」楊育華 本周選華新科、南亞 | 台股擂台 | 證券 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNWmNseTV4cDFlaVZ2cmZKY2wtSk9BWEtseXVhc2lGYWw4czJzWXZvTVk0WUpmX1RWQkxzUmJLRVZwQkFCTHBVakJyWDRFOGMxVkU1UFVDWTB5MVgz?oc=5",
+      "id": "fe57e6b1b8bcb577",
+      "title": "經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UaGJWOUd6QV9wXzE4dTBJa2lLSlZVaWpLaXJ2VnlRRC1VcThORXJNRjJPYk9uUkdqZDVYT1U3b1ZuME41UC1LeHJvdTRHQVpaSDh4dHQ0eW5oaktvRDJn0gFkQVVfeXFMUE40eXFaMTVPR3dzUVgwTFJDVHZhUGRfTUdrcWozWmN1dEJxU1J1YmU3dTkwWUczdlQ3Q3VGNUxLZVltdUlzMGI4QVdhMGdaS09uRUFnMkduNVVyVjhFTDV1WDB0Zw?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-26T23:47:26+08:00",
-      "snippet": "台股擂台／挑戰者「股市御錢術」楊育華 本周選華新科、南亞 | 台股擂台 | 證券 經濟日報",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "台股擂台賽參賽者個人選股推薦，屬短期個股操作建議。"
-    },
-    {
-      "id": "a16bedb0ac2d6f20",
-      "title": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2cUd6Q3R4d1VUOUpzVTVDSUY2anFxRGFFUFFocUhKZURIRTYtd1V2ZDN1bmdBNEthNDFDM1c4Z3JFT2ZjX2JqZDNOR0VPMUlXUWU3U0JR0gFbQVVfeXFMUEgtR0VMWG1Gc3F5Y2V6VmdvUUtYUE5SY3MtVjVLd2Y4a3JrVGk1Q213blptWFJDUjgwWFB1cVBidUdyS0FqSHhHYjlORXJuMm12NTIzbXd1Q2ZCUQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T05:30:00+08:00",
-      "snippet": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大 自由財經",
+      "published_at": "2026-12-27T11:20:00+08:00",
+      "snippet": "經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力 自由財經",
       "sentiment_score": -0.4,
       "sentiment_label": "BEARISH",
       "affected_industries": [
         "AI_SERVER"
       ],
-      "impact_reason_zh": "AI股自由現金流轉負並高度借貸，揭示AI產業潛在的資金壓力與隱憂。"
+      "impact_reason_zh": "升息逆風與告別AI獨秀使選股考驗增加，對AI族群偏向保守。"
     },
     {
-      "id": "563fb82a65ea35be",
-      "title": "台積電目標價3000元有料？資深分析師點「震盪6大避風港」 破解套牢韭菜3大迷思：不開槓桿、不重壓 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNTVp1S2hKRXJyaHFCYlFSUFBOaGVpRjBqdTRHZE1iNjFKZEVyYk00Q1FXbHpfODZrUUM0SUg4YU85c3VON1FNcXljb3lUaWVJSmtwemZXSVpUbXAtS1g0QlctZjdicGZjNkZZemd5WFJ2ZlhSY2tuRVFpSHZHampVN19lUXpnRzlNSTE3a0wyXzNrU3BQTmN4NVdveVVxU3Vnb05ZUXFyczlNald0SEsyeGJmRWVsWFppRS15bFVXUGhGWl9zUlpGVUlJYmZlTVpWSlVqX0Fub3NDMmo4Rnowdm1EX0RMRzJ4X1d2NHZOZ0ZPeEU0Y1BBUjlGQTBPdkdGZFlTRjJpdUNGZDVLUWhfY1pESVNxMjFsWkc3TVNZTG1GZEZ5NklFektpcC1YZVRpYmhSTVJRS1lyZ0xPR3JpaF9zZkJ4X3ZTaUQxLVh6czYzVEk3Q3NQMU9oUklqY3FTOFliQ0VBSXVwVmIwbXVaLXdQZEkydl9PV3c3NG15OUxHOW0yaFFYdFpkMUloUnp3T0FiWVZEbzFuSmVDSU5wLWxXdXVPZzdRRTVPNU81amRQNE5MdEpsQ09iX002TzVwVURzSkNXNHEtMWxEVWt0SlQtb0dHNEVqNlpmODJLS0w0NG4zcXlpNnExWmE5UTRkaTdGTVludU9VQzlKQzM4UQ?oc=5",
+      "id": "4f4bac7e5631e759",
+      "title": "台股封關前外資回頭了？分析師：新台幣守住「這區間」過年領紅包 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CWndNZXZEVTc5aWhKdG1XYzNWc2tuM3dCTHZpeW5ybERoT1oxTDZOQTRFX1R3NjNfblBhRUM1Q1otVDN5U2Q5dFcwQTBVdVU?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T10:26:53+08:00",
-      "snippet": "台積電目標價3000元有料？資深分析師點「震盪6大避風港」 破解套牢韭菜3大迷思：不開槓桿、不重壓 Yahoo股市",
+      "published_at": "2026-12-27T17:07:00+08:00",
+      "snippet": "台股封關前外資回頭了？分析師：新台幣守住「這區間」過年領紅包 TVBS新聞",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
-      "affected_industries": [
-        "SEMI"
-      ],
-      "impact_reason_zh": "分析師給予台積電目標價並提供避風港建議，但核心在於投資心法分享。"
+      "affected_industries": [],
+      "impact_reason_zh": "匯率區間與外資短線動向之分析，非產業結構利多。"
     },
     {
-      "id": "65c0d5cbf82e869d",
-      "title": "台積電短線震盪考驗耐心！專家點破短期難賺錢 中長線價值看俏 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeXJZQ2ZxZVlqU3lYeERJMGdlVG85Z19UVGtmNXBlaHZkaUg0el9ydXdXRzFmSHUtalpYTUNjZVV6WWdUekZQNGYydWF3RGc3T2tneC0xMHdjRnd3ZG5DS3JaZlFpazJfVE1IbFRyS3BjakJjWFR3TEYxaURXbjFjZVU3cXRPTWhFM2gzRXczOFR6dVN6SkkyQWpBUGxrbkJiQkNGN1RWT3MtQWNuUy1BNzdXMUFoZ1FFLVZuckpPWEVxVFpWN1dTX01UZ24ySkpiTnI5ZEhEWERQVUszSlpjRzdCbWx3VmwwRjFpUWtqU3M2SEdGa0IxZFRUenF3X2s2dnBRRWJ2TUhhU3JvMF9TRjJqWUtyU2hvRGhhT2hzOTh5dXBVYTliTUl4T3kxNkpiM1JMeWVveUhBVG1fdGdpbFRsZ3dtMUhEMkgyRDVtVTgzU2ZtTWlHZ0RYOFI5X2MzNmNNT2Z6TWdFQmVOZ1RzLVIyTWxIeERTOGJMVmR2X3NzRFhPaXE2ZDV6Q0FBU2g2SUV4ajBxa0pFNTZLMk9vTzhR?oc=5",
+      "id": "9fcc1fe430f1fb64",
+      "title": "台股大回檔檢視高股息ETF，大華優利高填息30全年配息達5.18元-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUnFDX3JOQUZmZlNSbFM1enFWN2h0RVBUNHJrWUJqYXY1OVJJVkZkMVFvdE4xdW9HYjlqOUhOOTM0X0ZMTkd2MzdwaUlVWE4weWpNMnl5X2wtSWlFRmNVcWhkWEtWalJmRW9PN2I4M0VYS2l0UnBLZVBwR25tUmIwdS1B?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T14:10:59+08:00",
-      "snippet": "台積電短線震盪考驗耐心！專家點破短期難賺錢 中長線價值看俏 Yahoo股市",
-      "sentiment_score": 0.4,
+      "published_at": "2026-12-27T20:07:20+08:00",
+      "snippet": "台股大回檔檢視高股息ETF，大華優利高填息30全年配息達5.18元-財經焦點情報站 CMoney投資網誌",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "高股息ETF配息表現檢視，屬基金理財範疇。"
+    },
+    {
+      "id": "4c63dd1b650c0d8f",
+      "title": "郭明錤示警「台股2大變數」恐引爆！美中AI晶片管制危機升高 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWm9BSEV4V2xiTmxvUXduVHQwRnZwV1FZN3hmNEM3TjlEcXMyVVh4ZnlWMTNkSHRQcDZtTnRfX1cyZm9XQ2Z5d1FnUQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T17:08:17+08:00",
+      "snippet": "郭明錤示警「台股2大變數」恐引爆！美中AI晶片管制危機升高 三立新聞",
+      "sentiment_score": -0.5,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "美中AI晶片管制危機升高，對半導體與AI晶片供應鏈構成利空。"
+    },
+    {
+      "id": "18bcc6817af04d24",
+      "title": "反彈機會在哪？Q4台股震盪 投信揭「歷史神數據」明年Q1上漲勝率破表 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOeUY4b2VmRmpQWGdQbllDZHZtYkJlMXhETW9TcDhWWjNzcjRQZXQ5OWtUQlBleWRmOHRxQ2NSWVdqc1JJZWc3X2xtX2I0QURkVXo2RzNSN2JQWGFNXzFJMGFNLWJ6TFhCZmR2Q1VHcWFQc2hsdnp6Y3ZfZHA2b1BCUGVsN0xlN2xaQWxKQmRUczlLeWQ5NzQ5MXg5SmdWUWJWV1FxTW9xeEpkVFdES0ZCOWo4S3JJQ290MktTazZwOE5zdmE1UVBid2tKdUtXQ010eEdlQnZpYy16X3hlM0hGSjNJOUtaZTZMSHBUUGJWd09Dd2RTd0lRc2pLRXh6Y05LNnB0UFRpQnc2S0VJUVI5NDVuT29qZzlZbUh5em40RC1KNEI2RGtGSWZlYzBEekVtVnE2RjJkbk1jX2RnZkNiS2tGUWIwOUgxdWExc0tJLUo5ZWxUb1N6b0cyUjNONzY4NkVvTGZvb0o5MkE4SVd4X25XR2dyQzAyOW01cV9fN1hYQkEzOFNCbGRIUXRSWVJrYWhyNGJn?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T19:28:12+08:00",
+      "snippet": "反彈機會在哪？Q4台股震盪 投信揭「歷史神數據」明年Q1上漲勝率破表 Yahoo新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "歷史統計數據與大盤震盪走勢預測，無特定產業指向。"
+    },
+    {
+      "id": "a1f503b2d0b7e2b1",
+      "title": "籌碼沉澱台股首季贏面大- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBROUhUd3VKU2hIUnZ5MUU3aGJMZnVkbjRVcjlhTTdMYUw5amRoNEVCRmcteHo0S242SF9tVVFYOWgtcTZNOHZ4cTl2ZU1wdWVKb1lIUkJmYU96MktRLVBn?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T03:00:00+08:00",
+      "snippet": "籌碼沉澱台股首季贏面大- 日報 工商時報",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "大盤籌碼沉澱狀況分析，屬於技術與籌碼面討論。"
+    },
+    {
+      "id": "178e73a2e8a12efc",
+      "title": "2027上半年台股有望創高「輝達迎估值修復」 達人揭3大利多 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FNi1nYjVyN0xySksyWWFvM2FLaTJ5RkZSTk5kWFU4MHJxamhlaDdnV0lkazVaVkFzX2dtRk1pVXJ3blpRNlBaTUtIUWxYU0E?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T18:01:00+08:00",
+      "snippet": "2027上半年台股有望創高「輝達迎估值修復」 達人揭3大利多 TVBS新聞",
+      "sentiment_score": 0.5,
       "sentiment_label": "BULLISH",
       "affected_industries": [
-        "SEMI"
+        "SEMI",
+        "AI_SERVER"
       ],
-      "impact_reason_zh": "專家指出台積電中長線價值看俏，確認半導體龍頭之基本面長線優勢。"
+      "impact_reason_zh": "輝達迎估值修復且達人揭露多項利多，帶動半導體與AI前景。"
+    },
+    {
+      "id": "b0cb52dc46de0bbe",
+      "title": "打入無人機防禦市場！這「資安股」單週狂飆46%穩坐第一 中華資安、精誠一齊開趴 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQN0hvWndONDE3cUZaZGpkWEFNTUJwRTlWemVPVUs0eW1yNmQ5X21Oc3h3SzNjbllDQmViMFQzTWFORTZRMTlWZzZOOFhzRlFJMmhEVUhmcTZTVmNFYnhyNVZpQmhuMDRuMEdPVlptU21TeTIzY0VOVzg0blJFSWhWbERQemdoUkpPSWhrMWZvcUQ0R0N5dDBnWnYtaGZ4cVg0VFBVb0JtSkF1OEtFNVExR2hqcTIyRTFGcFYxMThiN0lQYzU0U0xYaFhtaTUzbUptNFphTmo1RkVvdWJGcXE1ekM5ZURWWEVVemxBVVloVW0xLXJ4Zm0yQk5VLW1Da0szdlN2Z2tNa1drUlVTZThMVkFvQ2dxOEdOTFpZYVBHMkNpUU9CWU1FeGpuVU1HSlJSWVJLbE1qNHFUSHpSdTYweU16RmVBNS1QemxXRHFpNWZEbEU?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T21:00:00+08:00",
+      "snippet": "打入無人機防禦市場！這「資安股」單週狂飆46%穩坐第一 中華資安、精誠一齊開趴 Yahoo股市",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "資安股與無人機個股表現，未涵蓋指定的主流台股產業代碼。"
+    },
+    {
+      "id": "da72b9801cad1bc4",
+      "title": "金融股成三大法人棄子！狠砍8檔逾36萬張、中信金遭倒貨10萬張居冠 「這檔」同被拋2.1萬張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOamQxT1Y3cXhtVTBXcG9Gam9aRmRjOGV6ajYwbzl1NTQ1bWVyUkI5RllHM1lNTVJ2dC1zS2hJelZKb1pZUG1VVV9OQWlISndCV3cwLVRoeEhEQkNoUlNTNTNCWmZvaUw5QUZjNElRVUVDRFY1LXUzeTc2MGpvODlsRWNVZkMwaXpVZS1BMXhZVGFBejhwRXhwSjJzUVd2WVhkOERGWFpXMXh2cHFTS056Z2VUZTdDdVR0QUlNeFFUc3lWdHdrT1hCdnAxY0lTZVBveFRmazNvQy01QmlsR3p1SFdidGFWWVVVcEFoUXhCZktuOFhpTXAydkxFNmRhUnhyMFFGd1h0dkVkb1dPVXpPN1ZZU2kzNGxkUGVKVWRTUmFSbmhYb2JQdlViQ1BteWZ2czdOUm5HZGxvNWtrSWFqNmM4WmJUZ3k2dDZJVGlxWEp1SzVvdzRVRC1Ka2hFdzdsdUxvZEJMT1J0cjlkNmNYbXJQVG4yQXZaeGVKWm5BV0lsdFN6aFU1ckxuay14LWxtZHZxU2UteWZiYm5FOHMtMUloS3FLVWpoSG80c241ZGl4SkJ1M1RaYkU3M3hxZWlHbTdwRVhGM2hiOXhocmhOdGFyY3BKakE3UEladg?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T19:10:00+08:00",
+      "snippet": "金融股成三大法人棄子！狠砍8檔逾36萬張、中信金遭倒貨10萬張居冠 「這檔」同被拋2.1萬張 Yahoo股市",
+      "sentiment_score": -0.5,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "金融股遭三大法人大量棄守與提款，對金融產業短期籌碼不利。"
+    },
+    {
+      "id": "1d948749c7f85de3",
+      "title": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRndMaEl0Q1YwLUo1cDMxSjNqSkZoS2lCdTFDbF9ubTlBQXphb1ZBOG9zUTAxNUNCOE5QLTdjNUdTNWVSVUVKaEVIRQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T07:07:11+08:00",
+      "snippet": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙 三立新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "美股費半翻黑與台積電期貨短線波動之盤前預測。"
     },
     {
       "id": "4eff0695ab534663",
@@ -505,399 +475,517 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "報導封關倒數與大盤刷新紀錄之行情統計，屬總體市場動態。"
+      "impact_reason_zh": "復述大盤即將封關與指數創高紀錄，非特定產業新聞。"
     },
     {
-      "id": "0b0a16b9998094bb",
-      "title": "78萬股民必看！00406A狂掃大聯大、鴻海破萬張 「這檔」遭連9賣成唯一減碼股 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNQ0NsNUdNWHdwcENVbUNCVTJFRk5VX1pBMHUxZkZmZUc0WUh2X3R2eElMMFZFeTJjSXJ1VFlkRmw3a1pKZGRXV2FJR24xNnI3SjF4aWwtaU9RTXI2bUlVVkhWcjlTU1NrOTU5NVhMaGpwSmhKaFdYc292eUFPOUpNd0pWMVVpSEo3dkhIM0ZMY2ROZy1haXlMekZnb2cySlZ0MTdOaVRXWnFZYzFwaHJCckNkcmttTzVjQ0NpMHlBUlo3TGhhS3VXOTFWVVU2cEJQMEg2dmEweTJTX3BBellPT3NWd0hYX3p1T2JyVko4dk5xWktTTUNXZ1hTNk9DaU54WDVkLUdEU0lvRGRiQkViUVVWTWY1eUs2dXZDOHZnUmFwSEQwSmM2Y0wtaUwtdU0zcElzeUhBMlRKbEUwczdJVW0tYjdweEZ1OFVwMWNOMHZmSkwxZ0hFSERDdFEzVjVzWkdteFNkWnBVLXZzYzZINGJneHg?oc=5",
+      "id": "763dd4b038f34928",
+      "title": "台股2026年「差31點攻5萬」又吐回3萬8！一票網哭：好多冤魂 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQZWZqTzJ6eVdKRkxSSEI2RndrVUhVWXVZQWItQ3ZQM2dXVm1NcERkNVYtQ3VUVFdRRzFLQjhkdUZHMVpMMjNBYkVkTEFsRWhZVWxfbUZxX3ZQdGpsUklxYzlHNFF1eGgwcUJfWEpPZ3NGVzRmbUFUMFd5S0Z3QmpBTk5rcjBrd2VMV3ZKZ2t3Q3JNeEdOcWFnMlRhZjNnblBWQlBPMHUzT2NfTV9DWHNWMUNDOEM2OFVDVnVlMFQ1QWctUVVsQjY3cHRycVh0SlotRXZ2WEVkXzV3T3I1cWxHUHphdWhLbDFRX2RWLTJVWEl3Mk9fSmxHOFh6SUppOUlGRTFJMnlhdkNWRW5PZ1U5S2tKODBmNENTQWJ4QmMwN19Ld3Q2cmlHVHREOFA3R0JsSkRMQ0VWcFJRLXFf?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T12:46:14+08:00",
-      "snippet": "78萬股民必看！00406A狂掃大聯大、鴻海破萬張 「這檔」遭連9賣成唯一減碼股 Yahoo股市",
+      "published_at": "2026-12-27T21:39:00+08:00",
+      "snippet": "台股2026年「差31點攻5萬」又吐回3萬8！一票網哭：好多冤魂 Yahoo新聞",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "報導ETF成分股增減持明細，屬資金籌碼變動追蹤。"
+      "impact_reason_zh": "回顧年度指數高低起伏之市場情緒抒發。"
     },
     {
-      "id": "3aded60e0fb69db8",
-      "title": "台股擂台／衛冕者「低調黑馬」陳奇琛 本周看好浩鼎、慶騰 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fUDZSUUpSUmNBUjJwazBKc3h4TTZtd1ZUNXRtbWNEMXI0VkJBUjUtMkRHdWdpLS1WNXJrUnhuWkFsNVBvbTZJc2JwaW9VaXRuYUlGbHFOT3M1b1FR?oc=5",
+      "id": "e021b868b1b9dc1b",
+      "title": "台股波動牽動年節送禮預算糕餅業搶攻K型消費| 產經 - 中央社 CNA",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbVAxRkxFS29wSW9wVGM1RU1WU2tNbnl4dmljelF5UDNPcTliWXB4QmVjRFE2Tjd3TFVsMTdpUjBvRVlRYjFUZzlPN3dIMlNFM2JkMUhVNWgwZDJ3bXc?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-26T23:52:09+08:00",
-      "snippet": "台股擂台／衛冕者「低調黑馬」陳奇琛 本周看好浩鼎、慶騰 經濟日報",
+      "published_at": "2026-12-27T10:23:00+08:00",
+      "snippet": "台股波動牽動年節送禮預算糕餅業搶攻K型消費| 產經 中央社 CNA",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": "擂台賽選手個人選股推薦，屬短期競賽性質內容。"
+      "impact_reason_zh": "探討糕餅業受消費預算影響，非電子或金融主流台股產業。"
+    },
+    {
+      "id": "50c379175e9639f9",
+      "title": "台股封關倒數2027開春強檔有哪些？專家點名16檔「法人追捧股」 它買超逾4.4萬張居冠 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQbkpCcTA1Q1JEOERwRFRsZmpVRWVvNlVQR3g1RHhNUVdFV2FDc3l6VXhKXzdKUHU4aGZFalN2bE56Vi14UVJ4ZU83VElINjR3YjNOOFNnSEpGR083TG9kZDZGU3BRWEl0NjB4QVBrN25jTG1aeVZBdXNWa2lhNm0xblg3MXJYQm5hTXRLakppRVJZRGVFYjJ2Q3ZYN0p3a3M2VE03SjFEekZ2cmpSQUExZ3RFNG55bVFSTEhHNGhNYTZCMWE3S0pTVS1RamxuQWlxdXNPaVBEMXJnb3lFSFYzV1dHNGZ5a3B5Z2dRWVU3OFViM3pkLWpUT2JmeUZmTWtERzlMT2pHWGZpRHVJb0I2Y1R0enZpZnpzZFQ4R1hxMGpYNTlESFNWeTlUeFJfc0ZUc25jYUpiNDNhVEN2LVk2OVoteEswNGZUM2d5S0VNZHlaR0UyOC1pN3otYkh0SDM5b0JhNmFUeFNsQ25SV29TazdCVk83bWZwa0dXUjh3Ul9FRVhKSklKYUszS0M0bS1UczYtc2ZGbThGRUM4STZSbGt1blFjR3NIRU5RNFpLekJfY25MNDF5d1JWcnQ5bWxsTHZ5d3c3NlRHUDBNc0M4M1hLQ2FrYVE?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T17:37:49+08:00",
+      "snippet": "台股封關倒數2027開春強檔有哪些？專家點名16檔「法人追捧股」 它買超逾4.4萬張居冠 Yahoo新聞",
+      "sentiment_score": 0.4,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "AI_SERVER",
+        "SEMI"
+      ],
+      "impact_reason_zh": "專家點名法人追捧之開春強檔股，有利相關科技供應鏈。"
+    },
+    {
+      "id": "e73a2a06d4e71ec8",
+      "title": "2026年台股ETF誰最賺？績效前十名半導體ETF先占五強 檔檔漲幅逾5成 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93aV9maThHVUgtZGVOdUlCTFNuX3poZkExSzQ0ZGZqMTFvdnlyS1JqV0F3bVVYOVQzLURNQzM4Q29rTFRfQ3dzZmlvVm9zbFFGbkVNRlFfWWxGTi1qWUZB?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T03:00:00+08:00",
+      "snippet": "2026年台股ETF誰最賺？績效前十名半導體ETF先占五強 檔檔漲幅逾5成 工商時報",
+      "sentiment_score": 0.5,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "半導體ETF績效表現亮眼且漲幅逾五成，反映半導體強勢。"
+    },
+    {
+      "id": "a20df1c88c5ceccc",
+      "title": "台股封關前站回4萬？分析師：量縮震盪居多 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPbWJOMHQ3YVhzMzBSRVNEZ2VaSXhPMzVyVFJRQ0xtLWd0QVgyTS15a05nbjV6Ri1JUDk4TEx3c003X0lscjlNUE9UTktuMHl0RDFQcGZYVGNyS2Jka0Y5enJOZ2tLbjluQ0U3OWhCYmoyb29NbFM5a0pSMVI0LTNkWjZkbk9NZnJFQXBySWQwUlB6SEZCVnpSNUZCVllRUW51eUE3eHhid3EtVEVOZ00yNEx1bWozMlF1STlKODZ1SDRMRXU0Unk3em5NY2ZNUnQ5TXlXa3RrSzl6Y0lJNmFqNWNMM3VWT0hGcTlVSHZCMGV1QTZkMFBWakkxeDFQYnMzcXBRMVhoYTdzWjM1a29FaUp1a194LU9iam84RkZULXJvUFE?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T16:23:47+08:00",
+      "snippet": "台股封關前站回4萬？分析師：量縮震盪居多 Yahoo新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "分析師對封關前量縮震盪之預估，屬短線盤勢看法。"
+    },
+    {
+      "id": "e334bc6b1bdd749e",
+      "title": "暴風雨已過、太陽未出 台股35,000點築底 量縮震盪待輪動 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mYzVsRzBhZmswSFZOZHZDRjNENnA3VmZtdEVkTlhqRXdsODRPQWJuZzJ2NFAwTzNsRGkyN1N3QkVDQ2lpUFdIcGdoMlVia1ZDVU9yb1hsSkQyWGNKY3R30gFkQVVfeXFMT09qMC1JdmNBT2R0NEJOdXRqSE0zOFN1MEoyNWdKRnBZOW5seUlKM0Q1ZWhndjllUkxjVDBkbm1Bc2ZnbldnM1hSTmNGQUhlSTFvUWpvdll2NDNGdEVqQXhXYlFMOQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T11:50:00+08:00",
+      "snippet": "暴風雨已過、太陽未出 台股35,000點築底 量縮震盪待輪動 自由財經",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "大盤築底與量縮輪動之總體經濟與盤勢評論。"
+    },
+    {
+      "id": "33d0cb01d1f2cd0a",
+      "title": "台股今年累漲9076點！投信與ETF內資買盤吸收外資3.4兆元賣壓-財經焦點情報站 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT01MQ3hqcDFsWTY1ZWhvbTI2Sm1PNGp6ZzRCTEJlY3p5RnhCYThadFppMWxRNEtXUFlyNUNnZ0ZMMmNrUUdEb1pPbWU2ME8wYTk1WW5pRHRLUkZ5aWVxS3JDa3lUM0p6T0RXQ18zRUYxX3dmUXhyaHAxUXJNTmY3VU9R?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T11:07:04+08:00",
+      "snippet": "台股今年累漲9076點！投信與ETF內資買盤吸收外資3.4兆元賣壓-財經焦點情報站 CMoney投資網誌",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "內資買盤吸收外資賣壓之市場資金結構分析。"
+    },
+    {
+      "id": "1094d56bd86cf77a",
+      "title": "2330 台積電 - 🌐 明日台股盤前研判｜聖誕三天連假，國際總經多空大檢視- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83UjVUR1h1cjZHZFZuZVlkdlQzX19sYkxtQ0Y0cWwyeGZlQWlxZmVVVlVXZ04wY2pNVmZVWm12UVNTRjZVQm4wMEpMSFFITGg2c2FvMkt6ZE8?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T20:45:44+08:00",
+      "snippet": "2330 台積電 - 🌐 明日台股盤前研判｜聖誕三天連假，國際總經多空大檢視- 股市爆料同學會 CMoney",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "連假前的國際總經多空檢視與盤前研判。"
+    },
+    {
+      "id": "690aaa8e1a524bb0",
+      "title": "台股2026年最後交易週 法人：留意兩大訊號 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdEw3TFkxTGxDc2xhTk5vOXlxaHFWemdqbkJUeTh5eVJzc3FLaGZ3MU1FWmdueWVFVzBWSmV3T1VYZzA2VHp3dFZsNjRIZ1hMSFBXb2pnRENmNURsSmdjSGlCd0dJOXJIWEllNDY3OWpUWXlFMzFneHRtNDR5TFRJdDA3U2FLZTVfclNneTBIMnVnVnNzUXV2S3BaTXR0WDlyakw5STFDZlptcjhvUkZOQmNOUEh1cXpvek1xTGJFbFg2S2tZRXBfSVVCb0dybExlM1NVbjFCTVltLVh3TkZORTBYVGlFSGdoTzlmbmJEVlBGUmZ2TFBoTzViaFV4eHROZklTdnZTc3EyTERqdmh1SDhpMUlYaWpQUUc4?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T10:39:25+08:00",
+      "snippet": "台股2026年最後交易週 法人：留意兩大訊號 Yahoo新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "提醒封關前夕法人觀察訊號，屬短線操作提醒。"
+    },
+    {
+      "id": "38caab02ea7600c5",
+      "title": "十大投顧看2027台股 盤面五大族群躍主流 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MTG5qTVVhMEtjSjRTbUlwbUU3OFFNdlMydUFEMzQxQ2tJSVl0d1JHUlZ2SnRoUmwtbjJiS1hmQ2NqX3UwNnpQZGk1SHhxOHNHQ1l5cGRfQVhhUdIBX0FVX3lxTE95blREWUh5OGk0ZGRxZVNOZWh3bGxfY0V2ZnY1b2dZaG5kaWFjdVJlc0hhclpMOHVMZlVwM0RmdTQ5YkRLdTlGZDUzTXNHUVkzUG9pNy1HRm9hcjNCdUtv?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T01:43:51+08:00",
+      "snippet": "十大投顧看2027台股 盤面五大族群躍主流 經濟日報",
+      "sentiment_score": 0.5,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "AI_SERVER",
+        "SEMI"
+      ],
+      "impact_reason_zh": "十大投顧看好2027年盤面五大主流族群躍升，具結構性利多。"
+    },
+    {
+      "id": "5b95de5e8ab149ae",
+      "title": "從獲利800萬到賠300萬！「台股雲霄飛車」股民年度績效曝光 ETF族也嘆：帳面獲利剩50萬 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3TnczRkR4TGRVemxCM0Y5bnROVVRyNUtVR09GbE9lRmRFMzNPdHczOTFwR2I4Z1pDVlRQcnlwSzJMdG1tM01naHJlZw?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T21:50:00+08:00",
+      "snippet": "從獲利800萬到賠300萬！「台股雲霄飛車」股民年度績效曝光 ETF族也嘆：帳面獲利剩50萬 FTNN 新聞網",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "股民年度績效落差之散戶投資心情分享。"
+    },
+    {
+      "id": "9e10adb38120997d",
+      "title": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQY3c1cG8yemE1c0YtVVp5X2kwYzNtSGZVSFJxTXBDbGxPamF0dVh1b1B4enNjQk41bE1Ld3VLbGsyZWFSalgxM1dVN3d4S1ZUczJaMWFqamVyNGVMUUxCTVRzM25SNGFablpNckFIaHdLSEJKb21JR1lLazFlQ1BmT2p3RTVnS1lNd3NyOXRzQjY1UHFUX1dfSDB6TWgyOFI1ck1KTHN5UHYwT1psX0xTWGh6anRCWU9FYjNfRWpRWktWc2pQUGZmQmlOcHJlLWhKMVdyN296ejI4RTNRdkVEUTdHNUdWYmlQa2RlbzFvdEI5Q0dWaEtLSGF2NWxOMGF2R3hwTkNOU2dHbTljVkVGT3JZZGs5dzlYU1ZLUFN3NHhxQzllUW16R0lQSHdpempoRzhTelhNcFBzNEtOSWlucVUyNnpYS0tNODdXY292RFVkTmM?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T14:03:27+08:00",
+      "snippet": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列 Yahoo新聞",
+      "sentiment_score": 0.4,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "PCB"
+      ],
+      "impact_reason_zh": "法人點名欣興等跨年潛力股，對PCB等相關供應鏈偏多看待。"
+    },
+    {
+      "id": "794e125790d04aab",
+      "title": "外資狂敲台股704億！砸近9億掃貨「瑤池金母」奪本周買超王 與00403A共搶進7.41萬張 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ncG1pRGZ1blA4NkRDSFFaejVHM2ZOdkVDUXBSQjhBNHRYM3pybXNpSnJrT0Q4ZnZSek5tSUpPTkRHQ0k2VGw5bkNvSQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T18:30:00+08:00",
+      "snippet": "外資狂敲台股704億！砸近9億掃貨「瑤池金母」奪本周買超王 與00403A共搶進7.41萬張 FTNN 新聞網",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "外資買超個股與ETF資金流向報導。"
+    },
+    {
+      "id": "9103f036b392596f",
+      "title": "郭明錤示警台股2大未爆彈　美中AI晶片管制變數升高 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIaGVxbkxYc29UU1ZlbjFCRXU2b2hENUgydDl6WXFiaDlwRXRKV2dQM1hqdFVBVzFnNU40SU95MDNWZzh5VWRpYTV1b3BjTEdyckHSAVBBVV95cUxPNmpjb1otZl9TNlpiTTdtT3N4YkZIMzMweS0zNGxNU3RQY1A1dUtubUNDRkZfWC10VGdwSWtnZlp0OS05WHVfYUlDVHZIUFpHOA?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T15:45:00+08:00",
+      "snippet": "郭明錤示警台股2大未爆彈　美中AI晶片管制變數升高 ETtoday財經雲",
+      "sentiment_score": -0.5,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "美中AI晶片管制變數升高，對半導體與AI供應鏈投下變數。"
+    },
+    {
+      "id": "c0e1b4565eda4244",
+      "title": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xdVhtczFMbnY3U1V0RE5FczBLUWVSNHBmWVlKT1dicmRmd1pFVmdUbW1NcVpMQkNjeDdhbmtCenhESjd0WGV2NkVxNzNXYlhoaWF4eXJzRFBZUdIBX0FVX3lxTE16RWNkbmNSUkwxc3Izd2lET1NBdUQ0dHpDeW9vTVg3V25qSWhMSEdtNXpuT2VWaEdxVElLMEZ3ZlVpNC1ZaXo4TFJHZzN2QWhVVVJqbk9KMVFDLTRjU3lJ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T01:45:31+08:00",
+      "snippet": "十大投顧：台股2027年先抑後揚 樂觀情境衝6萬點 經濟日報",
+      "sentiment_score": 0.5,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "十大投顧樂觀看待2027年行情並預期衝高，有利整體科技主軸。"
+    },
+    {
+      "id": "d7321ecddc3fba8c",
+      "title": "2026-12-27 財經重點整理：外資賣3.4兆台股年漲9,076點、金價13年最慘、跨年重磅週 - vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrbTgtRVd5WlpUQU83NlI0OHBFSG1BaGpITzAycndEOVhBWUtZeGZsQi1mLWlzeVRKYTJhYm1sOWxqX0xaaXJZTzhHeURhX0dlUzZuZ240cjFSb0p3MEHSAWNBVV95cUxQejFxOEZyNWpkbU94cEJaU1lPNC1hSGFMcEdyYVFZZVVCSTAzNGRCRXVKanVHY0lyenMxNVBKMGVnSE1pVjI5eHRpZUhON2lTWGtHdlIxbWp2VXM5M0l5VTNLTFU?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T17:15:06+08:00",
+      "snippet": "2026-12-27 財經重點整理：外資賣3.4兆台股年漲9,076點、金價13年最慘、跨年重磅週 vocus",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "財經重點新聞彙整與跨年重磅週展望。"
+    },
+    {
+      "id": "43c69bcf44e6cdb6",
+      "title": "00919新兵爆發！「這檔」被列新成分股獲投信青睞…股價突破94元登量價王 盟立在手訂單200億元衝刺 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOcE50aWl2ZGVLakVSek5MdVktMzdzN1drNXBnRW9OREIwd1VFUV90SFRDc1U3SHg4b01BTkw5cFAxZTlPVmlhblYwRlBZU2Z4YWNhU3FuaG1WbGFoVW44ekd5QmNCaHhxVThLTnJPaW1TVVg0Wlh0a3U0TjNPN1dFUEVoX2k3cU5ZN2hZRmtFTlZjTGk5RHdfVHhULTZ6blYwUmpjaDJEZV9zTEgxMWxEaDJMbDBCNXRrNmJWdmdXOWozakFQcS1GTk9OMEZTNmhKSk1kWnVqOU9ITXZRRVU3Nm5WMkt4dWRDWHlnc1E1a0RiQ1hGVkhiVGJ1YXI0MUNVdGtfbkV3TExqYXpRX1hlQXJJbUNPUDR4Sms3ejFHdjBrdVdQS1Nfam9ERlRFaTFyRjZ6LXBmMlBwWWFEckhuVWMtTDBRLUdMQ1Q5Qlh3SWhLWnhvWkFZTkdzanhBOVJtX0dGaDlxTEg3XzJQM1ZabWdXNHdxREIwakhjbFZ6Vm1HdjdQMlE0REdrcTlJeWtIWmNWWERtNmtVbVdpT2RkdU5CclhhNktzRnROZUp3YzhNdGZEc2plXzBNQmNrYVFOeVdMTGFPNEhYakpfdDdMaGl4c29YLXIybkgtX0JLQU5EZlZONW5VcUJ2a1RyYTk1dXVzd3JldWNUUlc3Ylc2bno1cHFKUTk2ZWRJdUxuYmx5WXFiSGRWSER2RlRSQQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T09:14:01+08:00",
+      "snippet": "00919新兵爆發！「這檔」被列新成分股獲投信青睞…股價突破94元登量價王 盟立在手訂單200億元衝刺 Yahoo股市",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "ETF成分股調整與個別自動化設備廠訂單消息，非全面性產業利多。"
+    },
+    {
+      "id": "96dc890f32fa7d4e",
+      "title": "樂看營收衝破300億元大關！「這檔塑料黑馬股」前三季ESP飆9.84元衝破2024、2025年全年法人喊旺 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQZ0lwMlhUQWg2WDR0UUwtWHhaSTBCdGJ5MVducVljZzdMREEzSDRPY1dMaEFPemhIWDRQVmh4cTNiaXllY25FUllBcElOam5xN3cwY09mNXBvOTRPZElPWng5dWdEd1VaZTBPbzJxSXZ6RFc1d2s5bDRFYUtoQjJwUU1vXzgwOHJFM0d4Rk01WUVxQzZVZ0RXaEtiR0ZFZXFtUUFic3NWLXFJS2JWNkRRNmFnYmttMHVWZ0QwMjFpMGhhZWZzTGZNRkFPN2dyd1ljYUVFdkltVS1jLTdaUmh3M2FyQVBGbFhuSDdlOGI1ZnRiSm9tdEVZRWJjRFBDQTRycTJNaVJXMGpDZnRyaWhldGo3dEdkUGk5cnZzV0pkVTI4S2JVb1lway0ya2ZlaWpCWFMyYUFwa1F3TEhqM1Ffdmg1OWhCb2RDZ2NMM1ptTzFMQ0J3Z1AtZVZ1RDcwRVlMbmd3T0NVS2pTVmtRZXhEdmZDTDk4RExrT0xheWIzNzZBLURWTTBrMXc1cTM3RkpJTUpQdmVfYWRPTl9kNGgyRVQxLXhWOFhLVm82VzZsR0NvdUl0ZnJyT0tIcw?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T17:55:00+08:00",
+      "snippet": "樂看營收衝破300億元大關！「這檔塑料黑馬股」前三季ESP飆9.84元衝破2024、2025年全年法人喊旺 Yahoo股市",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "個股營收與財報表現，非全面性產業結構利多。"
+    },
+    {
+      "id": "3c681ee029268b67",
+      "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期AI延伸商機、高息防禦成焦點- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rQzRGamxBY3oxY2FCcXp5X2h2aHloMENINzhjN2ZoTE1fWDV3ZEdtUXJkN2YwMVhjY2l5Ul9Ga3p1WmVEbWRoeWMzRFk1d1JZVXdYd3ZqRXk?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T18:37:31+08:00",
+      "snippet": "台股重返3萬8後停看聽！2027年迎獲利驗證期AI延伸商機、高息防禦成焦點- 股市爆料同學會 CMoney",
+      "sentiment_score": 0.3,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "提及AI延伸商機，但屬於大盤總體看法與獲利驗證期探討。"
+    },
+    {
+      "id": "9fcc72c7f2c8d738",
+      "title": "台積電2027還會漲？陳重銘看好「衝3字頭」有機會 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPMENpMXRycTRVcXJuREtpYzZFQmdES3Q1d2JrSjZ4YVJxN0xjZVJoYXpMZXN6WENYNWdfcmRQQy1KdHNhQVdockhjd2licW1CNUVIN1VaY09jN0pIZ2dPUGt6cEN0bG94LTlMSm1QUlUxZHk4Q3BaOWkzMExjTDlReUdfYVRkaDhVWEswQm9tNi1BT1VCTkx2VTMxQlV2dXpodVBtejl3ZkJlNDJxYW5NbGs5Y2FINTZJZnA2TU51V2wzczcyRFRhTFBvZWRRVy15bDhreFFWM3FXaXE3UzkyMjlqay01cXJqRjJRMHZ1RjNUXzRQMXdkMnlWZlNZRGV5dHFDMXpmN2xoSlVsdVNjM2VDX0NsMVlIb1VPLVZFaHMyb0dtM0R0VlJoNGI3V2RHdkE?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T17:39:52+08:00",
+      "snippet": "台積電2027還會漲？陳重銘看好「衝3字頭」有機會 Yahoo股市",
+      "sentiment_score": 0.5,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "達人看好台積電長線目標價，對整體半導體產業具正向激勵。"
+    },
+    {
+      "id": "a16bedb0ac2d6f20",
+      "title": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2cUd6Q3R4d1VUOUpzVTVDSUY2anFxRGFFUFFocUhKZURIRTYtd1V2ZDN1bmdBNEthNDFDM1c4Z3JFT2ZjX2JqZDNOR0VPMUlXUWU3U0JR0gFbQVVfeXFMUEgtR0VMWG1Gc3F5Y2V6VmdvUUtYUE5SY3MtVjVLd2Y4a3JrVGk1Q213blptWFJDUjgwWFB1cVBidUdyS0FqSHhHYjlORXJuMm12NTIzbXd1Q2ZCUQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T05:30:00+08:00",
+      "snippet": "AI錢荒》自由現金流轉負 台股逾30檔AI股借很大也賺很大 自由財經",
+      "sentiment_score": -0.3,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "探討AI產業現金流與融資狀況，屬於財務結構風險觀察。"
+    },
+    {
+      "id": "b48c755d521b17aa",
+      "title": "2330 台積電 - 【下週台股三個重點】多頭還沒強力表態，留意這3件事- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSFVzN1dsVGIzMmMtUlJrSlJtaHMtaWFpRmtQOWdZdi1KYjh4QS1DZXVSY0hHRHNVZjZyWGRvbzA4dzRubGl4QUZFTDRyYk91Q21ENExEQkE?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T19:00:09+08:00",
+      "snippet": "2330 台積電 - 【下週台股三個重點】多頭還沒強力表態，留意這3件事- 股市爆料同學會 CMoney",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "台股盤勢短線觀點與重點整理，無特定產業結構影響。"
+    },
+    {
+      "id": "65c0d5cbf82e869d",
+      "title": "台積電短線震盪考驗耐心！專家點破短期難賺錢 中長線價值看俏 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQeXJZQ2ZxZVlqU3lYeERJMGdlVG85Z19UVGtmNXBlaHZkaUg0el9ydXdXRzFmSHUtalpYTUNjZVV6WWdUekZQNGYydWF3RGc3T2tneC0xMHdjRnd3ZG5DS3JaZlFpazJfVE1IbFRyS3BjakJjWFR3TEYxaURXbjFjZVU3cXRPTWhFM2gzRXczOFR6dVN6SkkyQWpBUGxrbkJiQkNGN1RWT3MtQWNuUy1BNzdXMUFoZ1FFLVZuckpPWEVxVFpWN1dTX01UZ24ySkpiTnI5ZEhEWERQVUszSlpjRzdCbWx3VmwwRjFpUWtqU3M2SEdGa0IxZFRUenF3X2s2dnBRRWJ2TUhhU3JvMF9TRjJqWUtyU2hvRGhhT2hzOTh5dXBVYTliTUl4T3kxNkpiM1JMeWVveUhBVG1fdGdpbFRsZ3dtMUhEMkgyRDVtVTgzU2ZtTWlHZ0RYOFI5X2MzNmNNT2Z6TWdFQmVOZ1RzLVIyTWxIeERTOGJMVmR2X3NzRFhPaXE2ZDV6Q0FBU2g2SUV4ajBxa0pFNTZLMk9vTzhR?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T14:30:30+08:00",
+      "snippet": "台積電短線震盪考驗耐心！專家點破短期難賺錢 中長線價值看俏 Yahoo股市",
+      "sentiment_score": 0.3,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "台積電短線震盪但中長線價值看俏，對半導體產業偏向溫和正面。"
+    },
+    {
+      "id": "37e2a2288bae95f3",
+      "title": "00981A跌破2字頭還能抱？達人曝操作心法 揭規模暴增「3隱憂」與0050八成像 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPWG92V0QyRWFsLUdZaHNRZEVPcjdTUjlDTVVMbnN1Y18za2w3bTcyUlN3UC1ndlE5X2Z5QWYwSzlrdU85R3NfTllGTkFlWFRVYTY1djUzUmdVaTlsS2F1NEZMYko4YXp1VHQ2VGk5QUxnZVFVb0gxMXJqMUd1dHVrUmJERXV5UklQZDF4ZlVseDZpTk5lNWlHWlFFQWM1Sl80WUJ3aWg0NUdMcXUwSkZDQkptcDVHWjkxeEhWMldnTGZSMm9Ud0Q3UVo3V1RyTjk4ekpJVnhvajBpN0ZOakJ0VWZhTXh0V1cySU5DN0JtSU95WE9uZ1RFOUVvRnJtRTB6YzYycVl4OFdZeThDMzhCM3BnYVRkckVoVlc5ZjFiMHBXTndyTHVKQ1FURjV5ZXk2azZweTZ6MENRVTIzeElDVV9teUJwbjJJa0VIYUJhT25vajZmbU1pZzgzWlFWX0U3bXdzek1udjhHZGM4WDIzZ2JMaTNtQXNnQjJ0Y3MwdDZjYkE1ZERjQlJ6dVJBLTJSLVlBeDc2WE8xSGp1?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T16:30:00+08:00",
+      "snippet": "00981A跌破2字頭還能抱？達人曝操作心法 揭規模暴增「3隱憂」與0050八成像 Yahoo股市",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "ETF基金操作心法與規模隱憂探討，不影響實體產業。"
+    },
+    {
+      "id": "58256092fad376a9",
+      "title": "TWA00 加權指數- 大盤12月中低點以來台股科技高息型ETF 表現奮起- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0cXItMGJhVGpud0tLUnBNMXd3M0dOd1lSd01wdUh2dUV3eUdDQUg3Q2VKY21IN25BdUgyekpIOEV0NzlVTGFWXzBhcFNraExYTklJY2o0bkI?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T16:04:56+08:00",
+      "snippet": "TWA00 加權指數- 大盤12月中低點以來台股科技高息型ETF 表現奮起- 股市爆料同學會 CMoney",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "描述科技高息ETF表現，屬於金融商品市場現象。"
+    },
+    {
+      "id": "aa9925a2e575aa16",
+      "title": "台股注意！美出口管制法案將升級 郭明錤曝明年1月新變數 - 東森新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zNi1yb25FeHhsR1hBenA0VnltVjhRSzhBMjh4SjQ0MWxWa3M3T25SUHNjQUpwYnpMTmNXVnEwaXNjeGRkMjNHdDdtdWNfR1QtYllvZDlhcw?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T21:34:00+08:00",
+      "snippet": "台股注意！美出口管制法案將升級 郭明錤曝明年1月新變數 東森新聞",
+      "sentiment_score": -0.6,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。"
+    },
+    {
+      "id": "7535383f8e252268",
+      "title": "台股小過平安夜但量萎縮 明開盤前3風險 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVDIwNVdPLXd3dGpMOFlJRGZ5SlotazJxU0U5R0pxYkJkX3NBMGV2YTNEVUhTTmpjRkdnZzFoYk9BR0QydFdxRlZxcF95RmxoQzNFOTQzcW9pejJQSm5pZnFIUzlDZWdWZ0Rfc2dxdzkzLWFCcHNHVFJoVmxzZTZMSUtzNk9yRlpRc0tCT0FoTGtjWS1YcWtGTkc1c1Jtb2lUeXI2TkVqQWZZaXRYbTYtZkFkZGF3bHhWUG93NFduVjREWHlxZFpmQ0NWVklMWEQ1T3pVbVVrOEZReWpONnFFMThQS0VhX1V4OTNhVnRrMHotODd1WmoxUTFKY245eW5VdVVzRlZ4a2Rfc2FSRzN0WEdHa0huSFBlblhjcXBtN25oZw?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T22:05:00+08:00",
+      "snippet": "台股小過平安夜但量萎縮 明開盤前3風險 Yahoo新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "盤前風險提示與量縮觀察，屬總體市場短線雜訊。"
+    },
+    {
+      "id": "cdd73fa2782476bd",
+      "title": "美國擴大AI晶片管制法案 郭明錤示警台股2大未爆彈 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNUVUxVU1SVWdYdVZtRkdSZE1HV19OWjhTOTVVSXF5OHZnUUllVFRZMlhIaV9YVHlDTkYzVF9nS2U5UWtVYkYwS1Zqc1pzb250RV9RZ1hCR2ZBbFJmUE9FS1hsLWhTbmhEbXU5OWptWndvU2RpY2NsSV9YVWJudzNVUVpYQ1RxY05ZSG11T1BoOHE5VDljMmYyUGk0Q2U3djgtSkdySFdNNkdtRHFNand3bnZUeTBrRktlelExY1kwOWEzQV9oZlRSYmUtRjlTZ1dlWmJGVF8xUWMtc016UHRfbmo1UnJZcjlrRjcyMzdTajNWbEd3YkJCZU1VamhYRk96dVdsSGFEU1JtRFZzUmpRUXo0ODc1LWhBVk5FREZTZk9sVWI3bFZ2aHl4VHFueGhGWUNNYUdOUVRnM2NpMTFGM0owaUFhNlZLclhVaG96TUtHdlNU?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T21:47:46+08:00",
+      "snippet": "美國擴大AI晶片管制法案 郭明錤示警台股2大未爆彈 Yahoo新聞",
+      "sentiment_score": -0.6,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "美國擴大AI晶片管制，對半導體與AI伺服器產業帶來不確定性與利空。"
+    },
+    {
+      "id": "f51e306d1be8267d",
+      "title": "主動式ETF被套牢怎麼辦？分析師勸「別再加碼攤平」 揭年輕操盤手致命傷 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOaWlKcEx6dTlGS1J3czBycklKS2d0MzZOaXNnZDN0T0RjdFRQY3Jka0hueTRqYmhvckR4RU00Z2QybkUtZjBfeV9HMGt2cnBPcUVJVkYzb1R0X2pzWFdnLS1tbDg4dzVHNDlXSDVlMFlEQk9nbXhxRHBoU09DSjdsNUM0RWFBc0VwQUpTRW5EbU5UeDd5Rzh1UExvN3BrVzRGUW9ac0lqS1hOcmpfQWx5d2lWMEpsSEZia2xpcDlOakE2SFlaSjFtdE1aWjdBTXhCYUZLS2RZazRxS2hhRVVqajMyakVxeVMzdE91c2gzaUJIZm03MlFNNTU2aTlsTWNndWF4a05tcXdtcWVadDlIWk5uTWVGNUUwa3lfZ0IxVjBlSW1DZ1ZFT2o4bDRPNU5sQ1ZvbXJHVjBQVlNTYjdDRjZ4eHUxelFzc0JYUThncm8wbEFLVk4yN3AwMmZlQXFJTmFOZ2J1OXVkU0NmR2ptTExKTGFZeDJxRkU3R3RhUWE5RGpGb1VQejE5Y05OZjJiR21kTXdJV0cyVzlOQ2RHQnk0WHRNbTBveXNDcVVtN1diSjA?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T22:00:00+08:00",
+      "snippet": "主動式ETF被套牢怎麼辦？分析師勸「別再加碼攤平」 揭年輕操盤手致命傷 Yahoo股市",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "ETF投資心態與操盤手建議，無關產業基本面。"
+    },
+    {
+      "id": "78df4d85c7a09deb",
+      "title": "科技股已經連噴3年！專家示警「1情況未達成」恐迎AI泡沫 1黑馬題材將取代智慧手機 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNWnoxeUd6Z3VVbDFxX0Z2TGNLYjdEdEotN3JLeHZEZjdjWVIzaE5CODkwU2hlZjk5YW1fR2FtWXdkcWQyVHZSVWZQYU81Y3FhTVQ1TmJSeDhDaUlpd3dLT1RFZlFOUG41MDY4RlBHLXd1TklIR0lzdkxoZUQyNWNYV3k3emJJT1hwcnZhTTEzZkhTNXNNSmExa2hjRTZWb0ZvbkZ1WWUxZUt3RzY4c0NyOFYtTUlWbGF2Q3IyYU44SHplYkFuT0xTcXIxT1gxazAxLWE1OU5uUmFLcmtpWEFvYm5na3BLUjBZNUdIc3lYWW1sV2pMOFhrVHIyTUtvRW85WENraUlOdTVzZG9VU0tHSEFIMmhCTVZURXNOTGdQN3kta1NNbmJIZHFqbWlyUjhUeXlrdVYtbktucFNuRkVybTZ6OFhvbjlXSEpoeXJqSGNkVEFSTkZMUFJXNTVqelhoUW5fdk1ZSGhWMWhvS05JaUtVMEJDSFE1QnhNS01pWU40RnRUMzgzUkdGVDFVOEFQSkxRVHpUT0x5ZUUxY05qNnc0S09LZkFwb3dxRWJ0V1NzUHNhWG9kMHlBbjhBeUZ5QnJIbjVGWlNrelFNNjRLcFJWTGNmeV81dWJvRTUxZGpkb2ktY0tF?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T13:51:34+08:00",
+      "snippet": "科技股已經連噴3年！專家示警「1情況未達成」恐迎AI泡沫 1黑馬題材將取代智慧手機 Yahoo股市",
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "專家示警科技股若未達標恐迎AI泡沫，對科技硬體產業偏向保守。"
+    },
+    {
+      "id": "07c0826745292dbe",
+      "title": "TWA00 加權指數- 台股封關周拚收復月線法人示警三大變數、估高低差達5000點 - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JS3U4cUwxNVdpeGJLVEV2aDg0NmxEVUZmNDRWQjNLUWZId2w1bEdLOGhwOW41MENtbGIzT0lwamRKNlhCVUowLXdwbnZDV2VpUDNuT29uSlA?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T18:08:18+08:00",
+      "snippet": "TWA00 加權指數- 台股封關周拚收復月線法人示警三大變數、估高低差達5000點 - 股市爆料同學會 CMoney",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "封關周法人變數與大盤點數預估，屬於總體市場預測。"
+    },
+    {
+      "id": "563fb82a65ea35be",
+      "title": "台積電目標價3000元有料？資深分析師點「震盪6大避風港」 破解套牢韭菜3大迷思：不開槓桿、不重壓 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxNTVp1S2hKRXJyaHFCYlFSUFBOaGVpRjBqdTRHZE1iNjFKZEVyYk00Q1FXbHpfODZrUUM0SUg4YU85c3VON1FNcXljb3lUaWVJSmtwemZXSVpUbXAtS1g0QlctZjdicGZjNkZZemd5WFJ2ZlhSY2tuRVFpSHZHampVN19lUXpnRzlNSTE3a0wyXzNrU3BQTmN4NVdveVVxU3Vnb05ZUXFyczlNald0SEsyeGJmRWVsWFppRS15bFVXUGhGWl9zUlpGVUlJYmZlTVpWSlVqX0Fub3NDMmo4Rnowdm1EX0RMRzJ4X1d2NHZOZ0ZPeEU0Y1BBUjlGQTBPdkdGZFlTRjJpdUNGZDVLUWhfY1pESVNxMjFsWkc3TVNZTG1GZEZ5NklFektpcC1YZVRpYmhSTVJRS1lyZ0xPR3JpaF9zZkJ4X3ZTaUQxLVh6czYzVEk3Q3NQMU9oUklqY3FTOFliQ0VBSXVwVmIwbXVaLXdQZEkydl9PV3c3NG15OUxHOW0yaFFYdFpkMUloUnp3T0FiWVZEbzFuSmVDSU5wLWxXdXVPZzdRRTVPNU81amRQNE5MdEpsQ09iX002TzVwVURzSkNXNHEtMWxEVWt0SlQtb0dHNEVqNlpmODJLS0w0NG4zcXlpNnExWmE5UTRkaTdGTVludU9VQzlKQzM4UQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T10:27:20+08:00",
+      "snippet": "台積電目標價3000元有料？資深分析師點「震盪6大避風港」 破解套牢韭菜3大迷思：不開槓桿、不重壓 Yahoo股市",
+      "sentiment_score": 0.3,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "分析師提及台積電目標價與避風港策略，對半導體具支撐信心。"
+    },
+    {
+      "id": "276e4043e2457d9d",
+      "title": "謝晨彥︱台股力守38K 量能成關鍵- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nZmFXcGFqdkloa2JFWnlzemFEejN6ZEhOTHdDYWNmaTNVMjlzek5pMkpldDlPaTFjcDc3RS1TSDNIRGxpTzN3aS1UQVFCY0lNbVdFb3ZxT3JhMkhReFRR?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T03:00:00+08:00",
+      "snippet": "謝晨彥︱台股力守38K 量能成關鍵- 日報 工商時報",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "台股指數量能與支撐點位分析，屬技術面與盤勢解讀。"
+    },
+    {
+      "id": "23fa907b8f147ce4",
+      "title": "郭明錤示警台股2大未爆彈美中AI晶片管制變數升高- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvSmRwamJzTFVPU0ZTQ2NpdUZoWGNONmM0ZUJSQnhEa01oeHJXcTB1X3hjMXM5UDYwT3loS05BcUhDT1VJS0RMd3Z2X2V3cmQ3dy1VSXhnLTI?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T18:31:45+08:00",
+      "snippet": "郭明錤示警台股2大未爆彈美中AI晶片管制變數升高- 股市爆料同學會 CMoney",
+      "sentiment_score": -0.6,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "SEMI",
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "美中AI晶片管制變數升高，對半導體與AI伺服器產業不利。"
+    },
+    {
+      "id": "e60836215c32c02c",
+      "title": "外資大賣該退場嗎？鉅亨買基金：長線看企業獲利 定期定額別急著停扣 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jYUJPMmtneTlIVVVRUkdHYjRrRU02TkxLVzBXOUdfM190ck1BQ295WS0wZWc3UzM0cWd5dnNBT0FTeWxrYVQ5dXk4VnNNM3JNLWhsMW9WSlFLZ9IBX0FVX3lxTE1mU3RBRmE1Y1FtZ1dSczRDLVo1aDFtX1JqZXVHQ3pEYl8zRHo3V2VoYnhQRGU4NWotMjE2Y2lIZFpBUkhCM2pOeUt5OVZUSTJ5UFRoeGZhTDN4M1dQMkJR?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T17:02:48+08:00",
+      "snippet": "外資大賣該退場嗎？鉅亨買基金：長線看企業獲利 定期定額別急著停扣 經濟日報",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "基金投資建議與定期定額扣款心法，無特定產業影響。"
+    },
+    {
+      "id": "658c92f76824dcf8",
+      "title": "台股本周開盤挫勒等？ 分析師：「V轉」上看4萬2大關 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQ0RscWVWMWV2ekF3UWhwanpiWFhvdGpjZkRLQnJIWVFKeHFuQ1VJdzNLSXo5Q1FtTmZ2Y0hBbW9UaVRfWHpFNldqQ0hQU0wza1dEVHFlY3lYUkkweXRDUkFqT3pmQ2FJRkRwTHJkOGhaU29JeWxDMWx5WEt2N1ZjcElMTngtaGxEbVhUOU9WQjd0Uk9hLUxfRGNuRlVuN19fUy1Nc0Ntbl9lUGhaUDB6NEN1UXBpV21rYzBXQmllbFBhOXBuNVVScFhjMnRaVU1Tb3pSd3hhczFrSEFmNmEwWHpheFVld1VLQVR4emc0S3FXWnhzSkZmOGdnN3RtWHhTeGdQaFItRS05ZEEtczA3LU1uS21jc0lkcFp1WHVjRm94YURNN1B1azZuVE85SUZiZ0Ew?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T13:13:46+08:00",
+      "snippet": "台股本周開盤挫勒等？ 分析師：「V轉」上看4萬2大關 Yahoo新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "分析師對大盤走勢預測與短線情緒，無關產業結構。"
+    },
+    {
+      "id": "03d67c30ce3e9d1a",
+      "title": "台股震盪AI伺服器照漲！新平台放量、長單鎖定產能 法人點名「鴻海、廣達」基本面有撐 - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkeFZUR19Kd2g4cHNycUFvaFNhSENxdnJkbmRaQ3BxZEtfb09SV01lM0FXbUh4VWhHMWthTmExeDVoNm1zMmdrVnJlUQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T15:55:00+08:00",
+      "snippet": "台股震盪AI伺服器照漲！新平台放量、長單鎖定產能 法人點名「鴻海、廣達」基本面有撐 FTNN 新聞網",
+      "sentiment_score": 0.6,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "新平台放量與長單鎖定產能，對AI伺服器供應鏈基本面形成實質利多。"
+    },
+    {
+      "id": "6f14f211d46bd2a4",
+      "title": "股東最多的20檔台股你有嘛？台積電339萬人全台居冠 - Newtalk新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qSnVzMHFMa1NuaFNzMFdLSnN3N1ZTR1U3RWhBYmNhZW51UzMxd2F1T2xOUlEyb2lXQkY2dmxsWFQ5YjJNeXBhS0ppam02WlRfWTIyMVZmNDgtSjQ?oc=5",
+      "source": "Google News - 台股",
+      "published_at": "2026-12-27T11:48:22+08:00",
+      "snippet": "股東最多的20檔台股你有嘛？台積電339萬人全台居冠 Newtalk新聞",
+      "sentiment_score": 0.0,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [],
+      "impact_reason_zh": "統計股東人數排行，屬市場統計數據。"
     },
     {
       "id": "d80ffba8eefba3d1",
       "title": "股價2週飆破30%！「機器人股」11月營收再寫新高 半導體訂單看到明年H2 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQOWF3bU9wRjl4VTRlVlZ0WnNScmlJUVgwb0o2UGZFaHFxcUQ0ZGRGdERVbV9pdUN2S3BmcDRlTmwtNzlKalBOMDAtT21MaGFZWHMtSUNvT01XU2dsXzFvTm1xblVjTHlERDZxSmdkRjNTVUcta04zd3MzUGhUVHBVMEVGblM0OU9NbXdsQnFIVy1fTkJmRUk2a2hMM01heS1iamNzcklneTI0ajdMMVFxVnF4bVQzZnk1MzY0TEpVU09hd2R4SXQ0U1N6ekJDNS1HbzVKUHNpMGx0SUdJSG1naFJKYVBmYV9Oc3g0UWF3OUpDakRuUGZHNkVjbHVZNHcyVHA0bFVKcTV0NFU5T1RpNVlJanRRT0t1YTlCYTR4eUM1VUJfaVJqd0NNQzV2azRIS3VheVl5MjU2ZWZRaGtpRndjNHRXZFNPZ3VTV0VCN2lVckp0VkRPaXU1X082eG1zcmU2WGZ6ZmF0bHRJbDFGZXhHQ1ViZ2NVQ00xT2ZCUkRzZW10bGZIcWFrRXZQRW84UExINw?oc=5",
       "source": "Google News - 台股",
-      "published_at": "2026-12-27T10:27:06+08:00",
+      "published_at": "2026-12-27T10:28:04+08:00",
       "snippet": "股價2週飆破30%！「機器人股」11月營收再寫新高 半導體訂單看到明年H2 Yahoo股市",
-      "sentiment_score": 0.5,
+      "sentiment_score": 0.6,
       "sentiment_label": "BULLISH",
       "affected_industries": [
         "SEMI"
       ],
-      "impact_reason_zh": "機器人股營收創高且半導體訂單看至明年下半年，印證半導體設備與周邊需求熱絡。"
-    },
-    {
-      "id": "2f60b26634082698",
-      "title": "艾大定期定額週記｜台股四天上沖下洗2,000點、VT卻漲1.81%：只押一邊的你，還好嗎？ - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XNE5haG42MWszRXR5aVo0TnhfTGhYLWt2STV3TTdyREpHVGM4QXNhT2UzRDhDLUJlVDNOMmhHaU1OT3FRdVJDVjZ2R2tzRGdvc0dFU3FCNzBRYkFERmfSAWNBVV95cUxNWlNPZFoyR0ZJeVpwS0Rvbzd6dDJVempkdVhESWVKVXhpU2I0X0twWHg0Y3lONWVoZkEtNmR5TXQxcncwWlpuN050OFhVWFVTY0JyMlo1TU9DQktGR0RHSlc1NGM?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T08:59:33+08:00",
-      "snippet": "艾大定期定額週記｜台股四天上沖下洗2,000點、VT卻漲1.81%：只押一邊的你，還好嗎？ vocus.cc",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "投資專欄定期定額心得分享，屬於個人理財心得。"
-    },
-    {
-      "id": "520989104127f48f",
-      "title": "EPS上看13.7元！「AI液冷概念股」今年獲利預期大增6成 非車用營收破50%毛利率走強 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNeUN5V2RVZlpZOGM3QUZrVTIzNWlJa1ZPME1ITzNkYklUdExHTTNEWXdneGpHYzdQb2otMDlQSTFFVGJKQkZIa1l1NzVYdmt6c185NTJwM2REa3piRUhndVFqc0hoT0VKMGF6cW9rYmxEelV1aTdNWGRNdkV6UHd4OXVlU2U5cmZHbC1BWGNyMmtfVUxOSDdfLThTWUMyOW1wNWtmUHpDNktSa2d2Tkp2M0M4V2NIaDh4dXNWOE13UXVqTlhqV3lEaWJCcGI2c0RRMXNuZE9KaEkwLWdWbEYyTEpuMGt4UFhEN2ZYWVc2VzdyU0xMZ3F2a3Z6cTJxSkloVlNCcUhPTER0RXNTWE1sdGxvdHE3TXduMUxQOV9RZGliMnJQY2RQN3BPcmNCX0I1Z3NmZGdzbktYaEJjM1dMakpmc0p4V1p0c1ZDakkzSFdrbnJraS1uMkxuZEhtVHdXM05taXgtdnE0S0FiTmtBUWdoUzhLeUpuWnRmdjM4d0Vtcm8?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:08:11+08:00",
-      "snippet": "EPS上看13.7元！「AI液冷概念股」今年獲利預期大增6成 非車用營收破50%毛利率走強 Yahoo股市",
-      "sentiment_score": 0.5,
-      "sentiment_label": "BULLISH",
-      "affected_industries": [
-        "AI_SERVER"
-      ],
-      "impact_reason_zh": "AI液冷概念股獲利預期大增6成且毛利率走強，直接受惠於AI伺服器散熱需求爆發。"
-    },
-    {
-      "id": "07b6c7f233aeee6b",
-      "title": "2027台股風向球 台積電法說預計1／14登場 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNclZQSEVELUdXcXJuZU9HeGRmc0k1S1dlM3lZc0RWX2xNRDZZWWhlUW9wT0kxby16MEV3ZlhvQmR4bTBBN3N6d0U2ajd1Y2FJSGh0Q3c2T3ZUOHlUUzBfc29KN2JfUk9PMXhETGdXZTU1NTdhc1BBcTFsS1RkVEVFQUNsZFpKNHVoOUpmV09GMVQyZmxIQ0IycTlMeXVoSmY4Tjl5a1ZGcDFoMXo1MkptZlZORzJHTENlaDJnV0xhWGNKSllURm9uWTdNS1pPVHlCNDY2WXVmb2sxWFVYZndIVU5pcEYzTDl4U1BwckE1d0FKZG95WmFMcXNUdkFYamRDSzNOMWZIZw?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T10:09:52+08:00",
-      "snippet": "2027台股風向球 台積電法說預計1／14登場 Yahoo新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [
-        "SEMI"
-      ],
-      "impact_reason_zh": "預告台積電法說會即將登場，屬行事曆與事件預告性質。"
-    },
-    {
-      "id": "6958d928a34126f1",
-      "title": "流感升溫點火題材股！財經專家燒到39度看盤驚呆 曝「這4檔」已嗨翻 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNQ3ljVkxjVHVLVlp0TnZsUkxWdmRUbFN5X3BLSlU3YWVYNEhtMFBOM3JvMWdJdEdYSkJCZW9Pa1M1THhPQ0hIUm9fUTJqY3NPRnBSYVR5d2JEdFA3NHZpYzZLX0hnbGRMYzNURkFKd29QRVpHZlB6NHJEcjBJRGI5emdMXzZsSFFDbmZmcUpfcU9HeXgzd1JvSWtLbGpmU2x6bTNGOEkxMGZRYnBJdjBpNW52dXJTWnREaUFlQ0xURXRlZVZiYzlNR2FEUjZUQWhtUlJRek1RdTZ6YkUwU1ltaFRlMElFZTF2VXJndjFudFdCZ3RHVmFJTDNDbFdtODlBWk5PemRXaHZPNFNhdTJpQkVnd1locUJTZVZlRzd1amp3Y1NzMlN1TVlpb2pobjlhUm1hdUg3V0pMNUU4V1VzWHNyUEpXT1B5M3psMWdZNzJyRUMzcmhqQ2M2LXJSd1V0TXJUaHAtbGFZa0p6eTltVVlPWWRZZEJBMFZfRnQtYlN0a3RHeVpTUEs0MWVnXzlJdzA5UEtUemhVbkVN?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T11:20:08+08:00",
-      "snippet": "流感升溫點火題材股！財經專家燒到39度看盤驚呆 曝「這4檔」已嗨翻 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "流感升溫帶動生技醫療題材股，與電子或科技產業無關。"
-    },
-    {
-      "id": "9167f63798023511",
-      "title": "台股 ETF 科技題材相對亮眼 第一金太空衛星、國泰網路資安並列第一 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fbUdFQk9sbDdQOTNQamc3VURxVmJwYm04LWV3MTFkZE9DaDM1M1E3TkdpNkdnZXFDVHdlSUVQdC1wZU5mRE1sZjZpUkkxRTB3NjFfNkN1MmVSd9IBX0FVX3lxTE8tYm9tZjdILXZFXzRNRUVlSWo5aWZwdUpISG5TOEs0emFaYVFjV0Jwbk1pc2F4bEVITUhzQXQ0Z1hzam8tRjlzRVF0M003enB4ajkzdFlWcjdmZWhSTGk0?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T23:36:49+08:00",
-      "snippet": "台股 ETF 科技題材相對亮眼 第一金太空衛星、國泰網路資安並列第一 經濟日報",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "報導太空衛星與網路資安ETF表現，屬特定主題型ETF績效比較。"
-    },
-    {
-      "id": "8128e6db1167bce6",
-      "title": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周押威強電、欣興 | 台股擂台 | 證券 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DRzhsT0xUWFg4Vm9HR0dlZjdvVXlzbXh3aVNnZE1uNHRmQ0xteUxEQmFLVVBlRGdLVjl6ekJBSDlWMG9OVndGMWw0bTNBdkFaYlQtZVgwYzZBUWFCT0xSeGRPWEdMX1h0cDJPYUV1RzFwVDhoS2Z5RQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T23:56:06+08:00",
-      "snippet": "台股擂台／周冠軍「股市軒昂」張嘉軒 本周押威強電、欣興 | 台股擂台 | 證券 經濟日報",
-      "sentiment_score": 0.4,
-      "sentiment_label": "BULLISH",
-      "affected_industries": [
-        "PCB"
-      ],
-      "impact_reason_zh": "周冠軍點名押注欣興等個股，反映資金對PCB族群的青睞與偏多心態。"
-    },
-    {
-      "id": "b305f09caac989f6",
-      "title": "0050從116元慘跌至82元！同樣1萬元竟能多買40％股數 達人「揭2招」降低回本門檻 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQX2J0NUNBMkx4azd0dlVJMEFuM0xWa1Y0MHQ4NGV1YWtFbkxTTGpKSTI4UzR4YnJ3VjBmNTNnWkJIc2lJVllFZ3hyYXZXLTg5SjZpcG1BRDhyZjBGbmF5M2lydzFJZS1GSk5tcjAwR3U1endrVkl4VlhqRl90WEhqbGhhanJfNUZXOVdMaHptYjJJOTY2ZXQzZnA3VklCNVFnUlJ3TkhHUWpJNlJhelVOVDNHc3Z6R3U5RERPeGhlYV9vY3N5MVJ4R2s5V2lhZDM5dV8wRGQ0UXVFSGJYWXhweHhRV2F5Q0pDT3dZWlpaRjdrY1I3WGxCdXkyQmtBVXBVUzBoUllWODVpdFlSei1WbDZoNGtoNU9yeE1LQmFlTWRBWmlET2hIVjl0UlV0M0FtdEx2LUFZR3dnTjRpQmlWNnlaRUtFZnBoa1E3VGRGdURuODZTajlLaThXVDVuczZFZEE?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T07:03:00+08:00",
-      "snippet": "0050從116元慘跌至82元！同樣1萬元竟能多買40％股數 達人「揭2招」降低回本門檻 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "探討ETF跌價後的加碼與回本策略，屬理財教育內容。"
-    },
-    {
-      "id": "29b60f4fee85b64a",
-      "title": "台股2027上看5萬7000點？8大投顧預測出爐 股海老牛示警一事：別只看點位 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQS1FtV2FRcWdQZVpsVERDNENwNnVCSkctXzQ2ZkJyTk5Cdm5PMlNZSll6aUFjTE5OM3FHSjZOcEp0anpJVDlON05nZnF4d1lUM2prV0JtU0R4aDRqLTJMWU0yQXoxZXVpZU1MTzNHbm5zMGxtU1oteFV6XzItNnRsOElSbkh0QzByMTdMTzRuMi12VW5GY2VuY1VCbWd5MV9vUXRoSXpXdllrNUlkTmxFdHF2cm81M1RPb1dnRkRPMU9ZUmh6ZDh2SkdXTV9ObVQ4ekwtaG5WVzlGOV9RTm1zSFZtSVVFcHBRbTY3QVcxa21ua1JQdG9oVHlYeDFoeTNhUFNmRm5kalhuYUc3VC1sQkhnTWdOMnRWWHdGOWNVM2tGZVg0elFVZ1J5dHZxc3lYRFFkeVZud09vZm5YTFNwUWZtMW1BZ1dBT1NZa3NzVXh0NGRMOUN5QW1zd2Y2d3ZPWEZhcWdwdGZiUFZKanVWS3ZMRl9HaWF3MFNaUzJRS0dRWi1GQnFWY0lsUDA1cjEzX1E?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T22:58:11+08:00",
-      "snippet": "台股2027上看5萬7000點？8大投顧預測出爐 股海老牛示警一事：別只看點位 Yahoo新聞",
-      "sentiment_score": 0.4,
-      "sentiment_label": "BULLISH",
-      "affected_industries": [],
-      "impact_reason_zh": "投顧預測大盤長期點位樂觀，但屬於宏觀預測性質。"
-    },
-    {
-      "id": "69618a05360a220d",
-      "title": "早安世界》4大投顧高層展望2027年台股 慢牛走勢、5萬點不是夢 | 生活 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rbEJ5MUZWSUFXVzUtazVxM055LWM2OU1kbkVYS2VIamV0S1h6X2l4c0E4RWFXSU9MbzREOUNHeG1NSUl5YlVZYkVQajJjbTVBaVZnSlE2LW9zanVDYXMw?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T07:35:00+08:00",
-      "snippet": "早安世界》4大投顧高層展望2027年台股 慢牛走勢、5萬點不是夢 | 生活 中央社 CNA",
-      "sentiment_score": 0.4,
-      "sentiment_label": "BULLISH",
-      "affected_industries": [],
-      "impact_reason_zh": "投顧高層展望台股呈現慢牛走勢，對市場長期信心偏向正面。"
-    },
-    {
-      "id": "98b5ab09735b460b",
-      "title": "台股大跌搶買高股息錯了？專家揭配息繳稅真相：反彈爆發力還是看「這檔」 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxORXIyai0tQ0JCcmhad19ZSnRQS2dsUkJvVXNzbzRrbFMwUEd3bTU1enhIQ0RpTmxWR0lRbEh1MERmWFViWDJ5VDkzSDF3U21UUjZTSm1hQlZPQ3BnV204UmNKUHpQcXRtZmRJcWU1a2Mtam9ib3doQWJOSjJhZnNqYVFYWmU3Qm9iQXpBQ1RiWndmNWNUeGQtblBTOXZDUkJ6S3lBajRaT2I4MjM1SWk2a1RVbExQek1WNzhScTFpYlRPeGwzU2lwUkFsZEo5NThjamMwckRZVVhBRUJXWlNpV084Rm9tZnlzeVVXN1BVUHJON3R0YlQ0Qk4yb3pMbG5wYk1TV25MZk10dXNCeVJsOHROUlFPTDFlWVZIcmlYVTNhbHBRelY3NUdyM0NveHA5c3c0SktfQ1RjTmx0a0hjUExxOVJIbzl1UDltUWR4LVNXMDEwQzFkbDNycTl6Xy1RSHN3VGtuR1VfeGl1WEpxdlhXblZhX2dtNUVBWXdxMms0WFI0T1dndHVHMnhCd2VHTWFXMUVCS0pOd3E5dThJYVRJMF9OcmZtNGZURjZQQ2pkbFlXY050eE5RMDN4TXM?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T00:00:00+08:00",
-      "snippet": "台股大跌搶買高股息錯了？專家揭配息繳稅真相：反彈爆發力還是看「這檔」 Yahoo新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "重複探討高股息配息與反彈選股議題，無實質產業結構利多。"
-    },
-    {
-      "id": "229d48b980af24b2",
-      "title": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkLVRzWUNzT2t4dEIzUl83QTI3QVhaVmszV2c1NWxWOUxuTzlMRzUtMGFmYUJiQTQ1aTNrWnpCZW8zVWdIV1doTzBhaFlhajZJNkR1Z0FrUm5FZ9IBX0FVX3lxTE9XOTNFWmVOR0t3d19hUElCbnllQm9oclQ2Nkd0S1JJOWpNU0NjZDVXdC02RFd4OGdTakJzaG5KSjZFM25QMGdkZ3RqNWpoeXZxZkExTTN4UmsxRWRmUHdV?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T02:08:31+08:00",
-      "snippet": "封關倒數 法人估短線破底機會不高 台股拚年漲萬點將寫五紀錄 經濟日報",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": "法人評估短線破底機率低與大盤歷史紀錄，屬封關前夕市況總結。"
-    },
-    {
-      "id": "a8942b61d1ac11b1",
-      "title": "國家隊3天重砸10億狂買00406A！外資也回頭了 「瑤池金母」獲加碼逾3千張 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxObTFvVW5yWWVzdV9hMFlKaU5YM1ZpWjA4cUxsQ095T0RoSkdjY19XRkZ6blpUYUxpSUt0ZjlsZ0ZXS1ZOM296Vy16MWFJdE96eFlLTDlkY290bkZYMEM0X2hyVi15bVptTUNvXzBpcGFQWVNwakxuYUFibTQ4QnZzd1FJZDcxUjRBRjNFcHRCZ3dJc2hmMnp6SElpc0REeFBMLTN3eXlIU1RDemlNLXpiNDl2NmlsM0hYVUtsZmo3Z3JhcUk1enVnb1dpc2lHb3YyRTdUdF94dU1TSVF0Rko5ODVOaGNCejdjamhMbE0wOUJFdllIOHlXTF84QV9PWHVlbnhTVl91dWgxemYwcVhKZzMzVmd0XzhFWFpJa25PLVJCZE5IdW55dk5sbkhCYXBsU2VDcE9fRVJUUHNHMmd3SzE1NkpsY3pGS3A3VnpWVkpRcHlfeENCT3U5VjBmYjhNZmNpUk5ZSm9TOG5saTFKbGlXcUtVdFZxQ1JFcl8yQU1HaHV6cDdZU1cwQkdodTlFNzhyWURKN08?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T07:00:00+08:00",
-      "snippet": "國家隊3天重砸10億狂買00406A！外資也回頭了 「瑤池金母」獲加碼逾3千張 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "5cf6e73d976ce316",
-      "title": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPdUZCblZJUDJEYzFOeC12YTk2QWxKWmRNWnp6VXJvNnpvcnVrR0xkYTA1ekZGZk9CN0FyOHNKSmlUM2dBQTBodjdqSDA1dXdGTkF0YjNjUHo1eTViR0x2TTB2N211T3RfUlE3d2h0a2o3dDl3SnZNRXBGRlRWN2pNeTZhQWY5clhKVFFpVE5DLTBOQ0tmLWtMUVhSbGNQOTRtNDFVVVVIWFZsdUJrR0VJem4yS0hiZUZrTnZFVTNJVUdhRmtTcVFOeUVnaExNWXJmeEZJZFNkTHJ1VnNKZ19zRXU1N3VfUWlhdWhvQ08weEZCMW5qQW9tNTNVUnpiVjJ4ZWxrRWRLbklsQ0RHUW5URG42NTRmcUhNOHEzVXE3M19mU3lkQXFiODJyZ1JsQ3NmX2k3SUV1VFRGeWVlcWVMaVlkVmYxdGs4Vi1LSk5jVUJFN1E1bjlZOXZYZ0ItcklBTlFyMEZJM1pFMmlVSGZNc09ZVjRmbTZTWl9FczJRRWFVN1JBTGNaMVU1T1JGbDJZTEd6azBHcUVnSjVXS2YzMHZDMDF6WHM0d0FYZlppSEU5V1NUdUlDLUdOZ3JObFBVUGlN?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T16:42:57+08:00",
-      "snippet": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "80cbb37c2d6aedf6",
-      "title": "併購題材續發威！中信金拚銀行龍頭獲自營商狂買逾2千張奪冠「這檔晶圓代工」布局FOPLP獲喊166元目標價受矚 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxPcnlDeHNBWjRuYkRZbFFTaGcyNkRQV1RGNEVkaDZVZWV5QkNxVXdINXc5UmhXWDVzWjFhQUJISnRuUHF5SjBmU2djYWc4ZkZybFlOcHNmX1NxQ0tWSk9oeG10MUxkWkZPal9aaXVwOGdsVWtvR0pkQkhUYy1XLXIyVlA5b1pKU24wbkp2WkZRZVpFb29sd3hXMk0xaUZTQjV6N0d3elk3bEp1dENuOXdSRWtVNFZ0aEpRcFFGUDlTd1BfWm03bzZhd3VQM3ZVX0ZWeWtGaTBEa1ZXOEQ3WE1IdFR3UGpUUVJ4RkFoamNDRlgwS0pjSk9sTE8yUE12dHpnMDJ0NWNwTGNCWUJmSzlLdk9rWGNrd0o4cW5DM09kOWx6SEtDNTVDQ2Rady15YWlVTVBLYjNaRVdDZWN3YWRvdExBc25hV2NGVjFBU1VDU0Q5dmRnd1ZVRlgxNGpSekRxU01ULVpOaW95ODluWFlRX1UwT0phMnFsYThjZVJZa1lDaVZnS0E2NVU3VW9rUEpwbkd1UURQbVlSRGlzWkFHSlZfQ1ljOWtMMlR3WkpsSVhKTVNJSGh3NGJfUWdSc3pmb1NBb21ZVnYwOTdSN253VkdpeUdSZnM1RUEydEV3aDFTTnFEZndpdkRxRkpFZ1Q1Mm1hLWJRdllSdmhmZ1RPelVZclZ3c2NKSFlGLWZoWmZpX0dwalVQZlB5MHZ3MWJ4OW83SDdhMi0zMnJBa29SakkxWHlMT3VrQlVJUEp1YnMxeWtvWFdlWmR3STBvQmdFOHpCYzBBTXpjVExpamc2X3ZfYw?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T08:07:00+08:00",
-      "snippet": "併購題材續發威！中信金拚銀行龍頭獲自營商狂買逾2千張奪冠「這檔晶圓代工」布局FOPLP獲喊166元目標價受矚 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "a934b60d7d937117",
-      "title": "跨年行情審慎偏多！「8檔」委屈股出列 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FdnlFUHhGSlp6blVUd1FEblhfTU1uRFowNkdRcHhueVpyR0IyOWhxMWJBOG9kZVBTWDE3eFRTaDVES29BTWdsREFiUQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T10:32:33+08:00",
-      "snippet": "跨年行情審慎偏多！「8檔」委屈股出列 三立新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "5cfd53fd8e84af1e",
-      "title": "借錢買股恐更難 金管會擬祭信貸新規防堵 - 公視新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wY2RTOHRYT0NpQ0pNX3dUeldGd3ZKMER0dUZhblF4RVl2YURrMlZNWmhkM2Y3Njh3N18tNUhVU0xXZVR1dzkyaXVGbURWTlU?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T12:47:42+08:00",
-      "snippet": "借錢買股恐更難 金管會擬祭信貸新規防堵 公視新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "582c0a30c03b1919",
-      "title": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KYjhMTjl0WUdSb1IzOEN5WlNHU1lXTjBXTmxQVG1jVl8wOThmNy1Ya01XemFFeS1QNng1Y3BuRUFCamMzM1gtdlk2SQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T04:21:54+08:00",
-      "snippet": "別只盯台積電！AI商機遍布各地 它掌握全球AI布局 三立新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "174b83a716b59a46",
-      "title": "台股反彈769點！趨勢股仍17檔，精誠、浩鼎強勢📈-🔥火哥(+8)┃光廷 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VSmk1SGFNS1dkWmVoNHpUaDQ2dC1vUk5rSjNSOG52WE9ndmRxVmlzRV83NHJVS1RUS1FPaGpGY0FOQ1VsaHdPT2FYTHFXVGNmbV9LajdHWEVOaFhNazIxNU9OMjZwUmNsODlMRnFqbk5ENGRIY3FFSjJWWmRfR2c?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T19:43:56+08:00",
-      "snippet": "台股反彈769點！趨勢股仍17檔，精誠、浩鼎強勢📈-🔥火哥(+8)┃光廷 CMoney投資網誌",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "e5ee419ea5200c30",
-      "title": "AI錢荒》帳上現金逾3.6兆 權王台積電也是台股現金王 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbVM4dlRoZDR0V1VPTTdoOVZPcU5FcjVwMGdPVUhNLUNSSHpRMUFWT0ozVVl5RzFFNExJUUxpTXJyRml2Tjl0OVpxdnltWXlieXoyMTVn0gFbQVVfeXFMT2hTVkFERDMwUTlONFM0M2NrclBQUVpFQ0dDTTl5REt1NXZNaWpnX0N3VlJOOER4VGxmYldMLTFqVjBTYk1qNnhFWkJEdXZEWW1fSWx6cmhQZUZORQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T05:30:00+08:00",
-      "snippet": "AI錢荒》帳上現金逾3.6兆 權王台積電也是台股現金王 自由財經",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "0199377ff511e475",
-      "title": "熱門族群》生技股利多一波波 指標股看浩鼎、藥華藥 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SdmI0MTRYMHdmR3NGLWlJS19SU3p5cVIwMlZ2R2FTNmxxVFZNSkZBNUFidklZSWFzckxBNU9ZaDdhS1BucnZfUjlnNlY3bWUwdkRKazkwNzRya1BYdTNr0gFkQVVfeXFMTXNEM3JQbEdscDVPeGNvdlpuWEZXZlp5c0xJNzYyYkZlRDllVEZHZ3R5WjhQVXo0S2JTWTdKcFJQWndWZlExY2xkVWpXSWtqSXpZd0RPUTVkM3dIMk1yRFptcUN6aA?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T07:00:00+08:00",
-      "snippet": "熱門族群》生技股利多一波波 指標股看浩鼎、藥華藥 自由財經",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "b8a5ad7857f0fb3d",
-      "title": "2330 台積電 - 砸進台股704億仍大賣主動式ETF！外資本周狂撤00406A... - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBERjJSSUlyMHhDUERLQzRnM2lTLXU3c2VzaWZIRDNYcTBwS1BBY0tBTTdGbVhieV9QNURuT3g0WERkMnVsOGt1NnhnRU9ZczFNS0dxOVlQWmI?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T06:42:22+08:00",
-      "snippet": "2330 台積電 - 砸進台股704億仍大賣主動式ETF！外資本周狂撤00406A... - 股市爆料同學會 CMoney",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "29701a2d33eef9f6",
-      "title": "台股別只看AI股！法人點名24檔「2027潛力股」 18檔入列璞玉指數 - FTNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84aHBiVmJKMWtxRmdOTGxWM1ZMQkhMU2wtdlMyd25kSjBSZVp6OEJfQ0dLZnlxcjFTcXFZblMxQW96M2NSM2s5NUlWOA?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T22:30:00+08:00",
-      "snippet": "台股別只看AI股！法人點名24檔「2027潛力股」 18檔入列璞玉指數 FTNN 新聞網",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "827e7a88a934c3da",
-      "title": "台股ETF持股洗牌：狂掃鴻海與重疊度數據解析- 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rUXgtZDE2T3NDQ0dFRUJFbjU0WG9XTVZkTWxqLWhpM2FDSGJYLUNOdTZ2a2Fkb2s2MUpHWXNMejFFOEkxS3JaRm9KUXBWT0xGdlhpUk9uaTQxTVRsa2F5b2JucnhPOVBKeWcxVUIzZUttN0Z4cGphS2NR?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T20:49:10+08:00",
-      "snippet": "台股ETF持股洗牌：狂掃鴻海與重疊度數據解析- 股市爆料同學會 CMoney",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "e9163339772098aa",
-      "title": "金融股成最大提款機！華南金遭0056剔除成分股被投信狂賣195億淪賣超王「這檔」持併購題材拚行業龍頭也入列 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNLXZkVlJCSTlrTDA5bENuWkhfNlpyRzVyRFVxdURPSFg5ZnJxMFhTMk5IbWRGdGJudWtFMVFCdUtfRE9VcERYaFdnZUswWGRmOTJCSGVqanVPVEc1cmUtSGtpaDl0Q2R0R3pqakhBRVJtak1yc0hFS1N3WUdsbXMzYmNqTlgycFItYjRaZGNIdlh0VEU4ZWZKLTRNSjgyWW80MUV1VGdhUVZTS3lWb3h4ZWNfRnJycDJhYm9ub3pUVTJSdjhKeEhGdnlwR0ZndHNsMkhWbkRNSnZ3WU9HcnJGYU5DbFBwaXh0WDd0LWxjV3M0NEhiYU9PRFdnNUlRUDMyeGZTWjIybnVscXpETzU2Mm5Ba3picnFJLW84R2NMbjFYckY2dnVZOUJzYkVqRnpUQml6SlVSNlF2WndjUlVrY3Q1aHhLNTNRWTRMdkdQSlRPcnVZNllFZHF5RmwzMkZaZkMyZElPOVM5cHllX19rMlJCMHVCWXJscXJ2NlY1SEcwdmktTE9icUhYR3BTdzBwR2p0d1ZIZ1VfeWpKdjd4Y3dtODkzRmpsWjNxQXRhUTctQlRuWUNfb1FCWkxVZU1OOVVDZ1M2ZVdtc0RKcXVFcWk2ci0tUDloRXJBbWxQR0JUT0RQV1c0Y2VGUmE4VjRXMmlaOVdKY0hGY204VXM0N21RcDUyVTBnd0VrYUNYZ0ZaR0lJWWZTaW1ORV80dmRkN1FuWl96OTViWXdhS0tFSFg0amVoUmU2YnBHMjFVeS1GaWxWVUpXeTZFNFNKUU4xeHlKa3FoV29tcmtNT29MX09GOTlPU2RkeG02eg?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T21:10:00+08:00",
-      "snippet": "金融股成最大提款機！華南金遭0056剔除成分股被投信狂賣195億淪賣超王「這檔」持併購題材拚行業龍頭也入列 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "0027a31b3e6265d0",
-      "title": "台股漲不動好煎熬！股市菜鳥拋「1解方」 網急搖頭：最慘下場曝光 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jS0dDeGNmWmZEX19ZSmJ4MjJLdWo1Q1RmNlByWjFDbzhZX2VvOFBjTk9ERUlIRHF2TmZRU1JkSHQ3SzRxSm80N1ozVlJXc1VjTHpib3B1WFE?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T16:06:04+08:00",
-      "snippet": "台股漲不動好煎熬！股市菜鳥拋「1解方」 網急搖頭：最慘下場曝光 自由時報",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "1fbc28d3e378b1bd",
-      "title": "今年最後交易週前利空連連 散戶驚「自由落體又來」 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41amRENFdNZ1ZmTUNKTExVTXNtV2RVbjdvT0s5bnFxWXBZWE1mY0M0REY0OTJ0YkRqU28xTG5nZVliT2VYdXo4bmgwX1A2ZmRDTzZOUi1WZ3JCbExVVmR30gFkQVVfeXFMTUhwSXNIWVhjVUlQMkpsWmtlYTJhN2hRV2VwNkJkWDJUTkJ6SW9kWkphRjVORGNlVW9FeWhFaTEwNXMxdE8tMTlGMmpEa1R5OXF2VGU3bGVkZTZfTWFKVGxmVEJFbA?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-27T12:32:20+08:00",
-      "snippet": "今年最後交易週前利空連連 散戶驚「自由落體又來」 自由財經",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "3e4c497d6916111a",
-      "title": "台股驚險守住3萬8千點 陳重銘：年底封關前關鍵看投信買不買 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91b21fZ3JqN3h2R0V4S2F0SEExOHJLWEVDZWJyOVhkem9vRFBjTUVzNF8xUXdfVnVuMHhnNWE1R0QtY0Vkd1BtMWpqeVd6RVlpZEFjemFmVS1WRUYyRDFManZPcnNGRGN3N2M4NFFJVTYtNUVjbEppS2Z3?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T18:35:00+08:00",
-      "snippet": "台股驚險守住3萬8千點 陳重銘：年底封關前關鍵看投信買不買 BigGo 財經",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "b3c5bb4c9fb545c6",
-      "title": "台股2027有望挑戰4萬4000 驚見外資押寶15檔 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VTERQS3hpdzZjYTJXbVV5aG5WV3ktVG95S0ZyZ1lYUlhwaXhwWktmMjF3YTZwY0htWi1lNG1YS09RWlVRbHlFYzF0VQ?oc=5",
-      "source": "Google News - 台股",
-      "published_at": "2026-12-26T14:55:33+08:00",
-      "snippet": "台股2027有望挑戰4萬4000 驚見外資押寶15檔 三立新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "88714b548207d102",
-      "title": "輝達晶片偷渡案抓到了？美方跨海點名技嘉、華碩「這檔慘被外資狠砍40％目標價」網熱議：下一個會點名誰- 上市櫃 - 旺得富理財網",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabkx4NnpMdHhoY0NseWtXMmhTOUFCLVdwVlM3bEdnTjgydDdFVWhTZk12Vy1FVEREcUNxUTlhOWZBa1VxMm5LeFh4SS1jQklzYmFmSTZtZk1xUkVLZTJ0WWk3a0RqczhzcXc?oc=5",
-      "source": "Google News - AI 伺服器",
-      "published_at": "2026-12-27T11:18:43+08:00",
-      "snippet": "輝達晶片偷渡案抓到了？美方跨海點名技嘉、華碩「這檔慘被外資狠砍40％目標價」網熱議：下一個會點名誰- 上市櫃 旺得富理財網",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "impact_reason_zh": "機器人股營收創新高且半導體訂單能見度高，對半導體產業為利多。"
     },
     {
       "id": "9c150ef78323a587",
@@ -906,22 +994,26 @@
       "source": "Google News - AI 伺服器",
       "published_at": "2026-12-27T07:30:00+08:00",
       "snippet": "輝達B200里的Retimer 晶片應用手冊 · VOL.005 鉅亨號",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "sentiment_score": 0.4,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "探討輝達B200晶片相關Retimer晶片應用，對AI伺服器零組件正向。"
     },
     {
-      "id": "2a7460b344c06933",
-      "title": "美媒專訪走私商假報廢、縱火偷運輝達晶片！曝技嘉、華碩伺服器遭美方追查 - 鏈新聞 ABMedia",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5udzJhQURaWi1QX3JWTm9DdXYya2RfRFFCejJsNVI4RjcweFUtRWp5bVNyb0gzQlRwUVp6ZXFpcEpfc3ptVm1seHRHbzhYY21oMU0tZThEc042ZVpa?oc=5",
+      "id": "88714b548207d102",
+      "title": "輝達晶片偷渡案抓到了？美方跨海點名技嘉、華碩「這檔慘被外資狠砍40％目標價」網熱議：下一個會點名誰- 上市櫃 - 旺得富理財網",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBabkx4NnpMdHhoY0NseWtXMmhTOUFCLVdwVlM3bEdnTjgydDdFVWhTZk12Vy1FVEREcUNxUTlhOWZBa1VxMm5LeFh4SS1jQklzYmFmSTZtZk1xUkVLZTJ0WWk3a0RqczhzcXc?oc=5",
       "source": "Google News - AI 伺服器",
-      "published_at": "2026-12-26T15:55:22+08:00",
-      "snippet": "美媒專訪走私商假報廢、縱火偷運輝達晶片！曝技嘉、華碩伺服器遭美方追查 鏈新聞 ABMedia",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "published_at": "2026-12-27T11:18:43+08:00",
+      "snippet": "輝達晶片偷渡案抓到了？美方跨海點名技嘉、華碩「這檔慘被外資狠砍40％目標價」網熱議：下一個會點名誰- 上市櫃 旺得富理財網",
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "晶片違規調查與個股目標價遭砍，對AI伺服器代工廠帶來短線壓力。"
     },
     {
       "id": "664b2f91c30a4b55",
@@ -933,43 +1025,47 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": ""
+      "impact_reason_zh": "三大法人買賣超個股統計，屬籌碼面數據複述。"
     },
     {
-      "id": "63259ad7a6724449",
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWTVMRlhvMDVlLU9fSUZKQjZ0Vm15NFd3OUcwZUkxdk85Qnd2ajhkY0JIdjVKX0NmOEFwTVB4UTJabDlYYXRfMUpwa1dMeHFPeWY2dWFBMS11Wkk1TTJwalBlLVMxbGJLRlBOUWljRTE1VW1RZk1mdS0yLWdxNWg5enlCRl8wblc2cnVIVGtMMDNxN2pPemdhM0J3bGpnc3M?oc=5",
+      "id": "7f200d2855a25d62",
+      "title": "鴻海投信連7買5.56萬張！CES概念股16檔入列，封關4天能衝231元翻正嗎？ - vocus",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKY09ueFhKVDk5T0g2U1pkTXl2OTdoV2RLWmU0Tjd3RVQ4Nm1KNVZsbi1lTDdRdDBvYS1KUGVaSnp1azhWYTB5VVJra3g5bDRhNDJoWTVET1BxUTBzSHfSAWNBVV95cUxONWdMaUhiSVNvVjFwaVNtSUlRWEhwZXhqOWJ6ckotV2puenNLZU5aM2lFenNJeHpfOG5OckdHWTMtTmFkUHhNQng2QVEtWGhMTW9Cd1hPc2RLY1FYcmV5cFFlTlk?oc=5",
+      "source": "Google News - 台股法人",
+      "published_at": "2026-12-27T21:09:41+08:00",
+      "snippet": "鴻海投信連7買5.56萬張！CES概念股16檔入列，封關4天能衝231元翻正嗎？ vocus",
+      "sentiment_score": 0.3,
+      "sentiment_label": "NEUTRAL",
+      "affected_industries": [
+        "AI_SERVER"
+      ],
+      "impact_reason_zh": "投信買超與CES概念股題材討論，偏向個股與題材面激勵。"
+    },
+    {
+      "id": "bb211c8e3c7df094",
+      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUpaVzFpNWZNRVFsSVFvMTRLMkVyeVBZa25VdU1SbEkwdTJveFR3ZHlNRGJadDJWbmJucGlEWUlMbzFlbDlsOGV6Und1azdrMlo5QXM0UEF2ekV3Y2hHZ2JnekstMFB1bWM1dFluTzNlMXZJb19OT1RJQW9samJEb1BQbWRoODFQSW12Q1NiWHlFSHVMb3JyWU4ydTQ5eUNsem0tTFhNOUVhNDF4aVlIWXo4dzJLZw?oc=5",
       "source": "Google News - Global AI",
-      "published_at": "2026-12-27T04:35:02+08:00",
-      "snippet": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. Yahoo Finance",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "published_at": "2026-12-27T04:35:00+08:00",
+      "snippet": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. Nasdaq",
+      "sentiment_score": 0.5,
+      "sentiment_label": "BULLISH",
+      "affected_industries": [
+        "SEMI"
+      ],
+      "impact_reason_zh": "強調台積電為各大巨頭代工的獨特競爭優勢，對半導體製造具高度利多。"
     },
     {
-      "id": "1aba78a4b3648e61",
-      "title": "AI題材點火！南亞高階CCL布局獲法人喊250元目標價「這檔金融」遭0056剔除仍難擋外資179億進場奪買超王 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxORVN5aXY2eHNhRFh1LS1PelVKaEJJMnlFaTA1dTlmVm5rdXdVMUh4TTN4SEMzcFRZbWRZN28wZU0wd0U4MnpNTVZDRjFqcGFPNVVVU2c0V2lyTWNYZk4tU0Y5d29pYlRHbU5JcFJOeWtzRHpmc2UzbjM2RVN5MW5hN2tpeGMtSFZodDRsTzF1Z09LbzNsX2Z5eVRzWUdTZGg0UDgxVWYtSlpnQjFxekUtVGlsR2JZbGtfcFM1eXRGUGNWYUdfYmxuQ1VqeFFYMUNMQ2d5Z25GX2RnZlhQOFlYRmFNUHk4RnZVbWgwZUlpY1lVU3ZaWVR1S29KTFBULV9zdFE2blJ0NC1HRWJJMkVjQl9MakRBZmdBcWVLT1cybWNOQ0lNbldNMGFjMklPR1ZFZkNkQzFlaXZKNU5PZWNfek5KaWdGTkRiNEExeTRaSzd5dkRmSndvb1VqakpQaGVCSkFZdXJidnZCR3dHa0FpT01kQllrNVdQZUdXYzB2RDU0ZGMtQWZ0aVNoVENPaTFweENqZ0hlcjFFUEZKT0pFWXJ1d2dMYTRIbHhWQTlnemZPSlhTdVhhaWNKaG1KcVdpZzI3V2Vubll0aU54ekhIaW1kSXJWd0dadEdyVG1nWFd4bmJ3elNqQjhObEx3d1hseGtVNkhwc2NrRzZlY0ZsTmdvb1dHcEI5aVNIblNJUktTVlo4bTE5MVF5dzRjVTNDQ3NwTE5GN1lGS3RCYnRJ?oc=5",
-      "source": "Google News - 外資評等 / 目標價",
-      "published_at": "2026-12-26T21:30:00+08:00",
-      "snippet": "AI題材點火！南亞高階CCL布局獲法人喊250元目標價「這檔金融」遭0056剔除仍難擋外資179億進場奪買超王 Yahoo股市",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "4e8a02315293827f",
-      "title": "國防部322億元無人機商機來了！雷虎、新唐、千附精密率先攻漲停 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tYUo3T3dKWWVaQWpqX29pMThUbDRBa3BXX0gyVHNqUU9zVWxJVXdCUkpfVmJ4WEFFcWlJWmxwQkRrRGRPUXBGdkp4cHRnQUh1TWpidHFMek1Kd9IBX0FVX3lxTE9Zb3U3aWZINmJtNHNMTXl4X2ROZ0tGNVZkNVlFQUZuN1lJU1pIbEJhUG9zN1ZDRUNuZW0zYVNJVlROY3hNbGNZLTdLalRYUGJ2TVJwM0Y4SXFsNjJpUnpr?oc=5",
+      "id": "a0ab025f892d8dca",
+      "title": "國防部採購有漏洞審計部、立院預算中心：9家拒絕往來廠商仍得標政府標案| 政治焦點 - 太報 TaiSounds",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2WkxCT0hhX3ZJcjdwMFRDc25DdWZOMi1WQUQ2dFQ0Y2xHc29mY3NBQ1dHa3V3MkpJVkhERWZVVE9zM3ctcVBQeEhRbFBpQXExTjNSdFpkM2x0R2Qy?oc=5",
       "source": "Google News - 政府標案 / 科技採購",
-      "published_at": "2026-12-26T16:00:00+08:00",
-      "snippet": "國防部322億元無人機商機來了！雷虎、新唐、千附精密率先攻漲停 經濟日報",
+      "published_at": "2026-12-27T05:11:33+08:00",
+      "snippet": "國防部採購有漏洞審計部、立院預算中心：9家拒絕往來廠商仍得標政府標案| 政治焦點 太報 TaiSounds",
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": ""
+      "impact_reason_zh": "政府採購漏洞與拒絕往來廠商標案爭議，屬政治與公共治理議題。"
     },
     {
       "id": "e5d50ccc4950b5b8",
@@ -981,43 +1077,21 @@
       "sentiment_score": 0.0,
       "sentiment_label": "NEUTRAL",
       "affected_industries": [],
-      "impact_reason_zh": ""
+      "impact_reason_zh": "國外AI部長任命花絮，與台股產業無直接關聯。"
     },
     {
-      "id": "dc4d4f130ca26d68",
-      "title": "國防部採購有漏洞審計部、立院預算中心：9家拒絕往來廠商仍得標政府標案| 太報 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTkphbU9RNFhmWjh0czQ2dGhrMVRPbjlWdEdBMGwwV3JLdGNhWTZ5SVFPenFvMk96cm1kejFRSG9rdFFUa0F4bkxRcmRrY2l3WldicEdmSnYzbU1IQjZreDFYbFFhMjBoOXg1VEpUajZYNkNkZHJzbUpQRTZ5c3NQY3hIQQ?oc=5",
-      "source": "Google News - 政府標案 / 科技採購",
-      "published_at": "2026-12-27T05:25:32+08:00",
-      "snippet": "國防部採購有漏洞審計部、立院預算中心：9家拒絕往來廠商仍得標政府標案| 太報 LINE TODAY",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "0f820753a80653b7",
-      "title": "台灣政府採購全面封殺中國製無人機 2028年起斷絕紅色供應鏈 - 品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFTU5kMzhnb3RQUW5tQ2NXbVhyVEh2N2FDOENyZnZBMXBoMDhrZGNLc19xRmNKZEJYcjFUWS1OQWFIUmIwNjl2b2tHZTV5b1k?oc=5",
-      "source": "Google News - 政府標案 / 科技採購",
-      "published_at": "2026-12-26T16:03:17+08:00",
-      "snippet": "台灣政府採購全面封殺中國製無人機 2028年起斷絕紅色供應鏈 品傳媒",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
-    },
-    {
-      "id": "c5cc32e94cebe781",
-      "title": "借錢買股更難了！金管會信貸新規上路 持股灌水財力不算數 - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NWnpMQy1TdXFIZ3lnaVdVZDgxeFAzcTFubUZLX3Zmb2FYaExWcEVPaDRXenVsU3lLcm85ZmxCTHMwdWZjaTgwYU43SQ?oc=5",
+      "id": "5cfd53fd8e84af1e",
+      "title": "借錢買股恐更難 金管會擬祭信貸新規防堵 - 公視新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wY2RTOHRYT0NpQ0pNX3dUeldGd3ZKMER0dUZhblF4RVl2YURrMlZNWmhkM2Y3Njh3N18tNUhVU0xXZVR1dzkyaXVGbURWTlU?oc=5",
       "source": "Google News - 金管會 裁罰 / 新規 / 資本市場",
-      "published_at": "2026-12-27T10:12:31+08:00",
-      "snippet": "借錢買股更難了！金管會信貸新規上路 持股灌水財力不算數 三立新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "published_at": "2026-12-27T12:47:42+08:00",
+      "snippet": "借錢買股恐更難 金管會擬祭信貸新規防堵 公視新聞",
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "金管會擬祭信貸新規防堵借錢買股，對金融業放款動能與資金槓桿造成限制。"
     },
     {
       "id": "ed244c7c1a7597e1",
@@ -1026,10 +1100,40 @@
       "source": "Google News - 金管會 裁罰 / 新規 / 資本市場",
       "published_at": "2026-12-27T03:00:00+08:00",
       "snippet": "金管會出手拆槓桿信貸新規擠出灌水財力兩大重點投資人當注意- 日報 工商時報",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "金管會信貸新規夾擊投資槓桿，影響銀行授信業務規範。"
+    },
+    {
+      "id": "c5cc32e94cebe781",
+      "title": "借錢買股更難了！金管會信貸新規上路 持股灌水財力不算數 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NWnpMQy1TdXFIZ3lnaVdVZDgxeFAzcTFubUZLX3Zmb2FYaExWcEVPaDRXenVsU3lLcm85ZmxCTHMwdWZjaTgwYU43SQ?oc=5",
+      "source": "Google News - 金管會 裁罰 / 新規 / 資本市場",
+      "published_at": "2026-12-27T10:12:31+08:00",
+      "snippet": "借錢買股更難了！金管會信貸新規上路 持股灌水財力不算數 三立新聞",
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "信貸新規上路限制市值折算，對金融機構放款政策與市場資金流動帶來緊縮效果。"
+    },
+    {
+      "id": "3ebf9214bd66996e",
+      "title": "金管會信貸新規封殺市值折算！DBR22倍回歸，鴻海股息7.17元還算財力嗎？ - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iRlhKeGRsMGdDUHBYMFhRU2hhWHpyZlk0bDFIMWFTNHltd1ZPdGE2Z1dfdVFwRnpxWWZWU0JyaFdZU1FBS01yM1lzR3A3bGluWVAwLW9JYmgwQ2N0NXfSAWNBVV95cUxPakJEcmN0TF9ibjdGV3VxMk9lQXJ1aUxQUmVEaW5talo1VVRubjhiRTU2N2Y1bGhyU1NxX1Z6dDZzclN0Wno3RGR2U2Y0WW8wUFNYWGsxM192Sk8xY1EtNjBtTVE?oc=5",
+      "source": "Google News - 金管會 裁罰 / 新規 / 資本市場",
+      "published_at": "2026-12-27T15:31:26+08:00",
+      "snippet": "金管會信貸新規封殺市值折算！DBR22倍回歸，鴻海股息7.17元還算財力嗎？ vocus.cc",
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "金管會封殺市值折算信貸新規，影響銀行融資審查與金融市場資金供應。"
     },
     {
       "id": "6f3ccefa3b9494dd",
@@ -1038,10 +1142,12 @@
       "source": "Google News - 金管會 裁罰 / 新規 / 資本市場",
       "published_at": "2026-12-27T13:42:55+08:00",
       "snippet": "借錢買股恐更難 金管會擬祭信貸新規防堵 Yahoo新聞",
-      "sentiment_score": 0.0,
-      "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "sentiment_score": -0.4,
+      "sentiment_label": "BEARISH",
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "金管會推動信貸新規防堵借錢買股，對金融業放款業務形成規範與緊縮。"
     },
     {
       "id": "71a4cd67ed2c1e9d",
@@ -1050,10 +1156,12 @@
       "source": "Google News - 金管會 裁罰 / 新規 / 資本市場",
       "published_at": "2026-12-27T06:00:00+08:00",
       "snippet": "檢調掀蓋1／行員私收房貸代書佣金「業界公開秘密」　15銀行65人涉案被罰 | 財經 | CTWANT CTWANT",
-      "sentiment_score": 0.0,
+      "sentiment_score": -0.3,
       "sentiment_label": "NEUTRAL",
-      "affected_industries": [],
-      "impact_reason_zh": ""
+      "affected_industries": [
+        "FINANCE"
+      ],
+      "impact_reason_zh": "檢調調查行員收佣金案波及多家銀行，屬金融業內控與合規事件。"
     }
   ],
   "recommendations": [
@@ -1063,8 +1171,8 @@
       "price": 1440.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.591,
+      "news_score": 0.028,
+      "bullish_score": 0.558,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1114,8 +1222,8 @@
       "price": 208.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.566,
+      "news_score": 0.028,
+      "bullish_score": 0.533,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1166,8 +1274,8 @@
       "price": 138.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.548,
+      "news_score": 0.028,
+      "bullish_score": 0.515,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1217,8 +1325,8 @@
       "price": 109.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.528,
+      "news_score": 0.028,
+      "bullish_score": 0.495,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1262,13 +1370,63 @@
       "rank": 4
     },
     {
+      "ticker": "1795",
+      "name_zh": "美時",
+      "price": 183.5,
+      "industry_code": "GENERAL",
+      "industry_name_zh": "綜合",
+      "news_score": 0.028,
+      "bullish_score": 0.493,
+      "signal_strength": "MODERATE",
+      "trigger_news_ids": [],
+      "reason_zh": "",
+      "related_industries": [
+        "GENERAL"
+      ],
+      "chips": {
+        "trust_consec_buy": 7,
+        "foreign_consec_buy": 10,
+        "trust_buy_3d": 302,
+        "foreign_buy_3d": 572,
+        "chips_score": 0.8,
+        "signals": [
+          "投信連買7日",
+          "外資連買10日",
+          "外資投信共振"
+        ]
+      },
+      "technical": {
+        "price": 183.5,
+        "ma5": 179.1,
+        "ma10": 162.5,
+        "ma20": 136.2,
+        "ma60": 150.5,
+        "rsi": 90.1,
+        "macd_hist": 8.1003,
+        "vol_ratio": 0.32,
+        "tech_score": 0.55,
+        "signals": [
+          "站穩月線",
+          "站穩季線",
+          "MACD ↑"
+        ],
+        "bias_pct": 34.73,
+        "gain_10d": 48.58,
+        "price_position_120d": 80.5,
+        "ma_convergence_pct": 31.5,
+        "ma5_cross_ma20": false,
+        "macd_just_positive": false
+      },
+      "rank": 5
+    },
+    {
       "ticker": "6472",
       "name_zh": "保瑞",
       "price": 380.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.522,
+      "news_score": 0.028,
+      "bullish_score": 0.489,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1309,7 +1467,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "ticker": "1476",
@@ -1317,8 +1475,8 @@
       "price": 386.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.498,
+      "news_score": 0.028,
+      "bullish_score": 0.465,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1360,7 +1518,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 6
+      "rank": 7
     },
     {
       "ticker": "2395",
@@ -1368,8 +1526,8 @@
       "price": 807.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.482,
+      "news_score": 0.028,
+      "bullish_score": 0.449,
       "signal_strength": "MODERATE",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1411,7 +1569,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 7
+      "rank": 8
     },
     {
       "ticker": "1229",
@@ -1419,9 +1577,9 @@
       "price": 41.9,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.461,
-      "signal_strength": "MODERATE",
+      "news_score": 0.028,
+      "bullish_score": 0.428,
+      "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
       "related_industries": [
@@ -1461,7 +1619,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 8
+      "rank": 9
     },
     {
       "ticker": "2501",
@@ -1469,9 +1627,9 @@
       "price": 22.55,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.461,
-      "signal_strength": "MODERATE",
+      "news_score": 0.028,
+      "bullish_score": 0.428,
+      "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
       "related_industries": [
@@ -1511,7 +1669,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 9
+      "rank": 10
     },
     {
       "ticker": "3029",
@@ -1519,9 +1677,9 @@
       "price": 165.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.459,
-      "signal_strength": "MODERATE",
+      "news_score": 0.028,
+      "bullish_score": 0.426,
+      "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
       "related_industries": [
@@ -1562,7 +1720,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 10
+      "rank": 11
     },
     {
       "ticker": "6753",
@@ -1570,9 +1728,9 @@
       "price": 127.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.455,
-      "signal_strength": "MODERATE",
+      "news_score": 0.028,
+      "bullish_score": 0.422,
+      "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
       "related_industries": [
@@ -1612,7 +1770,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 11
+      "rank": 12
     },
     {
       "ticker": "1210",
@@ -1620,9 +1778,9 @@
       "price": 52.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.441,
-      "signal_strength": "MODERATE",
+      "news_score": 0.028,
+      "bullish_score": 0.408,
+      "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
       "related_industries": [
@@ -1661,7 +1819,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 12
+      "rank": 13
     },
     {
       "ticker": "3023",
@@ -1669,8 +1827,8 @@
       "price": 309.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.433,
+      "news_score": 0.028,
+      "bullish_score": 0.4,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1710,7 +1868,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 13
+      "rank": 14
     },
     {
       "ticker": "2382",
@@ -1718,17 +1876,17 @@
       "price": 296.0,
       "industry_code": "AI_SERVER",
       "industry_name_zh": "AI 伺服器",
-      "news_score": 0.141,
-      "bullish_score": 0.432,
+      "news_score": 0.028,
+      "bullish_score": 0.398,
       "signal_strength": "WEAK",
       "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "fe57e6b1b8bcb577",
-        "89903230e5b1b473",
-        "5519b5e66d483ae0",
-        "5f165dde217dcbb0"
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "5f165dde217dcbb0",
+        "6cfa949f4ec6c2ce",
+        "fe57e6b1b8bcb577"
       ],
-      "reason_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
       "related_industries": [
         "AI_SERVER"
       ],
@@ -1766,7 +1924,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 14
+      "rank": 15
     },
     {
       "ticker": "2609",
@@ -1774,8 +1932,8 @@
       "price": 60.4,
       "industry_code": "SHIPPING",
       "industry_name_zh": "航運",
-      "news_score": 0.137,
-      "bullish_score": 0.431,
+      "news_score": 0.028,
+      "bullish_score": 0.398,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1816,7 +1974,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 15
+      "rank": 16
     },
     {
       "ticker": "2851",
@@ -1824,8 +1982,8 @@
       "price": 46.1,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.431,
+      "news_score": 0.028,
+      "bullish_score": 0.398,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1866,7 +2024,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 16
+      "rank": 17
     },
     {
       "ticker": "5269",
@@ -1874,8 +2032,8 @@
       "price": 1345.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.431,
+      "news_score": 0.028,
+      "bullish_score": 0.398,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1916,7 +2074,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 17
+      "rank": 18
     },
     {
       "ticker": "2548",
@@ -1924,8 +2082,8 @@
       "price": 117.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.416,
+      "news_score": 0.028,
+      "bullish_score": 0.383,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -1966,7 +2124,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 18
+      "rank": 19
     },
     {
       "ticker": "6285",
@@ -1974,8 +2132,8 @@
       "price": 278.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.416,
+      "news_score": 0.028,
+      "bullish_score": 0.383,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2016,7 +2174,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 19
+      "rank": 20
     },
     {
       "ticker": "1319",
@@ -2024,8 +2182,8 @@
       "price": 76.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.411,
+      "news_score": 0.028,
+      "bullish_score": 0.378,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2065,7 +2223,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 20
+      "rank": 21
     },
     {
       "ticker": "1477",
@@ -2073,8 +2231,8 @@
       "price": 292.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.411,
+      "news_score": 0.028,
+      "bullish_score": 0.378,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2114,7 +2272,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 21
+      "rank": 22
     },
     {
       "ticker": "2464",
@@ -2122,8 +2280,8 @@
       "price": 188.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.411,
+      "news_score": 0.028,
+      "bullish_score": 0.378,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2163,61 +2321,6 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 22
-    },
-    {
-      "ticker": "2317",
-      "name_zh": "鴻海",
-      "price": 225.0,
-      "industry_code": "AI_SERVER",
-      "industry_name_zh": "AI 伺服器",
-      "news_score": 0.156,
-      "bullish_score": 0.407,
-      "signal_strength": "WEAK",
-      "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "fe57e6b1b8bcb577",
-        "89903230e5b1b473",
-        "5519b5e66d483ae0",
-        "5f165dde217dcbb0"
-      ],
-      "reason_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
-      "related_industries": [
-        "AI_SERVER"
-      ],
-      "chips": {
-        "trust_consec_buy": 7,
-        "foreign_consec_buy": 0,
-        "trust_buy_3d": 31203,
-        "foreign_buy_3d": -23826,
-        "chips_score": 0.45,
-        "signals": [
-          "投信連買7日",
-          "投信3日+31,203張"
-        ]
-      },
-      "technical": {
-        "price": 225.0,
-        "ma5": 224.1,
-        "ma10": 216.95,
-        "ma20": 218.85,
-        "ma60": 231.88,
-        "rsi": 51.5,
-        "macd_hist": 2.0638,
-        "vol_ratio": 0.72,
-        "tech_score": 0.6,
-        "signals": [
-          "站穩月線",
-          "RSI 52",
-          "MACD ↑"
-        ],
-        "bias_pct": 2.81,
-        "gain_10d": 5.63,
-        "price_position_120d": 29.7,
-        "ma_convergence_pct": 6.88,
-        "ma5_cross_ma20": false,
-        "macd_just_positive": false
-      },
       "rank": 23
     },
     {
@@ -2226,8 +2329,8 @@
       "price": 235.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.404,
+      "news_score": 0.028,
+      "bullish_score": 0.371,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2270,22 +2373,77 @@
       "rank": 24
     },
     {
+      "ticker": "2317",
+      "name_zh": "鴻海",
+      "price": 225.0,
+      "industry_code": "AI_SERVER",
+      "industry_name_zh": "AI 伺服器",
+      "news_score": 0.028,
+      "bullish_score": 0.368,
+      "signal_strength": "WEAK",
+      "trigger_news_ids": [
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "5f165dde217dcbb0",
+        "6cfa949f4ec6c2ce",
+        "fe57e6b1b8bcb577"
+      ],
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
+      "related_industries": [
+        "AI_SERVER"
+      ],
+      "chips": {
+        "trust_consec_buy": 7,
+        "foreign_consec_buy": 0,
+        "trust_buy_3d": 31203,
+        "foreign_buy_3d": -23826,
+        "chips_score": 0.45,
+        "signals": [
+          "投信連買7日",
+          "投信3日+31,203張"
+        ]
+      },
+      "technical": {
+        "price": 225.0,
+        "ma5": 224.1,
+        "ma10": 216.95,
+        "ma20": 218.85,
+        "ma60": 231.88,
+        "rsi": 51.5,
+        "macd_hist": 2.0638,
+        "vol_ratio": 0.72,
+        "tech_score": 0.6,
+        "signals": [
+          "站穩月線",
+          "RSI 52",
+          "MACD ↑"
+        ],
+        "bias_pct": 2.81,
+        "gain_10d": 5.63,
+        "price_position_120d": 29.7,
+        "ma_convergence_pct": 6.88,
+        "ma5_cross_ma20": false,
+        "macd_just_positive": false
+      },
+      "rank": 25
+    },
+    {
       "ticker": "6669",
       "name_zh": "緯穎",
       "price": 1675.0,
       "industry_code": "AI_SERVER",
       "industry_name_zh": "AI 伺服器",
-      "news_score": 0.125,
-      "bullish_score": 0.397,
+      "news_score": 0.028,
+      "bullish_score": 0.368,
       "signal_strength": "WEAK",
       "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "fe57e6b1b8bcb577",
-        "89903230e5b1b473",
-        "5519b5e66d483ae0",
-        "5f165dde217dcbb0"
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "5f165dde217dcbb0",
+        "6cfa949f4ec6c2ce",
+        "fe57e6b1b8bcb577"
       ],
-      "reason_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
       "related_industries": [
         "AI_SERVER"
       ],
@@ -2322,7 +2480,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 25
+      "rank": 26
     },
     {
       "ticker": "6526",
@@ -2330,8 +2488,8 @@
       "price": 871.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.389,
+      "news_score": 0.028,
+      "bullish_score": 0.356,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2371,7 +2529,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 26
+      "rank": 27
     },
     {
       "ticker": "2451",
@@ -2379,8 +2537,8 @@
       "price": 297.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.386,
+      "news_score": 0.028,
+      "bullish_score": 0.353,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2420,7 +2578,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 27
+      "rank": 28
     },
     {
       "ticker": "3005",
@@ -2428,8 +2586,8 @@
       "price": 122.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.386,
+      "news_score": 0.028,
+      "bullish_score": 0.353,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2469,7 +2627,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 28
+      "rank": 29
     },
     {
       "ticker": "3036",
@@ -2477,8 +2635,8 @@
       "price": 214.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.386,
+      "news_score": 0.028,
+      "bullish_score": 0.353,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2518,7 +2676,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 29
+      "rank": 30
     },
     {
       "ticker": "3706",
@@ -2526,8 +2684,8 @@
       "price": 75.1,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.386,
+      "news_score": 0.028,
+      "bullish_score": 0.353,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2567,7 +2725,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 30
+      "rank": 31
     },
     {
       "ticker": "8926",
@@ -2575,8 +2733,8 @@
       "price": 57.6,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.386,
+      "news_score": 0.028,
+      "bullish_score": 0.353,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2616,7 +2774,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 31
+      "rank": 32
     },
     {
       "ticker": "1301",
@@ -2624,8 +2782,8 @@
       "price": 59.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.382,
+      "news_score": 0.028,
+      "bullish_score": 0.349,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2663,7 +2821,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 32
+      "rank": 33
     },
     {
       "ticker": "3010",
@@ -2671,8 +2829,8 @@
       "price": 113.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.381,
+      "news_score": 0.028,
+      "bullish_score": 0.348,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2711,7 +2869,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 33
+      "rank": 34
     },
     {
       "ticker": "2006",
@@ -2719,8 +2877,8 @@
       "price": 88.9,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.379,
+      "news_score": 0.028,
+      "bullish_score": 0.346,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2760,7 +2918,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 34
+      "rank": 35
     },
     {
       "ticker": "2316",
@@ -2768,8 +2926,8 @@
       "price": 157.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.379,
+      "news_score": 0.028,
+      "bullish_score": 0.346,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2810,7 +2968,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 35
+      "rank": 36
     },
     {
       "ticker": "2301",
@@ -2818,8 +2976,8 @@
       "price": 215.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.371,
+      "news_score": 0.028,
+      "bullish_score": 0.338,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2858,7 +3016,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 36
+      "rank": 37
     },
     {
       "ticker": "2347",
@@ -2866,8 +3024,8 @@
       "price": 73.9,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.371,
+      "news_score": 0.028,
+      "bullish_score": 0.338,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2907,7 +3065,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 37
+      "rank": 38
     },
     {
       "ticker": "6782",
@@ -2915,8 +3073,8 @@
       "price": 361.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.369,
+      "news_score": 0.028,
+      "bullish_score": 0.336,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -2956,34 +3114,6 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 38
-    },
-    {
-      "ticker": "1795",
-      "name_zh": "美時",
-      "price": 183.5,
-      "industry_code": "GENERAL",
-      "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.361,
-      "signal_strength": "WEAK",
-      "trigger_news_ids": [],
-      "reason_zh": "",
-      "related_industries": [
-        "GENERAL"
-      ],
-      "chips": {
-        "trust_consec_buy": 7,
-        "foreign_consec_buy": 10,
-        "trust_buy_3d": 302,
-        "foreign_buy_3d": 572,
-        "chips_score": 0.8,
-        "signals": [
-          "投信連買7日",
-          "外資連買10日",
-          "外資投信共振"
-        ]
-      },
       "rank": 39
     },
     {
@@ -2992,8 +3122,8 @@
       "price": 94.7,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.356,
+      "news_score": 0.028,
+      "bullish_score": 0.323,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3040,8 +3170,8 @@
       "price": 394.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.353,
+      "news_score": 0.028,
+      "bullish_score": 0.32,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3089,8 +3219,8 @@
       "price": 202.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.351,
+      "news_score": 0.028,
+      "bullish_score": 0.318,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3137,8 +3267,8 @@
       "price": 78.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.351,
+      "news_score": 0.028,
+      "bullish_score": 0.318,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3186,8 +3316,8 @@
       "price": 830.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.351,
+      "news_score": 0.028,
+      "bullish_score": 0.318,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3235,8 +3365,8 @@
       "price": 45.6,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.351,
+      "news_score": 0.028,
+      "bullish_score": 0.318,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3284,8 +3414,8 @@
       "price": 203.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.349,
+      "news_score": 0.028,
+      "bullish_score": 0.316,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3333,8 +3463,8 @@
       "price": 67.7,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.336,
+      "news_score": 0.028,
+      "bullish_score": 0.303,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3380,8 +3510,8 @@
       "price": 168.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.336,
+      "news_score": 0.028,
+      "bullish_score": 0.303,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3429,8 +3559,8 @@
       "price": 173.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.329,
+      "news_score": 0.028,
+      "bullish_score": 0.296,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3478,8 +3608,8 @@
       "price": 241.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.326,
+      "news_score": 0.028,
+      "bullish_score": 0.293,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3525,11 +3655,17 @@
       "price": 95.5,
       "industry_code": "FINANCE",
       "industry_name_zh": "金融",
-      "news_score": 0.137,
-      "bullish_score": 0.326,
+      "news_score": 0.028,
+      "bullish_score": 0.293,
       "signal_strength": "WEAK",
-      "trigger_news_ids": [],
-      "reason_zh": "",
+      "trigger_news_ids": [
+        "da72b9801cad1bc4",
+        "5cfd53fd8e84af1e",
+        "ed244c7c1a7597e1",
+        "c5cc32e94cebe781",
+        "3ebf9214bd66996e"
+      ],
+      "reason_zh": "金融股遭三大法人大量棄守與提款，對金融產業短期籌碼不利。",
       "related_industries": [
         "FINANCE"
       ],
@@ -3572,8 +3708,8 @@
       "price": 26.65,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3620,8 +3756,8 @@
       "price": 172.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3668,8 +3804,8 @@
       "price": 59.8,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3716,8 +3852,8 @@
       "price": 139.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3764,8 +3900,8 @@
       "price": 44.95,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3812,8 +3948,8 @@
       "price": 35.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3860,8 +3996,8 @@
       "price": 45.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.321,
+      "news_score": 0.028,
+      "bullish_score": 0.288,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3908,8 +4044,8 @@
       "price": 46.85,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.319,
+      "news_score": 0.028,
+      "bullish_score": 0.286,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -3957,8 +4093,8 @@
       "price": 256.0,
       "industry_code": "SHIPPING",
       "industry_name_zh": "航運",
-      "news_score": 0.137,
-      "bullish_score": 0.319,
+      "news_score": 0.028,
+      "bullish_score": 0.286,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4006,8 +4142,8 @@
       "price": 29.95,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.308,
+      "news_score": 0.028,
+      "bullish_score": 0.275,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4055,8 +4191,8 @@
       "price": 59.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.306,
+      "news_score": 0.028,
+      "bullish_score": 0.273,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4101,8 +4237,8 @@
       "price": 108.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.306,
+      "news_score": 0.028,
+      "bullish_score": 0.273,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4149,8 +4285,8 @@
       "price": 97.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.306,
+      "news_score": 0.028,
+      "bullish_score": 0.273,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4197,8 +4333,8 @@
       "price": 1590.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.3,
+      "news_score": 0.028,
+      "bullish_score": 0.267,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4244,8 +4380,8 @@
       "price": 76.6,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.296,
+      "news_score": 0.028,
+      "bullish_score": 0.263,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4291,8 +4427,8 @@
       "price": 28.75,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.293,
+      "news_score": 0.028,
+      "bullish_score": 0.26,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4339,8 +4475,8 @@
       "price": 55.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.291,
+      "news_score": 0.028,
+      "bullish_score": 0.258,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4380,13 +4516,66 @@
       "rank": 68
     },
     {
+      "ticker": "2303",
+      "name_zh": "聯電",
+      "price": 82.3,
+      "industry_code": "SEMI",
+      "industry_name_zh": "半導體",
+      "news_score": 0.096,
+      "bullish_score": 0.254,
+      "signal_strength": "WEAK",
+      "trigger_news_ids": [
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "963e55e7422de6a5",
+        "60e6520be4d4dfa2",
+        "4c63dd1b650c0d8f"
+      ],
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
+      "related_industries": [
+        "SEMI"
+      ],
+      "chips": {
+        "trust_consec_buy": 5,
+        "foreign_consec_buy": 0,
+        "trust_buy_3d": 42186,
+        "foreign_buy_3d": -63487,
+        "chips_score": 0.45,
+        "signals": [
+          "投信連買5日",
+          "投信3日+42,186張"
+        ]
+      },
+      "technical": {
+        "price": 82.3,
+        "ma5": 84.98,
+        "ma10": 83.92,
+        "ma20": 87.14,
+        "ma60": 107.5,
+        "rsi": 36.6,
+        "macd_hist": 0.7365,
+        "vol_ratio": 0.64,
+        "tech_score": 0.15,
+        "signals": [
+          "MACD ↑"
+        ],
+        "bias_pct": -5.55,
+        "gain_10d": -6.58,
+        "price_position_120d": 3.0,
+        "ma_convergence_pct": 28.1,
+        "ma5_cross_ma20": false,
+        "macd_just_positive": false
+      },
+      "rank": 69
+    },
+    {
       "ticker": "2542",
       "name_zh": "興富發",
       "price": 38.25,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.281,
+      "news_score": 0.028,
+      "bullish_score": 0.248,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4422,7 +4611,59 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 69
+      "rank": 70
+    },
+    {
+      "ticker": "2330",
+      "name_zh": "台積電",
+      "price": 2120.0,
+      "industry_code": "SEMI",
+      "industry_name_zh": "半導體",
+      "news_score": 0.138,
+      "bullish_score": 0.244,
+      "signal_strength": "WEAK",
+      "trigger_news_ids": [
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "963e55e7422de6a5",
+        "60e6520be4d4dfa2",
+        "4c63dd1b650c0d8f"
+      ],
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
+      "related_industries": [
+        "SEMI"
+      ],
+      "chips": {
+        "trust_consec_buy": 1,
+        "foreign_consec_buy": 1,
+        "trust_buy_3d": 410,
+        "foreign_buy_3d": -6967,
+        "chips_score": 0.32,
+        "signals": [
+          "外資投信共振"
+        ]
+      },
+      "technical": {
+        "price": 2120.0,
+        "ma5": 2130.0,
+        "ma10": 2082.0,
+        "ma20": 2143.95,
+        "ma60": 2273.98,
+        "rsi": 40.7,
+        "macd_hist": 8.3143,
+        "vol_ratio": 0.45,
+        "tech_score": 0.25,
+        "signals": [
+          "MACD ↑"
+        ],
+        "bias_pct": -1.12,
+        "gain_10d": 0.47,
+        "price_position_120d": 21.7,
+        "ma_convergence_pct": 9.22,
+        "ma5_cross_ma20": false,
+        "macd_just_positive": false
+      },
+      "rank": 71
     },
     {
       "ticker": "2912",
@@ -4430,8 +4671,8 @@
       "price": 201.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.276,
+      "news_score": 0.028,
+      "bullish_score": 0.243,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4469,7 +4710,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 70
+      "rank": 72
     },
     {
       "ticker": "2324",
@@ -4477,8 +4718,8 @@
       "price": 26.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.263,
+      "news_score": 0.028,
+      "bullish_score": 0.23,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4516,7 +4757,7 @@
         "ma5_cross_ma20": true,
         "macd_just_positive": false
       },
-      "rank": 71
+      "rank": 73
     },
     {
       "ticker": "5871",
@@ -4524,8 +4765,8 @@
       "price": 94.1,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.256,
+      "news_score": 0.028,
+      "bullish_score": 0.223,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4562,7 +4803,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 72
+      "rank": 74
     },
     {
       "ticker": "2610",
@@ -4570,8 +4811,8 @@
       "price": 20.95,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.251,
+      "news_score": 0.028,
+      "bullish_score": 0.218,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4607,7 +4848,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 73
+      "rank": 75
     },
     {
       "ticker": "2637",
@@ -4615,8 +4856,8 @@
       "price": 88.2,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.246,
+      "news_score": 0.028,
+      "bullish_score": 0.213,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4653,7 +4894,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 74
+      "rank": 76
     },
     {
       "ticker": "2633",
@@ -4661,8 +4902,8 @@
       "price": 25.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.246,
+      "news_score": 0.028,
+      "bullish_score": 0.213,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4700,60 +4941,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 75
-    },
-    {
-      "ticker": "2303",
-      "name_zh": "聯電",
-      "price": 82.3,
-      "industry_code": "SEMI",
-      "industry_name_zh": "半導體",
-      "news_score": 0.022,
-      "bullish_score": 0.232,
-      "signal_strength": "WEAK",
-      "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "e73a2a06d4e71ec8",
-        "252dae06c737e192",
-        "1d948749c7f85de3",
-        "563fb82a65ea35be"
-      ],
-      "reason_zh": "半導體ETF績效居冠且漲幅強勁，反映半導體產業基本面與資金動能強盛。",
-      "related_industries": [
-        "SEMI"
-      ],
-      "chips": {
-        "trust_consec_buy": 5,
-        "foreign_consec_buy": 0,
-        "trust_buy_3d": 42186,
-        "foreign_buy_3d": -63487,
-        "chips_score": 0.45,
-        "signals": [
-          "投信連買5日",
-          "投信3日+42,186張"
-        ]
-      },
-      "technical": {
-        "price": 82.3,
-        "ma5": 84.98,
-        "ma10": 83.92,
-        "ma20": 87.14,
-        "ma60": 107.5,
-        "rsi": 36.6,
-        "macd_hist": 0.7365,
-        "vol_ratio": 0.64,
-        "tech_score": 0.15,
-        "signals": [
-          "MACD ↑"
-        ],
-        "bias_pct": -5.55,
-        "gain_10d": -6.58,
-        "price_position_120d": 3.0,
-        "ma_convergence_pct": 28.1,
-        "ma5_cross_ma20": false,
-        "macd_just_positive": false
-      },
-      "rank": 76
+      "rank": 77
     },
     {
       "ticker": "9941",
@@ -4761,8 +4949,8 @@
       "price": 67.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.226,
+      "news_score": 0.028,
+      "bullish_score": 0.193,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4799,7 +4987,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 77
+      "rank": 78
     },
     {
       "ticker": "2408",
@@ -4807,8 +4995,8 @@
       "price": 270.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.221,
+      "news_score": 0.028,
+      "bullish_score": 0.188,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4844,7 +5032,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 78
+      "rank": 79
     },
     {
       "ticker": "6213",
@@ -4852,8 +5040,8 @@
       "price": 407.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.221,
+      "news_score": 0.028,
+      "bullish_score": 0.188,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4889,7 +5077,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 79
+      "rank": 80
     },
     {
       "ticker": "2201",
@@ -4897,8 +5085,8 @@
       "price": 23.85,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.218,
+      "news_score": 0.028,
+      "bullish_score": 0.185,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4935,7 +5123,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 80
+      "rank": 81
     },
     {
       "ticker": "2850",
@@ -4943,8 +5131,8 @@
       "price": 142.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -4981,7 +5169,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": true
       },
-      "rank": 81
+      "rank": 82
     },
     {
       "ticker": "2891",
@@ -4989,8 +5177,8 @@
       "price": 56.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5027,7 +5215,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": true
       },
-      "rank": 82
+      "rank": 83
     },
     {
       "ticker": "3045",
@@ -5035,8 +5223,8 @@
       "price": 125.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5073,7 +5261,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 83
+      "rank": 84
     },
     {
       "ticker": "2449",
@@ -5081,8 +5269,8 @@
       "price": 162.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.214,
+      "news_score": 0.028,
+      "bullish_score": 0.181,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5120,58 +5308,6 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 84
-    },
-    {
-      "ticker": "2330",
-      "name_zh": "台積電",
-      "price": 2120.0,
-      "industry_code": "SEMI",
-      "industry_name_zh": "半導體",
-      "news_score": 0.031,
-      "bullish_score": 0.212,
-      "signal_strength": "WEAK",
-      "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "e73a2a06d4e71ec8",
-        "252dae06c737e192",
-        "1d948749c7f85de3",
-        "563fb82a65ea35be"
-      ],
-      "reason_zh": "半導體ETF績效居冠且漲幅強勁，反映半導體產業基本面與資金動能強盛。",
-      "related_industries": [
-        "SEMI"
-      ],
-      "chips": {
-        "trust_consec_buy": 1,
-        "foreign_consec_buy": 1,
-        "trust_buy_3d": 410,
-        "foreign_buy_3d": -6967,
-        "chips_score": 0.32,
-        "signals": [
-          "外資投信共振"
-        ]
-      },
-      "technical": {
-        "price": 2120.0,
-        "ma5": 2130.0,
-        "ma10": 2082.0,
-        "ma20": 2143.95,
-        "ma60": 2273.98,
-        "rsi": 40.7,
-        "macd_hist": 8.3143,
-        "vol_ratio": 0.45,
-        "tech_score": 0.25,
-        "signals": [
-          "MACD ↑"
-        ],
-        "bias_pct": -1.12,
-        "gain_10d": 0.47,
-        "price_position_120d": 21.7,
-        "ma_convergence_pct": 9.22,
-        "ma5_cross_ma20": false,
-        "macd_just_positive": false
-      },
       "rank": 85
     },
     {
@@ -5180,8 +5316,8 @@
       "price": 77.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.201,
+      "news_score": 0.028,
+      "bullish_score": 0.168,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5226,8 +5362,8 @@
       "price": 2325.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.193,
+      "news_score": 0.028,
+      "bullish_score": 0.16,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5271,8 +5407,8 @@
       "price": 31.85,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.188,
+      "news_score": 0.028,
+      "bullish_score": 0.155,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5317,8 +5453,8 @@
       "price": 40.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.188,
+      "news_score": 0.028,
+      "bullish_score": 0.155,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5363,8 +5499,8 @@
       "price": 19.15,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.186,
+      "news_score": 0.028,
+      "bullish_score": 0.153,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5409,8 +5545,8 @@
       "price": 189.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.186,
+      "news_score": 0.028,
+      "bullish_score": 0.153,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5455,8 +5591,8 @@
       "price": 36.65,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.171,
+      "news_score": 0.028,
+      "bullish_score": 0.138,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5499,8 +5635,8 @@
       "price": 120.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.171,
+      "news_score": 0.028,
+      "bullish_score": 0.138,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5543,8 +5679,8 @@
       "price": 178.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.169,
+      "news_score": 0.028,
+      "bullish_score": 0.136,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5588,8 +5724,8 @@
       "price": 60.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.143,
+      "news_score": 0.028,
+      "bullish_score": 0.11,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5632,8 +5768,8 @@
       "price": 11.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.141,
+      "news_score": 0.028,
+      "bullish_score": 0.108,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5676,8 +5812,8 @@
       "price": 186.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.141,
+      "news_score": 0.028,
+      "bullish_score": 0.108,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5720,8 +5856,8 @@
       "price": 24.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.129,
+      "news_score": 0.028,
+      "bullish_score": 0.096,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5764,8 +5900,8 @@
       "price": 183.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.113,
+      "news_score": 0.028,
+      "bullish_score": 0.08,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5808,8 +5944,8 @@
       "price": 612.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.113,
+      "news_score": 0.028,
+      "bullish_score": 0.08,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5854,17 +5990,17 @@
       "price": 2120.0,
       "industry_code": "SEMI",
       "industry_name_zh": "半導體",
-      "news_score": 0.031,
-      "bullish_score": 0.289,
-      "signal_strength": "WEAK",
+      "news_score": 0.138,
+      "bullish_score": 0.321,
+      "signal_strength": "MODERATE",
       "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "e73a2a06d4e71ec8",
-        "252dae06c737e192",
-        "1d948749c7f85de3",
-        "563fb82a65ea35be"
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "963e55e7422de6a5",
+        "60e6520be4d4dfa2",
+        "4c63dd1b650c0d8f"
       ],
-      "reason_zh": "半導體ETF績效居冠且漲幅強勁，反映半導體產業基本面與資金動能強盛。",
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
       "related_industries": [
         "SEMI"
       ],
@@ -5905,8 +6041,8 @@
       "price": 1590.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5949,8 +6085,8 @@
       "price": 38.25,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -5993,8 +6129,8 @@
       "price": 20.95,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6037,8 +6173,8 @@
       "price": 52.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6081,8 +6217,8 @@
       "price": 77.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6125,8 +6261,8 @@
       "price": 25.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6169,8 +6305,8 @@
       "price": 125.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.216,
+      "news_score": 0.028,
+      "bullish_score": 0.183,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6213,8 +6349,8 @@
       "price": 35.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.202,
+      "news_score": 0.028,
+      "bullish_score": 0.169,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6257,8 +6393,8 @@
       "price": 26.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.202,
+      "news_score": 0.028,
+      "bullish_score": 0.169,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6301,8 +6437,8 @@
       "price": 108.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.181,
+      "news_score": 0.028,
+      "bullish_score": 0.148,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6345,8 +6481,8 @@
       "price": 97.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.181,
+      "news_score": 0.028,
+      "bullish_score": 0.148,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6389,8 +6525,8 @@
       "price": 29.95,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.181,
+      "news_score": 0.028,
+      "bullish_score": 0.148,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6433,8 +6569,8 @@
       "price": 76.6,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.16,
+      "news_score": 0.028,
+      "bullish_score": 0.127,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6477,8 +6613,8 @@
       "price": 142.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.16,
+      "news_score": 0.028,
+      "bullish_score": 0.127,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6521,8 +6657,8 @@
       "price": 56.4,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.16,
+      "news_score": 0.028,
+      "bullish_score": 0.127,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6565,8 +6701,8 @@
       "price": 59.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.132,
+      "news_score": 0.028,
+      "bullish_score": 0.099,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6604,61 +6740,13 @@
       "rank": 17
     },
     {
-      "ticker": "2317",
-      "name_zh": "鴻海",
-      "price": 225.0,
-      "industry_code": "AI_SERVER",
-      "industry_name_zh": "AI 伺服器",
-      "news_score": 0.156,
-      "bullish_score": 0.082,
-      "signal_strength": "WEAK",
-      "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "fe57e6b1b8bcb577",
-        "89903230e5b1b473",
-        "5519b5e66d483ae0",
-        "5f165dde217dcbb0"
-      ],
-      "reason_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
-      "related_industries": [
-        "AI_SERVER"
-      ],
-      "chips": {
-        "trust_consec_buy": 7,
-        "foreign_consec_buy": 0,
-        "trust_buy_3d": 31203,
-        "foreign_buy_3d": -23826,
-        "chips_score": 0.45,
-        "signals": []
-      },
-      "technical": {
-        "price": 225.0,
-        "ma5": 224.1,
-        "ma10": 216.95,
-        "ma20": 218.85,
-        "ma60": 231.88,
-        "rsi": 51.5,
-        "macd_hist": 2.0638,
-        "vol_ratio": 0.72,
-        "tech_score": 0.6,
-        "signals": [],
-        "bias_pct": 2.81,
-        "gain_10d": 5.63,
-        "price_position_120d": 29.7,
-        "ma_convergence_pct": 6.88,
-        "ma5_cross_ma20": false,
-        "macd_just_positive": false
-      },
-      "rank": 18
-    },
-    {
       "ticker": "2301",
       "name_zh": "光寶科",
       "price": 215.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6691,6 +6779,54 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
+      "rank": 18
+    },
+    {
+      "ticker": "2317",
+      "name_zh": "鴻海",
+      "price": 225.0,
+      "industry_code": "AI_SERVER",
+      "industry_name_zh": "AI 伺服器",
+      "news_score": 0.028,
+      "bullish_score": 0.043,
+      "signal_strength": "WEAK",
+      "trigger_news_ids": [
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "5f165dde217dcbb0",
+        "6cfa949f4ec6c2ce",
+        "fe57e6b1b8bcb577"
+      ],
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
+      "related_industries": [
+        "AI_SERVER"
+      ],
+      "chips": {
+        "trust_consec_buy": 7,
+        "foreign_consec_buy": 0,
+        "trust_buy_3d": 31203,
+        "foreign_buy_3d": -23826,
+        "chips_score": 0.45,
+        "signals": []
+      },
+      "technical": {
+        "price": 225.0,
+        "ma5": 224.1,
+        "ma10": 216.95,
+        "ma20": 218.85,
+        "ma60": 231.88,
+        "rsi": 51.5,
+        "macd_hist": 2.0638,
+        "vol_ratio": 0.72,
+        "tech_score": 0.6,
+        "signals": [],
+        "bias_pct": 2.81,
+        "gain_10d": 5.63,
+        "price_position_120d": 29.7,
+        "ma_convergence_pct": 6.88,
+        "ma5_cross_ma20": false,
+        "macd_just_positive": false
+      },
       "rank": 19
     },
     {
@@ -6699,8 +6835,8 @@
       "price": 73.9,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6741,8 +6877,8 @@
       "price": 241.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6783,11 +6919,17 @@
       "price": 95.5,
       "industry_code": "FINANCE",
       "industry_name_zh": "金融",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
-      "trigger_news_ids": [],
-      "reason_zh": "",
+      "trigger_news_ids": [
+        "da72b9801cad1bc4",
+        "5cfd53fd8e84af1e",
+        "ed244c7c1a7597e1",
+        "c5cc32e94cebe781",
+        "3ebf9214bd66996e"
+      ],
+      "reason_zh": "金融股遭三大法人大量棄守與提款，對金融產業短期籌碼不利。",
       "related_industries": [
         "FINANCE"
       ],
@@ -6820,13 +6962,61 @@
       "rank": 22
     },
     {
+      "ticker": "6669",
+      "name_zh": "緯穎",
+      "price": 1675.0,
+      "industry_code": "AI_SERVER",
+      "industry_name_zh": "AI 伺服器",
+      "news_score": 0.028,
+      "bullish_score": 0.043,
+      "signal_strength": "WEAK",
+      "trigger_news_ids": [
+        "ec583b6ee3bb942e",
+        "38a79c3f129f2470",
+        "5f165dde217dcbb0",
+        "6cfa949f4ec6c2ce",
+        "fe57e6b1b8bcb577"
+      ],
+      "reason_zh": "美國出口管制法案升級，對半導體與AI供應鏈構成結構性利空。",
+      "related_industries": [
+        "AI_SERVER"
+      ],
+      "chips": {
+        "trust_consec_buy": 8,
+        "foreign_consec_buy": 0,
+        "trust_buy_3d": 11095,
+        "foreign_buy_3d": -7243,
+        "chips_score": 0.45,
+        "signals": []
+      },
+      "technical": {
+        "price": 1675.0,
+        "ma5": 1624.0,
+        "ma10": 1535.5,
+        "ma20": 1553.75,
+        "ma60": 1723.83,
+        "rsi": 57.1,
+        "macd_hist": 29.4005,
+        "vol_ratio": 0.86,
+        "tech_score": 0.6,
+        "signals": [],
+        "bias_pct": 7.8,
+        "gain_10d": 13.18,
+        "price_position_120d": 27.1,
+        "ma_convergence_pct": 12.27,
+        "ma5_cross_ma20": false,
+        "macd_just_positive": false
+      },
+      "rank": 23
+    },
+    {
       "ticker": "2393",
       "name_zh": "億光",
       "price": 59.5,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6859,7 +7049,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 23
+      "rank": 24
     },
     {
       "ticker": "2606",
@@ -6867,8 +7057,8 @@
       "price": 67.7,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6901,7 +7091,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 24
+      "rank": 25
     },
     {
       "ticker": "3010",
@@ -6909,8 +7099,8 @@
       "price": 113.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6943,7 +7133,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 25
+      "rank": 26
     },
     {
       "ticker": "5871",
@@ -6951,8 +7141,8 @@
       "price": 94.1,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -6985,7 +7175,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 26
+      "rank": 27
     },
     {
       "ticker": "1402",
@@ -6993,8 +7183,8 @@
       "price": 26.65,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -7027,7 +7217,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 27
+      "rank": 28
     },
     {
       "ticker": "1503",
@@ -7035,8 +7225,8 @@
       "price": 172.0,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -7069,7 +7259,7 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 28
+      "rank": 29
     },
     {
       "ticker": "1504",
@@ -7077,8 +7267,8 @@
       "price": 59.8,
       "industry_code": "GENERAL",
       "industry_name_zh": "綜合",
-      "news_score": 0.137,
-      "bullish_score": 0.076,
+      "news_score": 0.028,
+      "bullish_score": 0.043,
       "signal_strength": "WEAK",
       "trigger_news_ids": [],
       "reason_zh": "",
@@ -7111,65 +7301,17 @@
         "ma5_cross_ma20": false,
         "macd_just_positive": false
       },
-      "rank": 29
-    },
-    {
-      "ticker": "6669",
-      "name_zh": "緯穎",
-      "price": 1675.0,
-      "industry_code": "AI_SERVER",
-      "industry_name_zh": "AI 伺服器",
-      "news_score": 0.125,
-      "bullish_score": 0.072,
-      "signal_strength": "WEAK",
-      "trigger_news_ids": [
-        "78df4d85c7a09deb",
-        "fe57e6b1b8bcb577",
-        "89903230e5b1b473",
-        "5519b5e66d483ae0",
-        "5f165dde217dcbb0"
-      ],
-      "reason_zh": "點名台光電EPS暴增及奇鋐等受外資青睞，反映AI相關零組件獲利強勁成長。",
-      "related_industries": [
-        "AI_SERVER"
-      ],
-      "chips": {
-        "trust_consec_buy": 8,
-        "foreign_consec_buy": 0,
-        "trust_buy_3d": 11095,
-        "foreign_buy_3d": -7243,
-        "chips_score": 0.45,
-        "signals": []
-      },
-      "technical": {
-        "price": 1675.0,
-        "ma5": 1624.0,
-        "ma10": 1535.5,
-        "ma20": 1553.75,
-        "ma60": 1723.83,
-        "rsi": 57.1,
-        "macd_hist": 29.4005,
-        "vol_ratio": 0.86,
-        "tech_score": 0.6,
-        "signals": [],
-        "bias_pct": 7.8,
-        "gain_10d": 13.18,
-        "price_position_120d": 27.1,
-        "ma_convergence_pct": 12.27,
-        "ma5_cross_ma20": false,
-        "macd_just_positive": false
-      },
       "rank": 30
     }
   ],
   "meta": {
     "pipeline_version": "1.0.0",
     "ai_engine": "gemini-2.5-flash",
-    "total_news_fetched": 81,
-    "total_news_analyzed": 50,
+    "total_news_fetched": 85,
+    "total_news_analyzed": 85,
     "rss_sources_count": 15,
-    "tickers_with_technicals": 99,
-    "elapsed_seconds": 73.1,
+    "tickers_with_technicals": 100,
+    "elapsed_seconds": 84.1,
     "total_stocks_scanned": 1266,
     "chips_candidates": 100
   },
